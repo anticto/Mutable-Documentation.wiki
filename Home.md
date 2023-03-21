@@ -8,77 +8,55 @@
 
 <img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-### [[What is it for?|MutableUseCases]]
+### [[What is it for?|UseCases]]
 Description of the different ways Mutable can help your project.
 
-<br>
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Basic Concepts
+### [[Basic concepts|BasicConcepts]]
 Assets, classes and other concepts used by Mutable.
 
-<br>
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Feature overview
+### [[Feature overview|Features]]
 What can be done with Mutable?
-
-<br>
 
 ## Integration and Performance
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Budget Overview
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Budget overview|Budget]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
-<br>
-
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Customizable Object States
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Customizable Object states|States]]
 What are the Customizable Object states and how they can be used to adjust the data and performance to each use case in your game.
 
-<br>
-
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Levels of Detail
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Levels of Detail|LODs]]
 How to use the different features to LOD your data.
 
-<br>
-
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Texture Streaming
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Texture Streaming|TextureStreaming]
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
-<br>
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Texture Streaming|TextureStreaming]
+Explanation of the Mutable settings that control the streaming of textures and progressive generation.
+
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Storage and replication|StorageAndReplication]]
+Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
 ## Productivity
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Example workflows
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Example workflows|Workflows]
 Description of how the different ways of using Mutable work, and how to set them up.
 
-<br>
-
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### Organizing your data
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
-<br>
-
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
-### Data-driven User Interfaces
-Explanation of the Mutable settings that control the streaming of textures and progressive generation.
-
-<br>
 
 ## User Reference
 
