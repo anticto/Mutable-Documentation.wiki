@@ -8,15 +8,15 @@
 
 <img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-### Basic Concepts
-Some description.
+### What is it for?
+Description of the different ways Mutable can help your project.
 
 <br>
 
 <img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
 ### Basic Concepts
-Some description.
+Assets, classes and other concepts used by Mutable.
 
 <br>
 
