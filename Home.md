@@ -18,7 +18,7 @@ What can be done with Mutable?
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-### [[Basic concepts|BasicConcepts]]
+### [[Basic concepts|Basic Concepts]]
 Assets, classes and other concepts used by Mutable.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
