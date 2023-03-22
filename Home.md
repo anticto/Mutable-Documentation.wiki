@@ -18,7 +18,7 @@ What can be done with Mutable?
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 
-### [[Basic concepts|Basic Concepts]]
+### [[Basic concepts|Basic-Concepts]]
 Assets, classes and other concepts used by Mutable.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
@@ -29,7 +29,7 @@ List of common inquires and requests.
 ## Integration
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Using Mutable from C++|UsingMutableCPP]]
+### [[Using Mutable from C++|Using-Mutable-from-C++]]
 Explain the different ways Mutable can be used from C++.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
