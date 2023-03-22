@@ -37,20 +37,24 @@ Explain the different ways Mutable can be used from C++.
 Explain the different ways Mutable can be used from Blueprint.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Packaging projects|Packaging]]
+Explain what happens when packaging a project with Mutable assets.
+
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Real-time morphs|RealtimeMorphs]]
-Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+What is the interaction of Mutable's morph system with Unreal Engine's?
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Physics and clothing|PhysicsAndClothing]]
-Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+Describe the interaction of Unreal's physics and clothing data with Mutable.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Grooms|Grooms]]
-Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+Explain how to use Unreal Engine's grooms with Mutable.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[MetaHuman|MetaHuman]]
-Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+Can mutable work with MetaHuman data?
 
 ## Performance
 
