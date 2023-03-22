@@ -1,4 +1,4 @@
-# What is it for?
+## What is Mutable for?
 
 **Mutable** generates skeletal meshes at runtime in your game. If your project needs content that can change dynamically, then Mutable is a good candidate to do that for you. It is always referred to as a "Character customization system", however it can generate any kind of skeletal mesh, including animls, props and weapons. 
 
@@ -16,7 +16,7 @@ In short if you just need some body part swapping and texture effects that can b
 
 Using Mutable translates some of the CPU and memory cost at character generation time: characters will be generated in the background using some CPU time and working memory, and once generated they will use only the resources of a pre-generated Skeletal mesh.
 
-# Features
+## Features
 
 ### General
 - Integrates well with Unreal Engine.
