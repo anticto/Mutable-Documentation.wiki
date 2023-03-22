@@ -92,7 +92,7 @@ FString ParameterName = CustomizableObject->GetStateParameterName(FString("InGam
 Changing parameters or States does not update the Instance automatically. To apply these changes, the instance must be updated by calling the UpdateSkeletalMeshAsync() method, within the CustomizableSkeletalComponent class. Doing so will replace the SkeletalMesh of all actors using the same CustomizableObjectInstance with the generated from those changes.
 
 ```c++
-/ Update Instances
+// Update Instances
 CSkeletalComponent->UpdateSkeletalMeshAsync();
 ```
 
