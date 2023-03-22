@@ -4,8 +4,9 @@ A CustomizableObjectInstance contains a set of values for the parameters of a Cu
 
 To create an instance of a CustomizableObject, we need a reference to the Object and a CustomizableObjectInstance. Getting the Object reference can be done either by adding a pointer as UPROPERTY() to the actor’s class and then setting the value from blueprints or by loading it using the asset’s path. Having both, then calling the “SetObject” function tells the instance which object to represent. This way the instance knows what parameters to store and what their default values are.
 
-```cpp
-UCustomizableObject* CustomizableObject = LoadObject<UCustomizableObject>(nullptr, TEXT("/Game/MyCustomizableObject"));
+```c++
+UCustomizableObject* CustomizableObject = 
+  LoadObject<UCustomizableObject>(nullptr, TEXT("/Game/MyCustomizableObject"));
 
 if(CustomizableObject)
 {
