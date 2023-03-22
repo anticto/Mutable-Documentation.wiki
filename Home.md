@@ -28,15 +28,15 @@ List of common inquires and requests.
 Explain the different ways Mutable can be used from C++.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Using Mutable from Blueprint|UsingMutableBlueprint]]
+### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Real-time morphs|RealtimeMorphs]]
+### [[Real-time morphs|Realtime-Morphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Physics and clothing|PhysicsAndClothing]]
+### [[Physics and clothing|Physics-And-Clothing]]
 Describe the interaction of Unreal's physics and clothing data with Mutable.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
@@ -66,11 +66,11 @@ What are the Customizable Object states and how they can be used to adjust the d
 How to use the different features to LOD your data.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Texture Streaming|TextureStreaming]]
+### [[Texture Streaming|Texture-Streaming]]
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Storage and replication|StorageAndReplication]]
+### [[Storage and replication|Storage-And-Replication]]
 How are customized objects stored and replicated on the network?
 
 ## Productivity
@@ -84,7 +84,7 @@ Description of how the different ways of using Mutable work, and how to set them
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Procedural User Interfaces|UserInterface]]
+### [[Procedural User Interfaces|User-Interface]]
 How to use Mutable with data-driven procedurally generated user interfaces.
 
 ## User Reference
