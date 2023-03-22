@@ -24,6 +24,14 @@ What can be done with Mutable?
 ## Integration
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Using Mutable from C++|UsingMutableCPP]]
+Explain the different ways Mutable can be used from C++.
+
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Using Mutable from Blueprint|UsingMutableBlueprint]]
+Explain the different ways Mutable can be used from Blueprint.
+
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Real-time morphs|RealtimeMorphs]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
