@@ -20,7 +20,7 @@ No. Mutable is not a character library and you will still need artists to create
 
 Yes, in fact at least two of them. All our own customizable characters seen in the promotional videos and website, cyborg and bandit, are available to Mutable users for them to study and modify.
 
-### What is the idea behind the node system? Is it like an array of different parts to include as ``body`` and then add the modifiers on top? 
+### What is the idea behind the node system? Is it like an array of different parts to include as _body_ and then add the modifiers on top? 
 
 The point is to give the developer maximum flexibility with no pre-defined templates, and to let non-programmers design and implement complex customizable characters.
 
@@ -81,7 +81,7 @@ It is possible that a programmer could make a function to manually copy the desi
 
 Yes, Mutable can the read morphs present in the source UE Skeletal Meshes. Then it's up to the developer to choose whether to bake them into the created meshes (to have zero realtime cost for the morphs) or leave them as standard UE GPU morphs (for realtime animation).
 
-### Can Mutable simulate the ``aging`` of characters?
+### Can Mutable simulate the _aging_ of characters?
 
 Yes, morphs and normal map texture operations can be used to achieve that effect. In fact it's used in the "Cyborg" promotional videos.
 
