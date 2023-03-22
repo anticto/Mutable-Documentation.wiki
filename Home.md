@@ -32,10 +32,6 @@ Explain the different ways Mutable can be used from C++.
 Explain the different ways Mutable can be used from Blueprint.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Packaging projects|Packaging]]
-Explain what happens when packaging a project with Mutable assets.
-
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Real-time morphs|RealtimeMorphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
@@ -56,6 +52,10 @@ Can mutable work with MetaHuman data?
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Budget overview|Budget]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+
+<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+### [[Packaging projects|Packaging]]
+Explain what happens when packaging a project with Mutable assets.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Customizable Object states|States]]
