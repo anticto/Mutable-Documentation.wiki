@@ -94,10 +94,6 @@ Step by step guides for common uses.
 Description of all available nodes and their options.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Levels of Detail|LODs]]
-How to use Levels of Detail with Mutable objects.
-
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Texture Layouts|Texture Layouts]]
 Management of UV coordinates by Mutable.
 
