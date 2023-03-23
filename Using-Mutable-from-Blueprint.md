@@ -76,7 +76,7 @@ Sometimes, additional information like the amount of parameters within an instan
 ![image](https://user-images.githubusercontent.com/7405808/227266921-4d1d84da-6928-49aa-845d-fe4070f3dcde.png)
 
 ## Changing States
-[States](https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/states/) can also be queried and changed using the node API:
+States can also be queried and changed using the node API:
 
 ![image](https://user-images.githubusercontent.com/7405808/227267119-7f3d618c-9b36-4be5-9c09-31b9d1cf18bb.png)
 ![image](https://user-images.githubusercontent.com/7405808/227267023-cf2c0dbc-311f-47d2-b8e5-c6c8014af130.png)
@@ -85,6 +85,7 @@ As when changing parameters, the instance needs to be updated with a UpdateSkele
 
 ## State Information
 Information about the number and name of States a CustomizableObject has and the number and names of parameters in a State can be useful. This information is stored per CustomizableObject, accessible through a CustomizableObjectInstance and can be retrieved using the following nodes:
+
 ![image](https://user-images.githubusercontent.com/7405808/227267235-ea5f0dfc-b1ab-4707-9299-4ca6934ac245.png)
 ![image](https://user-images.githubusercontent.com/7405808/227267316-251f8a6b-d6be-43f1-b036-7b48d3141a16.png)
 ![image](https://user-images.githubusercontent.com/7405808/227267269-4593f815-a185-4cc0-b91f-f3ff05ccc655.png)
