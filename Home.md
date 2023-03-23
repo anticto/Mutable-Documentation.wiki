@@ -50,7 +50,7 @@ Can mutable work with MetaHuman data?
 ## Performance
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Budget overview|Budget]]
+### [[Resource usage|Resource-Usage]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
