@@ -80,10 +80,6 @@ How are customized objects stored and replicated on the network?
 Description of how the different ways of using Mutable work, and how to set them up.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Organizing your data|Data]]
-Explanation of the Mutable settings that control the streaming of textures and progressive generation.
-
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Procedural User Interfaces|User-Interface]]
 How to use Mutable with data-driven procedurally generated user interfaces.
 
