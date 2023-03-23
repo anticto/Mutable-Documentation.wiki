@@ -62,7 +62,7 @@ Explain what happens when packaging a project with Mutable assets.
 What are the Customizable Object states and how they can be used to adjust the data and performance to each use case in your game.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-### [[Levels of Detail|LODs]]
+### [[Level of Detail|Level of Detail]]
 How to use the different features to LOD your data.
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
