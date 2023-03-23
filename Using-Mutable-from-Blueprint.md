@@ -58,27 +58,27 @@ Sometimes, additional information like the amount of parameters within an instan
 
 
 * Get Parameter Count 
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266681-94d93812-856f-4c38-9242-8a80ca0b1d77.png)
 
 * Get Parameter Name
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266720-3343edca-c868-4eca-90ec-9b0fd98bf603.png)
 
 * Get Parameter Type by Name 
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266770-e1160e26-c52b-4e49-969b-ca5fa51fbfbf.png)
 
 * Find Parameter
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266813-39533927-d4d1-40c3-a941-5a78fede9b73.png)
 
 * Get Int Parameter Num Options 
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266870-c27b80d1-fb64-4c4f-95ed-c1e39ad69503.png)
 
 * Get Int Parameter Available Option
-
+<br>
 ![image](https://user-images.githubusercontent.com/7405808/227266921-4d1d84da-6928-49aa-845d-fe4070f3dcde.png)
 
 ## Changing States
