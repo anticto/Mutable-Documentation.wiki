@@ -58,21 +58,27 @@ Sometimes, additional information like the amount of parameters within an instan
 
 
 * Get Parameter Count 
+
 ![image](https://user-images.githubusercontent.com/7405808/227266681-94d93812-856f-4c38-9242-8a80ca0b1d77.png)
 
 * Get Parameter Name
+
 ![image](https://user-images.githubusercontent.com/7405808/227266720-3343edca-c868-4eca-90ec-9b0fd98bf603.png)
 
 * Get Parameter Type by Name 
+
 ![image](https://user-images.githubusercontent.com/7405808/227266770-e1160e26-c52b-4e49-969b-ca5fa51fbfbf.png)
 
 * Find Parameter
+
 ![image](https://user-images.githubusercontent.com/7405808/227266813-39533927-d4d1-40c3-a941-5a78fede9b73.png)
 
 * Get Int Parameter Num Options 
+
 ![image](https://user-images.githubusercontent.com/7405808/227266870-c27b80d1-fb64-4c4f-95ed-c1e39ad69503.png)
 
 * Get Int Parameter Available Option
+
 ![image](https://user-images.githubusercontent.com/7405808/227266921-4d1d84da-6928-49aa-845d-fe4070f3dcde.png)
 
 ## Changing States
@@ -87,6 +93,9 @@ As when changing parameters, the instance needs to be updated with a UpdateSkele
 Information about the number and name of States a CustomizableObject has and the number and names of parameters in a State can be useful. This information is stored per CustomizableObject, accessible through a CustomizableObjectInstance and can be retrieved using the following nodes:
 
 ![image](https://user-images.githubusercontent.com/7405808/227267235-ea5f0dfc-b1ab-4707-9299-4ca6934ac245.png)
+
 ![image](https://user-images.githubusercontent.com/7405808/227267316-251f8a6b-d6be-43f1-b036-7b48d3141a16.png)
+
 ![image](https://user-images.githubusercontent.com/7405808/227267269-4593f815-a185-4cc0-b91f-f3ff05ccc655.png)
+
 ![image](https://user-images.githubusercontent.com/7405808/227267354-36426846-52ae-4774-b7d1-e2c45825f8ae.png)
