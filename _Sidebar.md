@@ -4,7 +4,7 @@
 * [Frequently asked questions](https://github.com/anticto/Mutable-Documentation/wiki/faq)
 
 [Integration](https://github.com/anticto/Mutable-Documentation/wiki/integration)
-* [Using Mutable from C++](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-c)
+* [Using Mutable from C++](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-code)
 * [Using Mutable from Blueprint](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-blueprint)
 * [Real-time morphs](https://github.com/anticto/Mutable-Documentation/wiki/real-time-morphs)
 * [Physics and clothing](https://github.com/anticto/Mutable-Documentation/wiki/physics-and-clothing)
