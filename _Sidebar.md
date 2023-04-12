@@ -28,6 +28,6 @@
 * [Node Reference](https://github.com/anticto/Mutable-Documentation/wiki/node-reference)
 * [Texture Layouts](https://github.com/anticto/Mutable-Documentation/wiki/texture-layouts)
 * [Baking Instances](https://github.com/anticto/Mutable-Documentation/wiki/baking-instances)
-* [Populations and Crowds](https://github.com/anticto/Mutable-Documentation/wiki/populations-and-crowds)
+* [Populations and Crowds](https://github.com/anticto/Mutable-Documentation/wiki/Populations)
 
 [Demo project](https://github.com/anticto/Mutable-Documentation/wiki/demo-project)
