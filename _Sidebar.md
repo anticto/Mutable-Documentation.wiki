@@ -21,7 +21,7 @@
 
 [Productivity](https://github.com/anticto/Mutable-Documentation/wiki/productivity)
 * [Example workflows](https://github.com/anticto/Mutable-Documentation/wiki/example-workflows)
-* [Procedural User Interfaces](https://github.com/anticto/Mutable-Documentation/wiki/procedural-user-interfaces)
+* [Procedural User Interfaces](https://github.com/anticto/Mutable-Documentation/wiki/User-Interface)
 
 [User Reference](https://github.com/anticto/Mutable-Documentation/wiki/user-reference)
 * [How To...](https://github.com/anticto/Mutable-Documentation/wiki/how-to)
