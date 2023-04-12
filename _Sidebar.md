@@ -14,7 +14,7 @@
 [Performance](https://github.com/anticto/Mutable-Documentation/wiki/performance)
 * [Resource usage](https://github.com/anticto/Mutable-Documentation/wiki/resource-usage)
 * [Packaging projects](https://github.com/anticto/Mutable-Documentation/wiki/packaging-projects)
-* [Customizable Object states](https://github.com/anticto/Mutable-Documentation/wiki/customizable-object-states)
+* [Customizable Object states](https://github.com/anticto/Mutable-Documentation/wiki/States)
 * [Level of Detail](https://github.com/anticto/Mutable-Documentation/wiki/level-of-detail)
 * [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/texture-streaming)
 * [Storage and replication](https://github.com/anticto/Mutable-Documentation/wiki/storage-and-replication)
