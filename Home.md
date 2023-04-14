@@ -9,7 +9,7 @@
 
 ## Overview
 
-<img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/57942474/232069682-838ef553-56e2-41e8-a455-be41a8761467.PNG">
+<img align="left" width="100%" height="100%" src="https://user-images.githubusercontent.com/57942474/232069682-838ef553-56e2-41e8-a455-be41a8761467.PNG">
 
 
 ### [[What is it for?|Use-Cases]]
