@@ -34,9 +34,10 @@ List of common inquires and requests.
 ### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085355-111d49b8-3ef9-46d5-99c4-b90bad7f7289.png">
 ### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
+
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Real-time morphs|Realtime-Morphs]]
