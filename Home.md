@@ -15,7 +15,8 @@
 ### [[What is it for?|Use-Cases]]
 Description of the different ways Mutable can help your project and a summary of its features.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/57942474/232073588-eb0917db-fbed-4e36-919b-4f5de79ae7e7.PNG">
+
 
 ### [[Basic concepts|Basic-Concepts]]
 Assets, classes and other concepts used by Mutable.
