@@ -44,9 +44,10 @@ Explain the different ways Mutable can be used from Blueprint.
 ### [[Real-time morphs|Realtime-Morphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
 ### [[Physics and clothing|Physics-And-Clothing]]
 Describe the interaction of Unreal's physics and clothing data with Mutable.
+
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Grooms|Grooms]]
