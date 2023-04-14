@@ -22,7 +22,8 @@ Description of the different ways Mutable can help your project and a summary of
 ### [[Basic concepts|Basic-Concepts]]
 Assets, classes and other concepts used by Mutable.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232075345-7b3a1bbe-54d7-46ef-a942-c4afb3c234d3.png">
+
 
 ### [[Frequently asked questions|FAQ]]
 List of common inquires and requests.
