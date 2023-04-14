@@ -15,7 +15,8 @@
 ### [[What is it for?|Use-Cases]]
 Description of the different ways Mutable can help your project and a summary of its features.
 
-<br><img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/57942474/232073588-eb0917db-fbed-4e36-919b-4f5de79ae7e7.PNG">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232073732-b5e4fe48-944c-4c69-9b9e-5b870182c038.PNG">
+
 
 
 ### [[Basic concepts|Basic-Concepts]]
