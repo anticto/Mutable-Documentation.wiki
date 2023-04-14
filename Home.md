@@ -30,9 +30,10 @@ List of common inquires and requests.
 
 ## Integration
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
 ### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
+
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
 ### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
