@@ -109,7 +109,7 @@ Description of all available nodes and their options.
 Management of UV coordinates by Mutable.
 
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/57942474/232091037-2986082b-babb-46f9-be1a-aa4f028ec4a6.png">
 ### [[Baking Instances|Baking-Instances]]
 Tools to generate static characters assets inside the editor.
 
