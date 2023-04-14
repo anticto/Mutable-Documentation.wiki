@@ -96,9 +96,10 @@ How to use Mutable with data-driven procedurally generated user interfaces.
 ### [[How To...|How-To]]
 Step by step guides for common uses.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232082393-ba7ae0c7-8d73-4411-ae77-d8b3ba92f7df.png">
 ### [[Node Reference|Node Reference]]
 Description of all available nodes and their options.
+
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
 ### [[Texture Layouts|Texture Layouts]]
