@@ -100,9 +100,10 @@ Step by step guides for common uses.
 ### [[Node Reference|Node Reference]]
 Description of all available nodes and their options.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081251-bdf3dcde-a2f1-45b8-b41a-e03ccc8d035a.png">
 ### [[Texture Layouts|Texture Layouts]]
 Management of UV coordinates by Mutable.
+
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
 ### [[Baking Instances|Baking-Instances]]
