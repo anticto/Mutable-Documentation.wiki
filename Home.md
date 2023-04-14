@@ -1,7 +1,7 @@
 # Mutable: a character customization plugin for Unreal Engine
 
 <img align="left" width="100%" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-gameplay-overview/mass-entity-topic-image.webp">
-<img align="left" width="100%" height="100" src="https://user-images.githubusercontent.com/57942474/232061325-50cc0cda-bf86-4448-9498-2fcfa8dbdc70.png">
+<img align="left" width="100%" height="100%" src="https://user-images.githubusercontent.com/57942474/232061325-50cc0cda-bf86-4448-9498-2fcfa8dbdc70.png">
 
 
 
