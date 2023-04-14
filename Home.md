@@ -100,7 +100,7 @@ Step by step guides for common uses.
 ### [[Node Reference|Node Reference]]
 Description of all available nodes and their options.
 
-<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081251-bdf3dcde-a2f1-45b8-b41a-e03ccc8d035a.png">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
 ### [[Texture Layouts|Texture Layouts]]
 Management of UV coordinates by Mutable.
 
