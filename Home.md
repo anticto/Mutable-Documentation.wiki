@@ -1,6 +1,8 @@
 # Mutable: a character customization plugin for Unreal Engine
 
 <img align="left" width="100%" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-gameplay-overview/mass-entity-topic-image.webp">
+![Mutable_Title_03](https://user-images.githubusercontent.com/57942474/232061148-5c2affc9-ce5a-4bba-8e98-962924671cf5.png)
+
 
 **Mutable** is a plugin for Unreal Engine that generates dynamic skeletal meshes, materials and textures at runtime. It is mostly used to create character customization systems but it can be used for all kinds of dynamic content. Mutable is already included with Unreal Engine starting with version 5.1 as an experimental plugin. 
 
