@@ -40,7 +40,7 @@ Explain the different ways Mutable can be used from C++.
 Explain the different ways Mutable can be used from Blueprint.
 
 
-<br><img align="left" width="25%" height="25%" src="Integration_RealTimeMorphs](https://user-images.githubusercontent.com/57942474/232100885-766b568b-f55b-45b5-b522-8a6e9f1cffc0.png">
+<br><img align="left" width="25%" height="25%" src="Integration_RealTimeMorphs](https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 ### [[Real-time morphs|Realtime-Morphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
