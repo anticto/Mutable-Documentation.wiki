@@ -34,7 +34,7 @@ List of common inquires and requests.
 ### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
 
-<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085355-111d49b8-3ef9-46d5-99c4-b90bad7f7289.png">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
 ### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
 
