@@ -30,7 +30,7 @@ List of common inquires and requests.
 
 ## Integration
 
-<br><img align="left" width="100%" height="100%" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
 ### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
 
