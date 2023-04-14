@@ -112,7 +112,7 @@ Management of UV coordinates by Mutable.
 ### [[Baking Instances|Baking-Instances]]
 Tools to generate static characters assets inside the editor.
 
-<br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+<br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232087467-41cc043b-0f57-4bce-8a10-149d42ce3993.png">
 ### [[Populations and Crowds|Populations]]
 Tools to generate crowds of mutable objects with specific conditions and constraints.
 
