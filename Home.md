@@ -31,26 +31,31 @@ List of common inquires and requests.
 ## Integration
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
+
 #### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
 
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
+
 #### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
 
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
+
 #### [[Real-time morphs|Realtime-Morphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
 
 <br><img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
+
 #### [[Physics and clothing|Physics-And-Clothing]]
 Describe the interaction of Unreal's physics and clothing data with Mutable.
 
 
 <br><img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
 #### [[Grooms|Grooms]]
 Explain how to use Unreal Engine's grooms with Mutable.
 
