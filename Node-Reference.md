@@ -2,10 +2,10 @@
 ## Node Reference: List of Nodes
 
 #### Generic Nodes
-- [[ Data Switch | Node-Switch ]]
-- [[ Export Data | Node-Export ]]
-- [[ Import Data | Node-Import ]]
-- [[ Data Variation | Node-Variation ]]
+- [[ Switch | Node-Switch ]]
+- [[ Export Pin | Node-Export-Pin ]]
+- [[ Import Pin | Node-Import-Pin ]]
+- [[ Variation | Node-Variation ]]
 
 #### Customizable Objects
 - [[ Base Object | Node-Base-Object ]]
