@@ -21,3 +21,8 @@ Mutable can be used integrated with Unreal's texture streaming functionality. Wh
 ## Memory and caches
 
 The amount of working memory used by Mutable depends directly on the CustomizableObject being built. A ballpark estimation of the higher limit is around 2 times the memory for the the biggest generated texture in uncompressed format, or the biggest mesh. This however depends on the operations done to the textures, the use of UV layout blocks, or the CustomizableObject compilation settings. 
+
+
+TODO: add examples based on the demo.
+TODO: add details about the object profiler
+TODO: add details about the related compilation options.
