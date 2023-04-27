@@ -31,11 +31,13 @@ List of common inquires and requests.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
 
+
 #### [[Using Mutable from C++|Using-Mutable-from-Code]]
 Explain the different ways Mutable can be used from C++.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
+
 
 #### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
@@ -43,11 +45,13 @@ Explain the different ways Mutable can be used from Blueprint.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
+
 #### [[Real-time morphs|Realtime-Morphs]]
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
+
 
 #### [[Physics and clothing|Physics-And-Clothing]]
 Describe the interaction of Unreal's physics and clothing data with Mutable.
@@ -72,7 +76,10 @@ Describe how Mutable works internally: what memory, CPU, GPU and disk resources 
 #### [[Packaging projects|Packaging]]
 Explain what happens when packaging a project with Mutable assets.
 
+
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232089536-9b0a0bfd-146a-4254-8afd-8e661f7f2b58.png">
+
+
 #### [[Customizable Object states|States]]
 What are the Customizable Object states and how they can be used to adjust the data and performance to each use case in your game.
 
@@ -82,7 +89,7 @@ What are the Customizable Object states and how they can be used to adjust the d
 #### [[Level of Detail|Level of Detail]]
 How to use the different features to LOD your data.
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
 #### [[Texture Streaming|Texture-Streaming]]
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
@@ -106,25 +113,35 @@ How to use Mutable with data-driven procedurally generated user interfaces.
 ## User Reference
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232095919-d64c1db6-6579-471c-b743-cd82219c406d.png">
+
+
 #### [[How To...|How-To]]
 Step by step guides for common uses.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232082393-ba7ae0c7-8d73-4411-ae77-d8b3ba92f7df.png">
+
+
 #### [[Node Reference|Node Reference]]
 Description of all available nodes and their options.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
+
+
 #### [[Texture Layouts|Texture Layouts]]
 Management of UV coordinates by Mutable.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232091037-2986082b-babb-46f9-be1a-aa4f028ec4a6.png">
+
+
 #### [[Baking Instances|Baking-Instances]]
 Tools to generate static characters assets inside the editor.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232087467-41cc043b-0f57-4bce-8a10-149d42ce3993.png">
+
+
 #### [[Populations and Crowds|Populations]]
 Tools to generate crowds of mutable objects with specific conditions and constraints.
 
