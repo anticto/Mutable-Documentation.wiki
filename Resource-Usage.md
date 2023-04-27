@@ -24,5 +24,7 @@ The amount of working memory used by Mutable depends directly on the Customizabl
 
 
 TODO: add examples based on the demo.
+
 TODO: add details about the object profiler
+
 TODO: add details about the related compilation options.
