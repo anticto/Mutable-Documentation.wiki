@@ -53,22 +53,22 @@ What is the interaction of Mutable's morph system with Unreal Engine's?
 Describe the interaction of Unreal's physics and clothing data with Mutable.
 
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
-
 #### [[Grooms|Grooms]]
 Explain how to use Unreal Engine's grooms with Mutable.
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
 #### [[MetaHuman|MetaHuman]]
 Can mutable work with MetaHuman data?
 
 ## Performance
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Resource usage|Resource-Usage]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Packaging projects|Packaging]]
 Explain what happens when packaging a project with Mutable assets.
 
@@ -77,7 +77,8 @@ Explain what happens when packaging a project with Mutable assets.
 What are the Customizable Object states and how they can be used to adjust the data and performance to each use case in your game.
 
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Level of Detail|Level of Detail]]
 How to use the different features to LOD your data.
 
@@ -85,17 +86,20 @@ How to use the different features to LOD your data.
 #### [[Texture Streaming|Texture-Streaming]]
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Storage and replication|Storage-And-Replication]]
 How are customized objects stored and replicated on the network?
 
 ## Productivity
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Example workflows|Workflows]]
 Description of how the different ways of using Mutable work, and how to set them up.
 
-<img align="left" width="100" height="100" src="https://docs.unrealengine.com/5.1/Images/making-interactive-experiences/artificial-intelligence/mass-entity/mass-avoidance/ma-topic-Image1.webp">
+
+
 #### [[Procedural User Interfaces|User-Interface]]
 How to use Mutable with data-driven procedurally generated user interfaces.
 
