@@ -10,7 +10,7 @@ When used at runtime to create assets from CustomizableObjects, Mutable is an en
 * Disk streaming bandwidth
   * Mutable will be loading its own data when the construction of a character is on-going. This uses the Unreal disk streaming system.
 
-# When does Mutable work
+## When does Mutable work
 
 All Mutable operations (instance generation or update) work in sequence: there are never 2 operations happening at the same time. For this reason all operations must be treated as asynchronous. There are callbacks to notify when they are completed. 
 
@@ -18,4 +18,6 @@ When the parameters of a CustomizableObjectInstance are changed an explicit call
 
 Mutable can be used integrated with Unreal's texture streaming functionality. When doing this, Mutable will queue work whenever a new texture mipmap is requested by the texture streaming system. This also happens sequentially with normal instance updates.
 
-# Memory and caches
+## Memory and caches
+
+The amount of working memory used by Mutable depends directly on the CustomizableObject being built. A ballpark estimation of the higher limit is around 2 times the memory for the the biggest generated texture in uncompressed format, or the biggest mesh. This however depends on the operations done to the textures, the use of UV layout blocks, or the CustomizableObject compilation settings. 
