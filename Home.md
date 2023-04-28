@@ -29,7 +29,7 @@ List of common inquires and requests.
 
 ## Integration
 
-<img align="left" width="15%" height="15%" src="https://user-images.githubusercontent.com/57942474/232086542-da02390a-9ff3-4cfe-9fd6-c002e45c64e6.png">
+<img align="left" width="15%" height="15%" src="https://user-images.githubusercontent.com/57942474/235124028-aa1c3433-8a8d-4173-8218-728a538f43bb.png">
 
 
 #### [[Using Mutable from C++|Using-Mutable-from-Code]]
