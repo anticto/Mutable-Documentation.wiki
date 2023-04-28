@@ -57,7 +57,8 @@ What is the interaction of Mutable's morph system with Unreal Engine's?
 #### [[Physics and clothing|Physics-And-Clothing]]
 Describe the interaction of Unreal's physics and clothing data with Mutable.
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235161481-3550abcb-72ea-4d8d-a4bd-22ae6f3b64df.png">
+
 
 #### [[Grooms|Grooms]]
 Explain how to use Unreal Engine's grooms with Mutable.
