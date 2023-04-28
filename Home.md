@@ -111,6 +111,8 @@ How are customized objects stored and replicated on the network?
 ## Productivity
 
 
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235158696-d3848ac5-de22-4c5c-9746-0db5180e61af.png">
+
 
 #### [[Example workflows|Workflows]]
 Description of how the different ways of using Mutable work, and how to set them up.
