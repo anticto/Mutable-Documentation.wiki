@@ -102,6 +102,8 @@ How to use the different features to LOD your data.
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
 
 
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156225-ba0570d4-c59f-476c-b263-45e28f6be1b8.png">
+
 
 #### [[Storage and replication|Storage-And-Replication]]
 How are customized objects stored and replicated on the network?
