@@ -72,7 +72,9 @@ Can mutable work with MetaHuman data?
 #### [[Resource usage|Resource-Usage]]
 Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
+
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235126924-c677f74f-5c8e-4e60-be71-906eb873e6f2.png">
+
 
 #### [[Packaging projects|Packaging]]
 Explain what happens when packaging a project with Mutable assets.
