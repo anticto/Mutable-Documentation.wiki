@@ -95,6 +95,8 @@ What are the Customizable Object states and how they can be used to adjust the d
 #### [[Level of Detail|Level of Detail]]
 How to use the different features to LOD your data.
 
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235154762-fe9e173f-d4a8-48b8-8831-55696405493c.png">
+
 
 #### [[Texture Streaming|Texture-Streaming]]
 Explanation of the Mutable settings that control the streaming of textures and progressive generation.
