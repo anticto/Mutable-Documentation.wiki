@@ -29,7 +29,7 @@ List of common inquires and requests.
 
 ## Integration
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235124802-3165e950-b0f9-439b-8ab6-d7c1af06285c.png">
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235125297-bd28a3d1-46f3-49cc-a570-9f94312fd3dc.png">
 
 
 
