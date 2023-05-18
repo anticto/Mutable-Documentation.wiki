@@ -1,0 +1,31 @@
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/48682753-d32a-4ad2-bb8c-c9203528e546)
+
+***
+
+## Function
+
+Make a colored texture with transparency from four grayscale textures that represent the values of each RGBA channel.
+
+***
+
+## Use Cases
+
+Rebuild an image separated from a [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-to-channels/|texture to channels node]] after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
+
+***
+
+## Input Pins
+
+**R:** Grayscale texture that represents the red value of the final texture. White for maximum red, black for no red value, grayscale for middle values.
+
+**G:** Grayscale texture that represents the green value of the final texture. White for maximum green, black for no green value, grayscale for middle values.
+
+**B:** Grayscale texture that represents the blue value of the final texture. White for maximum blue, black for no blue value, grayscale for middle values.
+
+**A:** Grayscale texture that represents the alpha value of the final texture. White for fully opaque, black for fully transparent, grayscale to represent middle values.
+
+***
+
+## Output Pins
+
+**Image:** Texture resulting from taking the four input textures as color + alpha channels.
