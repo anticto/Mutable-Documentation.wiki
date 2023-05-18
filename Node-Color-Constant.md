@@ -1,9 +1,9 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2101253e-de74-49a8-9cca-85aa3762620f)
 
-{F105142, size=full}
+***
 
----
-==Function==
+## Function
+
 Define a constant color value.
 
 ***
