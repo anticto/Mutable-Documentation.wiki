@@ -29,20 +29,21 @@ Bellow is presented a simple example where all three types of values are changed
 
 (NOTE) Something to remark is that **the resolution of the image does not get modified but the contents of it do**. So, the output texture will have the same resolution of the original image if, for example, we scale it.
 
----
-==Input Pins==
+***
 
-**Base Texture : ** Input texture used as base for the transformation operation.
+## Input Pins
 
-**Offset X : ** Offset value to be set on the image's X axis. 
+**Base Texture** : Input texture used as base for the transformation operation.
 
-**Offset Y : ** Offset value to be set on the image's Y axis. 
+**Offset X** : Offset value to be set on the image's X axis. 
 
-**Scale X : ** Scale value to be applied over the X axis of the image. 
+**Offset Y** : Offset value to be set on the image's Y axis. 
 
-**Scale Y : ** Scale value to be applied over the Y axis of the image.
+**Scale X** : Scale value to be applied over the X axis of the image. 
 
-**Rotation : ** Value used to set the rotation of the output image.
+**Scale Y** : Scale value to be applied over the Y axis of the image.
+
+**Rotation** : Value used to set the rotation of the output image.
 
 ***
 
