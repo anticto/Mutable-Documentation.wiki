@@ -18,10 +18,6 @@ Let the user modify the morph applied allowing for intermediate values.
 
 **Parameter UI Metadata:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to the float parameter.
 
-## Input Pins
-
-**(description image name):** One appears for each Description Image array item created with its defined name. This parameter description can be used from code and from blueprints to setup the UI slider defined by this number. Mostly useful when the number is associated to a color bar.
-
 ## Output Pins
 
 **Value:** Rational number currently set as parameter. Runtime modifiable.
