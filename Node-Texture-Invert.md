@@ -4,7 +4,7 @@
 
 ## Function
 
-Inverts the colors of a base texture in [[ https://mutable.games | Mutable Character Customization System ]] for UE4.
+Inverts the colors of a texture.
 
 ***
 
