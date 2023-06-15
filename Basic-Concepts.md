@@ -105,7 +105,7 @@ Each Group has a Group Type which can be one of the followings:
 
 A big CustomizableObject can be split into several assets. This is very important when multiple users work in the same data and also for version control. There are 2 features to assist with this:
 
-- Child Objects can select as parent an Object Group in a different asset, instead of directly connecting them in a graph. See the [[ Object Group || Node-Object-Group ]] and [[ Child Object | Node-Child-Object ]] node reference  for details.
+- Child Objects can select as parent an Object Group in a different asset, instead of directly connecting them in a graph. See the [[ Object Group | Node-Object-Group ]] and [[ Child Object | Node-Child-Object ]] node reference  for details.
 - There are special diagram nodes to [[ export | Node-Export-Pin ]] and [[ import | Node-Import-Pin ]] connections  from the graph in other assets.
 
 This is useful for editor data, but it has nothing to do with data streaming in packaged games. Data streaming for packaged games will happen regardless of whether the CustomizableObject is split into multiple assets or not.
@@ -125,7 +125,7 @@ These two types of object interactions use the Tag system. You can define your o
 # Texture Layouts
 {anchor #texture-layout-concept}
 
-Mutable can merge material meshes from several objects into a single material. It can also remove mesh fragments from existing materials. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ mutable/unreal-engine-4/user-documentation/nodes/mesh-layout/ | texture layout ]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
+Mutable can merge material meshes from several objects into a single material. It can also remove mesh fragments from existing materials. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ texture layout | Node-Mesh-Layout]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
 
 (WARNING) Several usage examples of this can be found in the [[ Texture Layout | Texture-Layouts ]] page in the [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference) section.
 
