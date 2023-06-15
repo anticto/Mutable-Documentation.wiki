@@ -76,7 +76,7 @@ Can mutable work with MetaHuman data?
 
 
 #### [[Resource usage|Resource-Usage]]
-Describe how Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
+How Mutable works internally: what memory, CPU, GPU and disk resources are used and when.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235159477-37a58b05-0d07-4a10-9b3d-71d231c87248.png">
