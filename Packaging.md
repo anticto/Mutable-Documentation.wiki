@@ -6,6 +6,7 @@ Additionally, all mesh and texture data used by the CustomizableObjects is proce
 - assets that have other references outside the CustomizableObject graph.
 - assets marked as "pass-through" (Mutable doesn't really touch them).
 - Materials set in Material nodes.
+
 All these will also be packaged as standard Unreal assets.
 
 CustomizableObject assets are always recompiled during packaging. The compilation options are taken from the Base object asset, but with full optimization and texture compression always enabled.
