@@ -9,7 +9,7 @@ The general recommendation (and also the default behavior) is: **Enable texture 
 
 Mutable already disables texture streaming for [[States|States]] with TextureCompressionStrategy set to None. This is an heuristic that assumes that uncompressed textures will only be used in CustomizableObject States that prioritize low update latency and popping is not allowed (for example changing the skin color in a lobby). This may be changed in the future to make it explicit and controllable by the user. 
 
-Additionally, global Mutable texture streaming can be enabled or disabled with the CVar: mutable.EnableMutableProgressiveMipStreaming. At runtime it can also be controlled with the following method: `UCustomizableObjectSystem::SetProgressiveMipStreamingEnabled(bool bIsEnabled)`.
+Additionally, global Mutable texture streaming can be enabled or disabled with the CVar `mutable.EnableMutableProgressiveMipStreaming`. At runtime it can also be controlled with the following method: `UCustomizableObjectSystem::SetProgressiveMipStreamingEnabled(bool bIsEnabled)`.
 
 
 
