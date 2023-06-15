@@ -8,6 +8,9 @@ The exceptions are:
 - assets that have other references outside the CustomizableObject graph.
 - assets marked as "pass-through" (Mutable doesn't really touch them).
 - Materials set in Material nodes.
+- Skeletons
+- Reference Meshes
+- Baked instances, which in fact are no longer Mutable assets.
 
 All these will also be packaged as standard Unreal assets.
 
