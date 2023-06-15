@@ -3,7 +3,7 @@
 * [Basic concepts](https://github.com/anticto/Mutable-Documentation/wiki/basic-concepts)
 * [Frequently asked questions](https://github.com/anticto/Mutable-Documentation/wiki/faq)
 
-[Integration](https://github.com/anticto/Mutable-Documentation/wiki/integration)
+[Integration](https://github.com/anticto/Mutable-Documentation/wiki#integration)
 * [Using Mutable from C++](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-code)
 * [Using Mutable from Blueprint](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-blueprint)
 * [Real-time morphs](https://github.com/anticto/Mutable-Documentation/wiki/real-time-morphs)
@@ -11,7 +11,7 @@
 * [Grooms](https://github.com/anticto/Mutable-Documentation/wiki/grooms)
 * [MetaHuman](https://github.com/anticto/Mutable-Documentation/wiki/metahuman)
 
-[Performance](https://github.com/anticto/Mutable-Documentation/wiki/performance)
+[Performance](https://github.com/anticto/Mutable-Documentation/wiki#performance)
 * [Resource usage](https://github.com/anticto/Mutable-Documentation/wiki/resource-usage)
 * [Packaging projects](https://github.com/anticto/Mutable-Documentation/wiki/packaging-projects)
 * [Customizable Object States](https://github.com/anticto/Mutable-Documentation/wiki/States)
@@ -19,15 +19,15 @@
 * [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/Texture-Streaming)
 * [Storage and replication](https://github.com/anticto/Mutable-Documentation/wiki/storage-and-replication)
 
-[Productivity](https://github.com/anticto/Mutable-Documentation/wiki/productivity)
+[Productivity](https://github.com/anticto/Mutable-Documentation/wiki#productivity)
 * [Example workflows](https://github.com/anticto/Mutable-Documentation/wiki/example-workflows)
 * [Procedural User Interfaces](https://github.com/anticto/Mutable-Documentation/wiki/User-Interface)
 
-[User Reference](https://github.com/anticto/Mutable-Documentation/wiki/user-reference)
+[User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference)
 * [How To...](https://github.com/anticto/Mutable-Documentation/wiki/how-to)
 * [Node Reference](https://github.com/anticto/Mutable-Documentation/wiki/node-reference)
 * [Texture Layouts](https://github.com/anticto/Mutable-Documentation/wiki/texture-layouts)
 * [Baking Instances](https://github.com/anticto/Mutable-Documentation/wiki/baking-instances)
 * [Populations and Crowds](https://github.com/anticto/Mutable-Documentation/wiki/Populations)
 
-[Demo project](https://github.com/anticto/Mutable-Documentation/wiki/demo-project)
+[Demo project](https://github.com/anticto/Mutable-Documentation/wiki#demo-project)
