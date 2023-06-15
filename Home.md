@@ -89,7 +89,7 @@ Explain what happens when packaging a project with Mutable assets.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232089536-9b0a0bfd-146a-4254-8afd-8e661f7f2b58.png">
 
 
-#### [[Customizable Object states|States]]
+#### [[Customizable Object States|States]]
 What are the Customizable Object states and how they can be used to adjust the data and performance to each use case in your game.
 
 
