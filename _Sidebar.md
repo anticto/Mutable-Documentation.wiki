@@ -16,7 +16,7 @@
 * [Packaging projects](https://github.com/anticto/Mutable-Documentation/wiki/packaging-projects)
 * [Customizable Object states](https://github.com/anticto/Mutable-Documentation/wiki/States)
 * [Level of Detail](https://github.com/anticto/Mutable-Documentation/wiki/level-of-detail)
-* [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/texture-streaming)
+* [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/Texture-Streaming)
 * [Storage and replication](https://github.com/anticto/Mutable-Documentation/wiki/storage-and-replication)
 
 [Productivity](https://github.com/anticto/Mutable-Documentation/wiki/productivity)
