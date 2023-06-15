@@ -9,13 +9,13 @@ In the Editor Preview Instance, you can choose which state to use by using the S
 
 ## Runtime Parameters
 The Runtime Parameters array defines the set of parameters that Mutable will use to optimize a given State. Each of these parameters can be of the following types:
-- [[mutable/unreal-engine-4/user-documentation/nodes/object-group/|Group Object Nodes]]
-- [[mutable/unreal-engine-4/user-documentation/nodes/float-parameter/|Float Parameter Node]]
-- [[mutable/unreal-engine-4/user-documentation/nodes/enum/|Enum Parameter Node]] 
-- [[mutable/unreal-engine-4/user-documentation/nodes/color-parameter/|Color Parameter Node]]
-- [[mutable/unreal-engine-4/user-documentation/nodes/texture-parameter/| Texture Parameter Node]]
-- [[mutable/unreal-engine-4/user-documentation/nodes/projector-parameter/|Projector Parameter Node]]
-- [[mutable/unreal-engine-4/user-documentation/nodes/group-projector-parameter/|Group Projector Parameter Node]].
+- [[ Object Group | Node-Object-Group ]]
+- [[ Float Parameter | Node-Float-Parameter ]]
+- [[ Enum Parameter | Node-Enum-Parameter ]]
+- [[ Color Parameter | Node-Color-Parameter ]]
+- [[ Texture Parameter | Node-Texture-Parameter ]]
+- [[ Projector Parameter | Node-Projector-Parameter ]]
+- [[ Group Projector Parameter | Node-Group-Projector-Parameter ]]
 
 The Runtime Parameters array can be found on the bottom of the Base Object and Child Object properties details:
 
