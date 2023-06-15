@@ -103,7 +103,7 @@ How to use the different features to LOD your data.
 
 
 #### [[Texture Streaming|Texture-Streaming]]
-Explanation of the Mutable settings that control the streaming of textures and progressive generation.
+Interactions between Mutable and the Unreal Engine the texture streaming.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156479-7bdbb592-ba59-42cf-a0f2-379ddfc44afb.png">
