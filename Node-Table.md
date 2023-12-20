@@ -1,5 +1,6 @@
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/69459179/0b4cf2b1-5860-4917-9b34-56a6fb0626b3)
+<p align="center">
+<img width = 450 src="https://github.com/anticto/Mutable-Documentation/assets/69459179/0b4cf2b1-5860-4917-9b34-56a6fb0626b3">
+</p align="center">
 
 ## Function
 Generates a pin for each column of the selected Data Table asset. Each row of the table represents a variation of the asset.
