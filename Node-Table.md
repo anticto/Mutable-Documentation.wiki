@@ -8,7 +8,7 @@ Generates a pin for each column of the selected Data Table asset. Each row of th
 Generate multiple variations of assets with a single node.
 
 ## Node Properties
-<img align=left width = 385 src="https://github.com/anticto/Mutable-Documentation/assets/69459179/035a7ba1-d0c6-4c69-b35f-c826860427aa">
+<img align=left width = 450 src="https://github.com/anticto/Mutable-Documentation/assets/69459179/035a7ba1-d0c6-4c69-b35f-c826860427aa">
 
 **Parameter Name:** Name of the parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
