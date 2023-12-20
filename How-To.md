@@ -14,6 +14,7 @@
 - [[ Adjust the editor previews of your Customizable Objects ]]
 - [[ Create states and data driven user interfaces]]
 - [[ Use mesh morph stack nodes]] 
+- [[ Use Data Tables with Table Nodes ]] 
 
 
 
