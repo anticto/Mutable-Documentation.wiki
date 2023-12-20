@@ -6,7 +6,7 @@
 - [[ Export Pin | Node-Export-Pin ]]
 - [[ Import Pin | Node-Import-Pin ]]
 - [[ Variation | Node-Variation ]]
-- [[ Node Table ]]
+- [[ Table ]]
 
 #### Customizable Objects
 - [[ Base Object | Node-Base-Object ]]
