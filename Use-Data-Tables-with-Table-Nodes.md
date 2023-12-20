@@ -19,10 +19,11 @@ There are some assets that require some conditions to work in a Table Node:
   * Same number of Materials.
   * Same Material Slot structure (All material sections should be in the same position).
 
-![image28](https://github.com/anticto/Mutable-Documentation/assets/69459179/0482c2f2-a21e-46ee-8a2e-876a4219c464)
+  ![image28](https://github.com/anticto/Mutable-Documentation/assets/69459179/0482c2f2-a21e-46ee-8a2e-876a4219c464)
+
   * Same Layout Structure.
 
-![image20](https://github.com/anticto/Mutable-Documentation/assets/69459179/2c143a8a-2ab0-4c4a-9ab9-97b40dd89c16)
+  ![image20](https://github.com/anticto/Mutable-Documentation/assets/69459179/2c143a8a-2ab0-4c4a-9ab9-97b40dd89c16)
 
 * Material Instances can modify parameters of a Material Asset. Mutable must know which parameters are going to be modified in a Material Instance Column. To do so, we have to select all the modifiable values that our material instances will modify in the Default Material Instance. For example, if the Material Instance of the Row 3 modifies the parameter A, and the Material Instance of the Row 6 modifies the parameter B, we should set as modifiable the parameters A and B in the Default Material Instance.
 
