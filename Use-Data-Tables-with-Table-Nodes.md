@@ -1,11 +1,16 @@
 ## How to use table nodes
 
-This article explains how to create and use a [[Table Node]] to create variations of objects with similar characteristics.
+This article explains how to create and use a [[Table Node | Node-Table]] to create variations of objects with similar characteristics.
 
 ### Required Assets
 There are two assets required to create a Table Node :
 * **UDataTable:** This asset will store all the asset of the different variations. Each column will represent a pin in our Table Node and each row a variation for our objects.
+
+![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
+
 * **UStruct:** This asset will determine the structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allow us to select the Default Asset which helps set similar properties between all the assets of the same column.
+
+![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
 
 ### Before Start
 There are some assets that require some conditions to work in a Table Node:
@@ -13,6 +18,11 @@ There are some assets that require some conditions to work in a Table Node:
   * Same number of LODs.
   * Same number of Materials.
   * Same Material Slot structure (All material sections should be in the same position).
+
+![image28](https://github.com/anticto/Mutable-Documentation/assets/69459179/0482c2f2-a21e-46ee-8a2e-876a4219c464)
+  * Same Layout Structure.
+
+![image20](https://github.com/anticto/Mutable-Documentation/assets/69459179/2c143a8a-2ab0-4c4a-9ab9-97b40dd89c16)
 
 * Material Instances can modify parameters of a Material Asset. Mutable must know which parameters are going to be modified in a Material Instance Column. To do so, we have to select all the modifiable values that our material instances will modify in the Default Material Instance. For example, if the Material Instance of the Row 3 modifies the parameter A, and the Material Instance of the Row 6 modifies the parameter B, we should set as modifiable the parameters A and B in the Default Material Instance.
 
@@ -23,9 +33,15 @@ If we want to create a mesh variation with a Node Table first, as we said, we ne
 * **Default Values:** In this tab we are going to define the default values for each variable of the struct.
 > Important: All UObject variables of the struct must have a default value, otherwise the variable won't appear in the node.
 
+![image5](https://github.com/anticto/Mutable-Documentation/assets/69459179/8a5f4e62-30ea-4d35-820d-34971726fa0d)
+
 As we already have a default variable created we are going to use it for our mesh. To do so, we have to select the drop down menu which specifies the type of our variable. We are going to search for Skeletal Mesh and the create a **Soft Class Reference". We are going to name our mesh variable "Hair Mesh" which would be the name of the column in our Data Table and the name of our pin in the Table Node.
 
+![image14](https://github.com/anticto/Mutable-Documentation/assets/69459179/51663501-d35e-4156-bfcb-03c0f3f9089b)
+
 Once we have our first variable, we have to select a Default Value for it in the "Default Values" tab. Take into account that the Default Variable will be the reference mesh for all the meshes of the same column of our Data Table. That means that all the meshes of the same column will have the same Layout and also they should have the same amount of LODs and Materials (Sections). I will select the asset "Bandit_Hair_Backwards" for this example.
+
+![image21](https://github.com/anticto/Mutable-Documentation/assets/69459179/38b75c45-b1b6-4afc-8787-5c94b3afe1b9)
 
 At this point we already set up our Structure. Now it's time to create and set up our Data Table. To do so, we right click on the content browser and we type "Data Table" in the context menu (Context Menu -> Miscellaneous ->Data Table). We are going to name it "ExampleDataTable". If we open it, we will see that there are three tabs:
 
@@ -33,51 +49,89 @@ At this point we already set up our Structure. Now it's time to create and set u
 * **Data Table Details:** Tab with some information of the table. We are going to ignore it.
 * **Row Editor:** Tab to select the assets that we want to use for each row.
 
+![image10](https://github.com/anticto/Mutable-Documentation/assets/69459179/7845f0fc-a0ba-41db-97fc-31eabedf02be)
+
 Now is time to fill our Data Table to create some mesh variations. To do so, first we have to add a new row by clicking on the "+ Add". This will create a new row with the default values. We are going to keep the mesh with the default value and we are going to change the row name to "Backwards". This name is the one that will appear in the variation selector of our UI.
+
+![image22](https://github.com/anticto/Mutable-Documentation/assets/69459179/2e78c1bd-bc44-4506-bbdc-3d873531a754)
 
 We are going to create two new rows with the following Skeletal Meshes: "Bandit_Hair_Greek" & "Bandit_Hair_Sir".
 
+![image19](https://github.com/anticto/Mutable-Documentation/assets/69459179/d78bd6c9-b653-4bec-bd75-18f8ecf0fe93)
+
 Now we have our Data Table set up. It is time to create our Customizable Object and test our Table Node. We are going to name our Customizable Object "TableNodeCustomizableObject". Once we have opened our Customizable Object, we need to create two nodes: a Table Node and a Material Node.
+
+![image9](https://github.com/anticto/Mutable-Documentation/assets/69459179/c6ed435b-d5a4-415e-b167-1f7ec2f1cf6b)
 
 Our Table Node doesn't have any pin because it doesn't have any Data Table assigned. To select a Data Table for our Table Node we have to click on the node and then fill the property Table, in the Node Properties tab, with our Data Table "ExampleDataTable". We will name the parameter as "Hair".
 
+![image12](https://github.com/anticto/Mutable-Documentation/assets/69459179/96b78dd2-b44b-4e46-a77d-66044e39a890)
+
 We will see how the node refreshes automatically after select the Data Table and our mesh pins appear.
+
+![image6](https://github.com/anticto/Mutable-Documentation/assets/69459179/18072c21-9d61-4836-945b-7b0e09a72f64)
 
 Now we can connect the first LOD pin to the Material Node and connect the Material Node to the Base Object Node. We will select the material "HairMaterial" for our Material Node and then we will compile our Customizable Object.
 
+![image17](https://github.com/anticto/Mutable-Documentation/assets/69459179/67d76b4b-d55c-412e-8f7b-21538121792d)
+
 #### Results
-TODO
+<img width="646" alt="image27" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/e5a9c59c-d2f1-424c-a20a-80274bc388c2">
 
 ### Texture, Colors and Float Variations
 We can see in the results of the previous example that there are some visual artifacts in the Greek and Sir meshes. This is because we are using the same textures (Roughness, Normal, Details) for all the meshes and we should not. With the Table Node we can also create texture variations. To do so, we are going to create three new Texture 2D variables (Soft Object References) in our struct, one for each texture of the material (Roughness, Normal, Details). The default values would be: "Bandit_HairBackwards_D", "Bandit_HairBackwards_N", "Bandit_HairBackwards_R". We will also add a color variation to distinguish each type of hair. To do so, we will have to create a Linear Color variable and we will let the black color as default.
 
+![image25](https://github.com/anticto/Mutable-Documentation/assets/69459179/b9af4989-ca35-489a-b240-e08feeb1a925)
+
 Each new variable has created a new column in our Data Table, let's fill each row with the corresponding textures and colors. For the backward hair we will use the default values. For the greek hair we will us a brown color and the following textures: "Bandit_HairGreek_D", "Bandit_HairGreek_N", "Bandit_HairGreek_R". For the Sir hair we will us a white color and the following textures: "Bandit_HairSir_D", "Bandit_HairSir_N", "Bandit_HairSir_R".
+
+![image7](https://github.com/anticto/Mutable-Documentation/assets/69459179/a3bd2b51-0249-435b-b553-a8575f50674a)
 
 If we refresh our Table Node our new pins will appear.
 
+![image15](https://github.com/anticto/Mutable-Documentation/assets/69459179/1baabbd3-6137-4153-8453-4b938ad6b433)
+
 Let's connect these textures to our Material Node and compile. For the color parameter of the Material Node we will generate a texture by linking our color parameter and the Texture_D to a Texture Layer Node.
+
+![image18](https://github.com/anticto/Mutable-Documentation/assets/69459179/694154f8-6ca1-4758-9504-3a3f2a029a0c)
 
 We could also use a float variable to control some float parameters of the material, like the metallic parameter.
 
+![image26](https://github.com/anticto/Mutable-Documentation/assets/69459179/b7969d4f-1456-4bf6-a9dd-aa727e248e92)
+
 #### Results
-TODO
+<img width="928" alt="image3" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/f474cbb2-024b-4483-811d-948634366b86">
+
 
 ### Using Material Instances as Presets 
 We can use material instances to clean a little bit the graph and have better control of the variations. To do so, we are going to delete all the textures, floats and color variables from our structure. Then, we will create a material instance variable (Soft Object Reference). We are going to name it "Hair Material".
 However, before selecting a material instance, we have to create them. We will create three material instances from our material "HairMaterial": "HairMaterialBackwards", "HairMaterialGreek" and "HairMaterialSir". In each of this instances we will modify the parameters to match the values from the last example.
 
+![image16](https://github.com/anticto/Mutable-Documentation/assets/69459179/8e2ca8b2-cc47-46eb-bb91-a782c2c28bce)
+
+![image2](https://github.com/anticto/Mutable-Documentation/assets/69459179/5fa504c1-6968-4cc7-a95c-f7bea9cab398)
+
 Now that we have our material instances, we have to select a default value (we will use the "HairMaterialBackwards") for our Structure and then, fill the values of our Data Table rows. Once we have all set up, we will have to refresh our Table Node. All the texture pins will disappear and a Material Pin will appear. Link this material pin to the Table Material pin of the Material Node and compile.
+
+![image1](https://github.com/anticto/Mutable-Documentation/assets/69459179/5c3f310a-58c2-4df4-a786-ae0ff7b74963)
 
 > Important: All the instances of the row should be instances of the same material base as the Default Value instance.
 
 > Important: The Default Value instance has to be an instance of the same material base than the material instance of the Material Node.
+
 #### Results
+<img width="928" alt="image3" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/741c6543-9698-4616-b953-98b2e4ed7f7d">
 
 ### Anim Instances & Anim Slots
 Now, we can select which animation instance and an animation slot we want to use for a Skeletal Mesh from the Skeletal Mesh Node properties tab. We can do the same from the Table Node but in a different way. We have to indicate somehow, which animation will use each of the skeletal meshes of a column (and which slot). But first, we have to create two new variables in our Structure. An Anim Instance variable, which has to be a Soft Class Reference, and an Integer variable.
 
+![image4](https://github.com/anticto/Mutable-Documentation/assets/69459179/e2bd2892-c165-482f-b921-5a0f9c98c8ba)
+
 > NOTE: We won't see new pins in our Table Node if we refresh it, because these variables do not need a pin.
 
 Once we have added these new variables, we can fill the information in the Data Table. Then, to indicate which animation instance and slot index uses a skeletal mesh, we have to use the Table Node properties tab. In the "Layout Editor" section we will see that if we select a mesh column in the "Column" parameter, two new combobox will appear. In this combobox we will have to select the Animation Instance and the Animation Slot columns that the Skeletal Mesh Column will use. Each Skeletal Mesh of the column will use the Animation Instance and Animation Slot of its same row.
+
+![image11](https://github.com/anticto/Mutable-Documentation/assets/69459179/01314a4d-5a5b-4072-9540-61b537024e08)
+
 
 
