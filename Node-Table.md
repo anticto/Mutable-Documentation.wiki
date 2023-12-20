@@ -50,3 +50,5 @@ This node will generate an output pin for each column of the Data Table asset se
 * Integers. The node won't generate a pin for this type of variable as it has to be managed from the node properties tab.
 * Floats.
 * Linear Colors.
+
+> [[Tutorial|Use-Data-Tables-with-Table-Nodes]]
