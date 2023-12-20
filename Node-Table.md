@@ -1,5 +1,6 @@
 
-TODO (Image)
+![image](https://github.com/anticto/Mutable-Documentation/assets/69459179/0b4cf2b1-5860-4917-9b34-56a6fb0626b3)
+
 ## Function
 Generates a pin for each column of the selected Data Table asset. Each row of the table represents a variation of the asset.
 
@@ -7,6 +8,7 @@ Generates a pin for each column of the selected Data Table asset. Each row of th
 Generate multiple variations of assets with a single node.
 
 ## Node Properties
+<img align=left width = 385 src="https://github.com/anticto/Mutable-Documentation/assets/69459179/035a7ba1-d0c6-4c69-b35f-c826860427aa">
 
 **Parameter Name:** Name of the parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
@@ -33,6 +35,8 @@ Generate multiple variations of assets with a single node.
 **Layout Strategy:** Select the texture layout packing strategy. The strategy can be "Resizable Layout" or "Fixed Layout".
 
 **Block Editor:** Click and drag the yellow squares to move a block around. Click and drag the small purple dot at the lower right corner to change the size of that block. The UV layout that is overlayed in the block editor comes from the skeletal mesh that this layout node is connected to.
+
+<br>
 
 ## Output Pins
 This node will generate an output pin for each column of the Data Table asset selected on the node properties. The name of the pin will be the name of the column ("column name" + "information" for meshes).
