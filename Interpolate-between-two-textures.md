@@ -22,7 +22,7 @@ The assets used in this example can be found in the [Legacy Village Demo](https:
 
 In this example, the Customizable Object asset is named "Texture Interpolation", the Reference Skeletal is "Texture Interpolation_BaseBody", the Material is called “TextureInterpolation_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one. Link the “Mesh” connections between them, but leave the “Base Color” disconnected.
 
-2. The objective of this example is to interpolate between two textures, the base skin and the sunburned skin one and control its gradation by moving a slider. To begin with, a [Texture Interpolate](https://github.com/anticto/nodes/texture-interpolate/index.html) node must be created from the “Base Color” connection of the Material node.
+2. The objective of this example is to interpolate between two textures, the base skin and the sunburned skin one and control its gradation by moving a slider. To begin with, a [Texture Interpolate](Node-Texture-Interpolate) node must be created from the “Base Color” connection of the Material node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/56ebaee2-ca26-4794-8556-46d849d40cc1)
 
@@ -44,7 +44,7 @@ In this example, the Parameter Name is “Sunburned Skin” and the “Default V
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/15869488-ebe5-499e-94a2-a8d1fc3f909b)
 
-7. Finally, the second target must be set up. Create a [Texture](https://github.com/anticto/nodes/texture/index.html) from the “Target 1” connection of the Texture Interpolate node.
+7. Finally, the second target must be set up. Create a [Texture](Node-Texture) from the “Target 1” connection of the Texture Interpolate node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e8d6a443-3250-4249-901a-949d99da895c)
 
