@@ -94,52 +94,70 @@ The result of this example is a Customizable Object ready to have its own [Insta
 
 When working with material assets or material Instances which have parameters, the parameters are shown in the Material nodes. In this example, a Material node is set with a material instance with a base color texture parameter.
 
-The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject_MatParam_2"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject_MatParam_2"
 
 ### Assets required
 
-One material asset or material instance with a texture parameter
-One skeletal mesh (in this case, it has assigned the material instance used in the example)
+* One material asset or material instance with a texture parameter
+* One skeletal mesh (in this case, it has assigned the material instance used in the example)
 
 ### Steps
 
-Create a new Customizable Object.
-Inside Mutable Editor, set a Reference Skeletal Mesh in the Object Properties tab.
+1. Create a new Customizable Object.
+
+2. Inside Mutable Editor, set a Reference Skeletal Mesh in the Object Properties tab.
 In this example the mesh is "BaseObject_SingleMaterial_Param".
 
-Name the Base Object node.
+3. Name the Base Object node.
+
 In this example it is called "Material with parameter".
 
-Create a Material node and connect it to the Base Object node.
-Set the material asset with the parameter in the Material node in the Graph Node Properties tab. The parameter should now appear as a new soft blue connection in the Material node.
-imagen.png (276×927 px, 64 KB)
+4. Create a Material node and connect it to the Base Object node.
+
+5. Set the material asset with the parameter in the Material node in the Graph Node Properties tab. The parameter should now appear as a new soft blue connection in the Material node.
+
+[imagen.png (276×927 px, 64 KB)](https://work.anticto.com/file/data/djju2mhbdx55sfet57te/PHID-FILE-v7wlvyftkzjrmis4pgds/imagen.png)
+
 In this example, the material asset used is "BaseObject_Param". This material has a parameter called "Base Color" which appears in the Material node.
 
-Create a Skeletal Mesh node.
-Set a skeletal mesh in the Skeletal Mesh node in the Graph Node Properties tab. If the source skeletal mesh set has a material asset with a parameter assigned, Mutable detects it and shows its parameter as a new connection in the Skeletal Mesh node. This connection can be used to get the parameter value from the assigned material from the source skeletal mesh. Link its mesh connection to the Material node's one.
-imagen.png (172×1 px, 62 KB)
+6. Create a Skeletal Mesh node.
+
+7. Set a skeletal mesh in the Skeletal Mesh node in the Graph Node Properties tab. If the source skeletal mesh set has a material asset with a parameter assigned, Mutable detects it and shows its parameter as a new connection in the Skeletal Mesh node. This connection can be used to get the parameter value from the assigned material from the source skeletal mesh. Link its mesh connection to the Material node's one.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bffc3a58-aafa-4fd7-89c5-3e6c31913eb6)
+
 In this example, the skeletal mesh is "BaseObject_SingleMaterial_Param".
 
-imagen.png (718×630 px, 170 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a617138e-c598-48e1-9f9f-53d6b1ee8661)
+
 The source skeletal mesh has a material asset assigned. The material has one parameter called "Base Color".
 
-Connect the "Base Color" connection of the Skeletal Mesh node to the "Base Color" connection of the Material node. Compile the Customizable Object.
-imagen.png (159×922 px, 53 KB)
+8. Connect the "Base Color" connection of the Skeletal Mesh node to the "Base Color" connection of the Material node. Compile the Customizable Object.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a69737cb-a108-4984-9bfd-00abdb9f1b00)
+
 This example gets the value for the "Base Color" parameter from the value in the source skeletal mesh material.
 
 ### Setting the value of the parameter
 
-As the Material node has a connection from the parameter of the set material, it can be now connected to other nodes to change its value. In this bonus example, another texture is set as "Base Color".
+As the *Material* node has a connection from the parameter of the set material, it can be now connected to other nodes to change its value. In this bonus example, another texture is set as "Base Color".
 
 The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject_MatParam_3"
-From the "Base Color" connection in the Material node, create a [Texture](https://github.com/anticto/Mutable-Documentation/nodes/texture/index.html) node.
-imagen.png (293×917 px, 67 KB)
-With the Texture node selected, set a texture value in the Graph Node Properties tab.
-imagen.png (220×1 px, 70 KB)
+
+1. From the "Base Color" connection in the Material node, create a [Texture](https://github.com/anticto/Mutable-Documentation/nodes/texture/index.html) node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c96430d3-a5c8-4c29-8f93-101180d244a6)
+
+2. With the *Texture* node selected, set a texture value in the Graph Node Properties tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/610e313c-b0ac-44d9-99cd-ef07da6d7264)
+
 In this example, the texture selected is a color bar called "BaseObject_Colorful".
 
-Compile the Customizable Object.
-imagen.png (743×519 px, 270 KB)
+3.Compile the Customizable Object.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8fd4044c-e45f-4d6c-9042-27b46146fb48)
+
 The resulting mesh with the new texture value.
 
 ## Objects with more than one material
