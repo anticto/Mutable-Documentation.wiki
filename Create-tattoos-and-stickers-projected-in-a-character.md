@@ -1,25 +1,25 @@
 The same procedure explained in this article can be applied to create stickers projected on a different surface (for example cloth).
 
-== Overview
+## Overview
 
 This article explains different ways to project an image on a character's skin using  **Mutable** for Unreal Engine. The first two examples consist of constant projections of images, no adjustable by the end-user. The first example is the most basic one with just one image and the second one is an extension that allows switching between two tattoos. The third and fourth examples are more complex, not only because the projection can be controlled by the end-user but also they feature a planar and a cylindrical projection, each one in its related example.
 
 We recommend visiting the [Basic Concepts](Basic-Concepts) page before start creating any Customizable Object.
 
-== Constant Projection
+## Constant Projection
 
 This case explains how to project an image on a character's skin by using adjustable parameters of a projector to edit its size, rotation and placement. This example is the most basic one because it allows the artist to control the projector and, once compiled, the end-user cannot modify anything but the activation or deactivation of the tattoo itself.
 
 The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/Tattoo named "Tattoo"
 
-=== Assets required
+### Assets required
 
 * One material asset or material instance of a base character with two parameters (color and normal)
 * One skeletal mesh of the character with the previous material applied (one material, two parameters)
 * One texture with color and alpha channels (the image to project)
 The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/Tattoo
 
-=== Steps
+### Steps
 
 1. The first step is to create a basic [Customizable Object](Create-a-basic-Customizable-Object) asset with the Base Object, the Material and the Skeletal Mesh. Connect all the parameters with the same name.
 
@@ -117,16 +117,16 @@ Enable it. The tattoo should appear where the projection area crosses the skin�
 
 Step16_PreviewViewport.png (654×406 px, 186 KB)
 
-== Selectable Projection
+## Selectable Projection
 
 This example is an extension of the previous one. In this case, the nodes that allow switching between two or more images to project are explained in more detail. In the end, the result is similar to the previous one but with a drop-down menu of tattoo's images.
 
-=== Assets required
+### Assets required
 
 The same assets used in the previous example as well.
 A second texture with color and alpha channels (an image to project)
 
-=== Steps
+### Steps
 
 This example starts where the previous one finished.
 Check that the Source Graph tab is similar to this image below.
@@ -182,16 +182,16 @@ Step10B_BloodDrops.png (602×398 px, 191 KB)
 
 Step10C_Lys.png (630×397 px, 204 KB)
 
-== Projector Parameter (Planar)
+## Projector Parameter (Planar)
 
 This case introduces the Projector Parameter node that allows the end-user to control the projector while seeing the image projected in real-time. This node provides some adjustable features like the fading angles, explained in an extra step, and also the possibility to copy and paste the transformations from the instance projector (the end-user one) to the default one (the node one) and vice versa. Moreover, another way to create tattoos by using a mask texture and a color parameter is explained as additional information.
 
-=== Assets required
+### Assets required
 
 The same assets used in the first example as well.
 One texture only with an alpha channel (a mask texture)
 
-=== Steps
+### Steps
 
 This example starts where the first one finished.
 Check that the Source Graph tab is similar to this image below.
@@ -307,13 +307,13 @@ Try picking a different color, moving the projector, or resetting its position.
 
 imagen.png (759×618 px, 428 KB)
 
-== Projector Parameter (Cylindrical)
+## Projector Parameter (Cylindrical)
 
 This case explains how to create a cylindrical projection around a character's left arm by attaching the projection area to a bone or simply by controlling it through a gizmo, like in the previous examples. Moreover, some parameters permit adjusting the angular range of the image projected to get a proper result.
 
 This type of projection is only recommended for cylindrical body parts or surfaces.
 
-=== Steps
+### Steps
 
 This example starts where the first one finished.
 Check that the Source Graph tab is similar to this image below.
@@ -372,11 +372,11 @@ In this example, the Projection Angle's value is 180
 Compile.
 imagen.png (590×635 px, 300 KB)
 
-== Projector Parameter (Wrapping)
+## Projector Parameter (Wrapping)
 
 This last case shows how to project an image on a side of the character’s trunk by enveloping it and acting as a second skin. This type of projection is recommended for organic surfaces with slight angle variation.
 
-=== Steps
+### Steps
 
 This example starts where the first one finished.
 Check that the Source Graph tab is similar to this image below.
