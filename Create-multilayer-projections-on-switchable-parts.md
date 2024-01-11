@@ -24,7 +24,7 @@ Multilayer sticker projection is Mutable's solution for both of these problems. 
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a977e1eb-43cf-463c-a013-c3278b3cda8c)
 
-Optionally textures can be added using a Data Table. See [Option Images Data Table](https://github.com/anticto/Mutable-Documentation/wiki/index.html@__print__=1.html#option-images-data-table) section below.
+Optionally textures can be added using a Data Table. See [Option Images Data Table](Create-multilayer-projections-on-switchable-parts#option-images-data-table) section below.
 
 4. To perform editing of the projectors on characters that are not in the default T-pose in a customization lobby, fill up the "Option Poses" array. Set the name and the UE4 pose asset in each element.
 
