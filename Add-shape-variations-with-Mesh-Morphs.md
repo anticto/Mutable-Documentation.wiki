@@ -1,59 +1,60 @@
 ## Overview
 
-This article explains how to create four examples of Customizable Objects involving morph targets, from the simplest to the most complex one using [Mutable](https://mutable.games/) for UE4. The first one consists in applying a permanent mesh variation (protruding ears) without any parameter, the second example uses a Child Object to modify the nose and creates a toggle to enable or disable the morph, the third one recovers the ear morph but controlling the grade of rotation through a slider and the last example mixes two head morphs applied on the same character’s mesh using graph curves to control their gradual values.
+This article explains how to create four examples of Customizable Objects involving morph targets, from the simplest to the most complex one using **Mutable** for Unreal Engine. The first one consists in applying a permanent mesh variation (protruding ears) without any parameter, the second example uses a **Child Object** to modify the nose and creates a toggle to enable or disable the morph, the third one recovers the ear morph but controlling the grade of rotation through a slider and the last example mixes two head morphs applied on the same character’s mesh using graph curves to control their gradual values.
 
-We recommend visiting the [Basic Concepts](https://github.com/anticto/Mutable-Documentation/basic-concepts/index.html) page before start creating any Customizable Object.
+We recommend visiting the [Basic Concepts](Basic-Concepts) page before start creating any Customizable Object.
 
 ## Add a simple shape variation
 
 This is the simplest example of a mesh morph in a Customizable Object. An “ear rotated” morph is proposed as a single and constant result.
 
-The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/Examples/HowTo/ShapeVariations named "ShapeVariations"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/Examples/HowTo/ShapeVariations named "ShapeVariations"
 
 ### Assets required
 
 One material asset or material instance of a character without parameters (textures included)
 One skeletal mesh of the character that has mesh morphs and with the previous material applied (one material, no parameters)
-The assets used in this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/ShapeVariations
+The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/ShapeVariations
 
 ### Steps
 
-The first step is to create a basic [Customizable Object](https://github.com/anticto/Mutable-Documentation/create-a-basic-customizable-object/index.html) asset with a Base Object, a Material, and a Skeletal Mesh.
+1. The first step is to create a basic [Customizable Object](Customizable-Object) asset with a Base Object, a Material, and a Skeletal Mesh.
 
-Step1_BasicCO.png (118×734 px, 44 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/59aae256-f967-4b00-a443-ace117142e67)
 
 In this example, the Customizable Object asset is named "Shape Variations", the Reference Skeletal is "ShapeVariations_BaseBody", the Material is called “ShapeVariations_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
-Click and drag from the “Unnamed Material Mesh” connection of the Skeletal Mesh node to create a [Mesh Morph](https://github.com/anticto/Mutable-Documentation/nodes/mesh-morph/index.html) node.
+2. Click and drag from the “Unnamed Material Mesh” connection of the Skeletal Mesh node to create a [Mesh Morph](https://github.com/anticto/Mutable-Documentation/nodes/mesh-morph/index.html) node.
 
-Step2_MeshMorph.png (277×752 px, 56 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/81907719-9261-4c12-9869-540b2d6b456b)
 
-With the Mesh Morph node selected, click the “Morph Target” sub tab’s drop-down menu in the Graph Node Properties tab. It opens a list of all the mesh morphs available for this skeletal mesh. Select one.
+3. With the Mesh Morph node selected, click the “Morph Target” sub tab’s drop-down menu in the Graph Node Properties tab. It opens a list of all the mesh morphs available for this skeletal mesh. Select one.
 
-Step3_ChooseMorph.png (150×337 px, 25 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7846bc24-9c33-4fd9-96c4-3c6a5b9b345e)
 
 In this example, the “Ear_rotation” is the chosen morph.
 
-As the objective is to variate a part of the mesh directly and without intermediate results, the "Factor" needed to be applied is a constant value. From the "Factor” connection of the Mesh Morph node create a [Float Constant](https://github.com/anticto/Mutable-Documentation/nodes/float-constant/index.html) node.
+4. As the objective is to variate a part of the mesh directly and without intermediate results, the "Factor" needed to be applied is a constant value. From the "Factor” connection of the Mesh Morph node create a [Float Constant](https://github.com/anticto/Mutable-Documentation/nodes/float-constant/index.html) node.
 
-Step4_FloatConstant.png (141×415 px, 33 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c57546e0-33e5-4aae-8e48-9a3db1884214)
 
-With this last node selected, change or maintain the “Value” sub-tab to “1,0” in the Graph Node Properties tab.
+5. With this last node selected, change or maintain the “Value” sub-tab to “1,0” in the Graph Node Properties tab.
 
-Step5_ChangeValueFloatConstant.png (161×334 px, 26 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/af81a662-fb05-4f1c-93f6-103d8b0a329e)
 
 The “Value” ranges from 0 to 1. In this example “1” is set to have the full morph modification.
-Link the “Mesh” connection of the Mesh Morph node to the “Mesh” one of the Material node.
 
-Step6_ConnectMeshMorphToMaterial.png (245×1 px, 66 KB)
+6. Link the “Mesh” connection of the **Mesh Morph** node to the “Mesh” one of the Material node.
 
-Compile. The character must look like this in the Preview Instance Properties tab:
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/35c11129-8cce-46c7-91cf-b5d233a9503a)
 
-Step7A_PreviewBeforeCompiling.png (471×455 px, 150 KB)
+7. Compile. The character must look like this in the Preview Instance Properties tab:
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1626507f-0d30-48eb-b78a-fd68082c83a7)
 
 Before compiling
 
-Step7B_PreviewAfterCompiling.png (471×455 px, 151 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3d4e4482-042a-4502-99b7-19f3a83650b5)
 
 After compiling
 
@@ -63,17 +64,17 @@ The result is similar to the “Add a simple shape variation” example but, in 
 
 ### Steps
 
-Create a [Group](https://github.com/anticto/Mutable-Documentation/nodes/object-group/index.html) node from the “Children” connection of the Base Object node. The Group node allows the end-user to enable or disable the morph through a toggle button or a drop-down menu of options after compiling.
+1. Create a [Group](https://github.com/anticto/Mutable-Documentation/nodes/object-group/index.html) node from the “Children” connection of the Base Object node. The Group node allows the end-user to enable or disable the morph through a toggle button or a drop-down menu of options after compiling.
 
 Step1_ObjectGroup.png (248×768 px, 57 KB)
 
-Name the Group node at the Graph Node Properties tab and select a type of choice menu in the “Group Type” sub-tab.
+2. Name the Group node at the Graph Node Properties tab and select a type of choice menu in the “Group Type” sub-tab.
 
 Step2_NameObjectGroup.png (165×332 px, 28 KB)
 
 In this example, the Group’s name is “Nose Variations” and the Group Type is “Toggle”.
 
-Drag and drop from the “Objects” connection of the Group node to create a [Child Object](https://github.com/anticto/Mutable-Documentation/nodes/child-object/index.html) node.
+3. Drag and drop from the “Objects” connection of the Group node to create a [Child Object](https://github.com/anticto/Mutable-Documentation/nodes/child-object/index.html) node.
 
 Step3_ChildObject.png (136×416 px, 37 KB)
 
