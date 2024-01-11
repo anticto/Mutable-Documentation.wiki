@@ -18,7 +18,7 @@ The assets used in this example can be found in the [Legacy Village Demo](https:
 
 ### Steps
 
-1. The first step is to create a basic [Customizable Object](Customizable-Object) asset with a Base Object, a Material, and a Skeletal Mesh.
+1. The first step is to create a basic [Customizable Object](Basic-Concepts#customizable-object) asset with a Base Object, a Material, and a Skeletal Mesh.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/59aae256-f967-4b00-a443-ace117142e67)
 
