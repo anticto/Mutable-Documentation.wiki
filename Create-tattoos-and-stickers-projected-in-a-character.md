@@ -27,7 +27,7 @@ The assets used in this example can be found in the [Legacy Village Demo](https:
 
 In this example, the Customizable Object asset is named "Tattoo", the Reference Skeletal is "Tattoo_BaseBody", the Material is called “Tattoo_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
-2. As the objective is to project a tattoo on the character’s skin, it is necessary to have the character’s mesh layout divided into blocks so the ones affected can be selected afterward. Create a [Mesh Layout](https://github.com/anticto/Mutable-Documentation/nodes/mesh-layout/index.html) node and link it to the “Tattoo_M Layout” of the Skeletal Mesh node.
+2. As the objective is to project a tattoo on the character’s skin, it is necessary to have the character’s mesh layout divided into blocks so the ones affected can be selected afterward. Create a [Mesh Layout](Node-Mesh-Layout) node and link it to the “Tattoo_M Layout” of the Skeletal Mesh node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/becaf973-8bc7-4a89-9475-6a433b9a81a5)
 
@@ -58,7 +58,7 @@ In this example, the name is “Tattoo” and the type of group is “Toggle”.
 
 In this case, the children object’s name is “Blood Drops”.
 
-8. Drag and drop from the “LOD 0” connection of the Child Object node to create an [Edit Material](https://github.com/anticto/Mutable-Documentation/nodes/edit-material/index.html) node. This node permits editing somehow the parent’s material parameters by inheriting them and adding one mask slot for each.
+8. Drag and drop from the “LOD 0” connection of the Child Object node to create an [Edit Material](Node-Edit-Material) node. This node permits editing somehow the parent’s material parameters by inheriting them and adding one mask slot for each.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f6afe882-a476-40b1-be7b-aa7563bfe412)
 
@@ -145,7 +145,7 @@ Now, as the objective is to select among multiple tattoos, it is needed a node t
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/444fd4ad-1eb0-445a-a7b0-f013074cd861)
 
-4. From the “Switch Parameter” connection of the Texture Switch node create an [Enum Parameter](https://github.com/anticto/Mutable-Documentation/nodes/enum/index.html) node. This node allows adding multiple values grouped by the parameter name in the Texture Switch node.
+4. From the “Switch Parameter” connection of the Texture Switch node create an [Enum Parameter](Node-Enum-Parameter) node. This node allows adding multiple values grouped by the parameter name in the Texture Switch node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/74b67ae3-506b-42b9-9d8e-d3676219c6be)
 
@@ -228,7 +228,7 @@ This example starts where the first one finished.
 
 In this case, the Object Name is “Santiago”, because the image projected is Santiago’s cross.
 
-4. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
+4. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](Node-Projector-Parameter) and link it to the “Projector” connection of the Texture Project node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9dd95f2b-9b56-4c75-9191-6d4ba3f98803)
 
@@ -272,7 +272,7 @@ After enabling the toggle button, some other buttons should appear next to the P
 
 Projection without fading angles’ value.
 
-In the Texture Projector node, there are two connections related to the fading angles’ issue. Create two [Float Constant](https://github.com/url/index.html) nodes to set values to the “Fade Start Angle” and “Fade End Angle”.
+In the Texture Projector node, there are two connections related to the fading angles’ issue. Create two [Float Constant](Node-Float-Constant) nodes to set values to the “Fade Start Angle” and “Fade End Angle”.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/03f8abd0-526c-44be-870e-8dc2464aec7f)
 
@@ -305,13 +305,13 @@ The node should have been updated and now should integrate another connection. L
 
 Now, the alpha channel of the image projected is already set.
 
-13. Now, it only remains the color information of the image. Create a [Color Parameter](https://github.com/anticto/Mutable-Documentation/nodes/color-parameter/index.html) node and, in the Node Properties tab, pick a color in the Default Value panel and write a name in the Parameter Name box.
+13. Now, it only remains the color information of the image. Create a [Color Parameter](Node-Color-Parameter) node and, in the Node Properties tab, pick a color in the Default Value panel and write a name in the Parameter Name box.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8b46c738-e2bc-468e-a9cf-ee21ccd32229)
 
 In this example, a shade of red is picked and the Parameter Names is "Tattoo Color".
 
-14. To link the Color Parameter node to an image connection, it is necessary to add an intermediary node. In this case, the most suitable one is the Texture From Color node. Create a [Texture From Color](https://github.com/url/index.html) and link its “Color” connection to the Color Parameter node and its “Image” one to the “Image 0” of the Texture Project. This node allows using a color type of node as a texture.
+14. To link the Color Parameter node to an image connection, it is necessary to add an intermediary node. In this case, the most suitable one is the Texture From Color node. Create a [Texture From Color](Node-Texture-From-Color) and link its “Color” connection to the Color Parameter node and its “Image” one to the “Image 0” of the Texture Project. This node allows using a color type of node as a texture.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/de107e9c-d0a6-4193-8330-da98edfed211)
 
@@ -369,7 +369,7 @@ And the name of the Group node as well.
 
 In this case, the texture applied is “Tattoo_Santiago”.
 
-6. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
+6. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](Node-Projector-Parameter) and link it to the “Projector” connection of the Texture Project node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bb54c7ea-d435-4b85-b3f0-59eca2b4f9dd)
 
@@ -416,7 +416,7 @@ This example starts where the first one finished.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9e018adb-f5d4-42b1-8eda-dcde65c8c9eb)
 
-You can change the name of the Group node as well for better organisation.
+You can change the name of the Group node as well for better organization.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8724a5aa-937b-4bbf-be15-dc12d4a3c781)
 
