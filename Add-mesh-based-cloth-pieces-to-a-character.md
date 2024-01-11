@@ -16,7 +16,7 @@ The resulting Customizable Object of this example can be found in the [Legacy Vi
 * One skeletal mesh of a pair of trousers (that fits the character) without any material applied (Piece 1)
 * One color and one normal texture asset of the Piece 1
 
-The assets used in this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/ClothPieces
+The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/ClothPieces
 
 A parent material's number of parameters define the number of modifiable slots that a child object, sharing the same material, would inherit.
 
@@ -28,7 +28,7 @@ A parent material's number of parameters define the number of modifiable slots t
 
 In this example, the Customizable Object asset is named "Cloth Pieces", the Reference Skeletal is "ClothPieces_BaseBody", the Material is called “ClothPieces_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
-2. From the Base Object's "Children" connection, drag and drop to create a [Group](https://github.com/anticto/Mutable-Documentation/nodes/object-group/index.html) node. This node is created to enclose one or more child assets.
+2. From the Base Object's "Children" connection, drag and drop to create a [Group](Node-Object-Group) node. This node is created to enclose one or more child assets.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/56941cb5-4279-4097-bb16-8b38945bd58b)
 
@@ -44,7 +44,7 @@ Choose the type of group preferred in the Group Type sub-tab.
 
 In this example, the type selected is “At least one Option”, which creates a drop-down menu of choices in which, at least, one option must be enabled.
 
-4. In this step, the first Child Object (Piece 1) is created. Click and drag from the “Objects” connection of the Group node to create a [Child Object](https://github.com/anticto/Mutable-Documentation/nodes/child-object/index.html) node.
+4. In this step, the first Child Object (Piece 1) is created. Click and drag from the “Objects” connection of the Group node to create a [Child Object](Node-Child-Object) node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/feb312bb-2860-4faf-b678-354f16be61fa)
 
@@ -54,7 +54,7 @@ In this example, the type selected is “At least one Option”, which creates a
 
 In this example, the first Child Object node is named “Officer”.
 
-6. As the objective of this example is to create a child object that shares the same material as the parent, the node [Extend Material](https://github.com/anticto/Mutable-Documentation/nodes/extend-material/index.html) is the one needed. From the “Lod 0” connection of the Child Object node create an Extend Material node.
+6. As the objective of this example is to create a child object that shares the same material as the parent, the node [Extend Material](Node-Extend-Material) is the one needed. From the “Lod 0” connection of the Child Object node create an Extend Material node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dbfbfc38-46ac-4310-b247-16de9809e96a)
 
@@ -62,7 +62,7 @@ In this example, the first Child Object node is named “Officer”.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b1d4ea82-8f86-4cf5-b8d7-99a443dc8176)
 
-8. Create a [Skeletal Mesh](https://github.com/anticto/Mutable-Documentation/nodes/skeletal-mesh/index.html) node. On this node, the trousers mesh asset has to be set up.
+8. Create a [Skeletal Mesh](Node-Skeletal-Mesh) node. On this node, the trousers mesh asset has to be set up.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/936d46c1-bbaa-4e1e-acc8-4a3b5445b58f)
 
