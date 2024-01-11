@@ -220,177 +220,183 @@ Clip Morph Mesh node only removes whole faces from Materials that have the tag a
 ### Steps
 
 This example begins where the previous one finished.
-In this last example, a pair of boots is to be put on the base character. So, a new child asset must be created.
+
+1. In this last example, a pair of boots is to be put on the base character. So, a new child asset must be created.
+
 Create a Child Object from the Group node’s “Objects” connection.
 
-imagen.png (620×957 px, 180 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bd1f1fb6-bf24-4232-9f65-cf8bed98a6e0)
 
-In the Node Properties tab, write a name for this new child object.
+2. In the Node Properties tab, write a name for this new child object.
 
-Step2_NodeProperties.png (203×305 px, 198 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/0204e008-292e-442e-afab-22329f2c869c)
 
 In this case, the Object Name is “Boots”.
 
-As this new object has its own material, like all the previous ones, a new Material node is needed. Drag and drop from the “LOD 0” of the new Child Object node and create a Material node.
+3. As this new object has its own material, like all the previous ones, a new Material node is needed. Drag and drop from the “LOD 0” of the new Child Object node and create a Material node.
 
-Step3_Material.png (125×431 px, 175 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/449fbdb7-d6e8-47be-b4fb-c1bdc202b3c4)
 
-Select the Material node and, in the Node Properties tab, choose the suitable material for this child object. This material already includes color and normal textures.
+4. Select the Material node and, in the Node Properties tab, choose the suitable material for this child object. This material already includes color and normal textures.
 
-Step4_MaterialSelected.png (293×382 px, 345 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/93d00fd0-cb72-439a-8225-f699a329f2d8)
 
 In this case, the Material applied is “RemoveUnseen_Boots_M”.
 
-Finally, to end with the creation of this last child object, the boot’s mesh is needed. Create a Skeletal Mesh node and set up a suitable mesh in its Node Properties tab.
+5. Finally, to end with the creation of this last child object, the boot’s mesh is needed. Create a Skeletal Mesh node and set up a suitable mesh in its Node Properties tab.
 
-Step5A_SekeltalMesh.png (209×780 px, 495 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8cc45b1f-8232-4beb-8c87-87266c2d4c62)
 
 In this example, the Skeletal Mesh is “RemoveUnseen_Boots”.
 
 Don’t forget to link the “meshes” connections of the Skeletal Mesh and Material nodes.
 
-Step5B_SekeltalMeshConnection.png (136×857 px, 358 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/66ea23cc-193a-4c2d-855e-c7c62f5eed72)
 
 To move on to the next step it is recommended to compile and enable the boots.
-In this step, the third removal mesh method is introduced. The [Clip Morph Mesh](https://github.com/anticto/Mutable-Documentation/nodes/clip-morph-mesh/index.html) node uses a plane from which the mesh is clipped and moreover it can be deformed to suit better its purpose. In this case, the node is needed to remove part of the trousers’ mesh to simulate they are inside the boots when both are enabled at the same time. Create Clip Morph Mesh from the “LOD 0” connection of the Child Object.
 
-Step6_ClipMorphMesh.png (239×851 px, 613 KB)
+6. In this step, the third removal mesh method is introduced. The [Clip Morph Mesh](https://github.com/anticto/Mutable-Documentation/nodes/clip-morph-mesh/index.html) node uses a plane from which the mesh is clipped and moreover it can be deformed to suit better its purpose. In this case, the node is needed to remove part of the trousers’ mesh to simulate they are inside the boots when both are enabled at the same time. Create Clip Morph Mesh from the “LOD 0” connection of the Child Object.
 
-Select the previous node and, in the Bone Name sub-tab of the Node Properties tab, choose a reference bone from the character’s skeleton. This reference acts as the clipping plane origin.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/fe8d3214-e80c-4645-bcfc-4c158b5eba87)
+
+7. Select the previous node and, in the Bone Name sub-tab of the Node Properties tab, choose a reference bone from the character’s skeleton. This reference acts as the clipping plane origin.
+
 Only the vertices influenced by the selected bone and the bones that originate from it will be affected by the clipping operation. Vertices assigned to bones further up on the bone hierarchy will be ignored and therefore not removed.
 
-Step7A_ClipMorphMeshPropertiesBoneName.png (157×359 px, 182 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2677c3c3-c589-4631-971c-c106426f5640)
 
 In this case, as the plane should be placed at the very top of the boots, the nearest leg’s bone is selected, the “mixamorig_RightLeg”.
 
 Afterward, create and name a Tag by clicking the “+” icon. This Tag is used to designate which material or materials are to be affected by this clipping.
 
-Step7B_ClipMorphMeshPropertiesTag.png (187×359 px, 214 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f010e8a0-a65f-41d6-a154-8fabf1a29941)
 
 In this example, the name is “Right Boot”.
 
 At the Preview Instance Viewport tab, a plane and a red ellipse should appear placed on the right leg. Now, in the Mesh Clip Parameters sub-tab of the Node Properties tab, move the plane and place it on the top of the boot by clicking and dragging inside the Z button or writing values. Finally, modify the Morph Length if wanted and the Ellipse’s Radius to reshape the cut and the mesh surrounding it.
 
-imagen.png (402×935 px, 181 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/846beeb1-f97e-43e9-a1e9-891ab95e8c21)
 
-After creating the Tag in the Clip Morph Mesh node, it has to be added to the Material node that is meant to receive its effect. Select the trouser’s Material node.
+8. After creating the Tag in the Clip Morph Mesh node, it has to be added to the Material node that is meant to receive its effect. Select the trouser’s Material node.
 
-imagen.png (565×835 px, 154 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/57a96dc8-2c47-4544-97e7-6667ae4c9d41)
 
 In the Node Properties tab, locate the Tags sub-tab and click the “+” icon to create a Tag. Write the same name as the Tag created in the Clip Morph Mesh node.
 
-Step8B_MaterialNodeTag.png (316×398 px, 386 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/500a815f-f6cc-49eb-88aa-e307fc28fb19)
 
 Now, the trousers’ material is connected to the Clip Morph Mesh node, but the clipping would only be effective when both child assets, trousers and boots, are enabled.
-Create another Clip Morph Mesh node, this time for the left leg, and connect it to the boot’s Child Object’s “LOD 0”.
 
-Step9_ClipMorphMesh2.png (265×847 px, 675 KB)
+9. Create another Clip Morph Mesh node, this time for the left leg, and connect it to the boot’s Child Object’s “LOD 0”.
 
-This time, in the Node Properties tab, choose the same bone as in the previous Clip Morph Mesh node but for the left leg.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/39f5e5cb-5f93-417f-99e5-0bf6d62b4f7c)
 
-Step10A_ClipMorphMeshBone.png (162×395 px, 204 KB)
+10. This time, in the Node Properties tab, choose the same bone as in the previous Clip Morph Mesh node but for the left leg.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c94eae18-f74d-4470-9320-59f4cf80a981)
 
 In this case, the bone selected is “mixamorig_LeftLeg”.
 
 Add a Tag and name it.
 
-Step10B_ClipMorphMeshTag.png (185×396 px, 232 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/40a0a466-cfa1-449f-a3d1-7770f4dc841e)
 
 In this example, the name is “Left Boot”.
 
 Change the values in the Mesh Clip Parameters sub-tab to be like in the right leg’s node.
 
-imagen.png (386×923 px, 208 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ae0d9f61-fc23-4f9a-9daa-6e54140cf949)
 
-Now, add the left leg’s tag in the trousers’ Material node. Select the node and add a new tag. Write exactly the same name as in the left leg’s Clip Morph Mesh node.
+11. Now, add the left leg’s tag in the trousers’ Material node. Select the node and add a new tag. Write exactly the same name as in the left leg’s Clip Morph Mesh node.
 
-Step11_AddTag2.png (347×401 px, 425 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ca33673c-b64e-49b6-80cd-6b0df1489ddf)
 
-To finish the example, the character’s feet should be removed when the boots are enabled. To accomplish it, a Remove Mesh node is needed, like the one used in the second example.
+12. To finish the example, the character’s feet should be removed when the boots are enabled. To accomplish it, a Remove Mesh node is needed, like the one used in the second example.
 Create a Remove Mesh node from the “LOD 0” connection of the Child Object.
 
-Step12_AddRemoveMesh.png (369×853 px, 939 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/53d1e287-79c6-4c28-9728-cd8269944743)
 
-Once in its Node Properties tab, select the parent material from which the mesh removal has to be done.
+13. Once in its Node Properties tab, select the parent material from which the mesh removal has to be done.
 
-Step13_RemoveMeshMaterial.png (137×397 px, 176 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a91fc037-6c4b-4c06-831e-ce14da1a567f)
 
 In this case, the parent’s material is “RemoveUnseen_Body_M”
 
-Finally, create a Skeletal Mesh node, and in the Node Properties tab, select the character body part’s mesh to be removed.
+14. Finally, create a Skeletal Mesh node, and in the Node Properties tab, select the character body part’s mesh to be removed.
 
-Step14_SkeletalMeshBoots.png (215×805 px, 524 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ff5c507a-f8cd-4c58-ad52-3919a9492261)
 
 In this example, as the objective is to add boots, the Seketal Mesh selected is “RemoveUnseen_Boots_Remove”.
 
 Remember to link the “meshes” connections of the Skeletal Mesh node and the Remove Mesh one.
 
-Check that the Source Graph is similar to the image below.
+15. Check that the Source Graph is similar to the image below.
 
-Step15_SourceGraph.png (354×866 px, 915 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/362a8884-de37-49c4-91a1-c7d32ec00c0c)
 
-Compile. Check that the “Boots” toggle button is displayed in the Preview Instance Properties.
+16. Compile. Check that the “Boots” toggle button is displayed in the Preview Instance Properties.
 Enable both “Boots” and “Trousers”. Verify that, at the Preview Instance Viewport, the character is displayed with the trousers inside the boots and the result is satisfying.
 
-Step16A_TrousersBootsPreview.png (824×409 px, 1005 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5a1a36be-2ab9-4212-888d-5c660e10931b)
 
 Check finally that when the boots are enabled, the feet’s mesh disappears.
 
-Step16B_BootsRemove.png (755×434 px, 978 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c32ee1c1-7234-452d-9541-7703575e6bd6)
 
 ## Remove body part's blocks
 
 This example features a Remove Mesh Blocks node that allows selecting which part of a character's mesh is wanted to be removed by using the layout mesh blocks. This is an effortless and very flexible method of removal if the layout mesh is separated into logical parts taking into account the needs in advance.
 
-The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/RemoveUnseen named "RemoveBlocks_ResultExample"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/RemoveUnseen named "RemoveBlocks_ResultExample"
 This is a very simple case created to show how the blocks' removal works. This example only uses the assets needed to create a basic customizable object.
 
 ### Steps
 
-The first step is to create a basic [Customizable Object](https://github.com/anticto/Mutable-Documentation/create-a-basic-customizable-object/index.html) asset with the Base Object, a Material node, and a Skeletal Mesh. Link all the connections of the same color.
+1. The first step is to create a basic [Customizable Object](https://github.com/anticto/Mutable-Documentation/create-a-basic-customizable-object/index.html) asset with the Base Object, a Material node, and a Skeletal Mesh. Link all the connections of the same color.
 
-image.png (205×1 px, 115 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6a7ab602-c5d6-4316-b310-976c85a20d34)
 
 In this example, the Customizable Object asset is named "RemoveBlocks", the Reference Skeletal is "RemoveBlocks_BaseBody", the Material is called “RemoveBlocks_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
-Before using this removal method, the different character's mesh parts should be enclosed into blocks so they can work separately. Create a [Mesh Layout](https://github.com/anticto/Mutable-Documentation/nodes/mesh-layout/index.html) node and link it to the "Unnamed Material Layout" connection of the Skeletal Mesh node.
+2. Before using this removal method, the different character's mesh parts should be enclosed into blocks so they can work separately. Create a [Mesh Layout](https://github.com/anticto/Mutable-Documentation/nodes/mesh-layout/index.html) node and link it to the "Unnamed Material Layout" connection of the Skeletal Mesh node.
 
-image.png (197×1 px, 118 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dbc735a6-9d3f-4a62-8a0b-2ae95f3aca4f)
 
 The most important thing to keep in mind when using this removal method is that a well-thought-out UV layout should be created beforehand in which each part can be entirely removed by selecting the block that encloses it. If the objective is to create a very flexible and adaptable system of removal, the best thing to do is to separate the mesh into small logical parts so the selection can be more controlled.
-Select the Mesh Layout node and create the number of blocks needed to enclose each part of the character’s mesh layout in the Node Properties tab.
 
-imagen.png (635×535 px, 262 KB)
+3. Select the Mesh Layout node and create the number of blocks needed to enclose each part of the character’s mesh layout in the Node Properties tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ff976f41-f40d-4f19-b67d-f36335629d4a)
 
 In this example, the grid proportion required is 16x16.
 
-As explained previously, most "remove mesh" types of nodes need a parent material from which to access the mesh. To accomplish this premise, the removal node should be connected to a Child Object. From the "Children" connection of the Base Object node create a Child Object node.
+4. As explained previously, most "remove mesh" types of nodes need a parent material from which to access the mesh. To accomplish this premise, the removal node should be connected to a Child Object. From the "Children" connection of the Base Object node create a Child Object node.
 
-image.png (385×1 px, 163 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/edfeacb7-5161-4f66-aeb0-497f1cd12158)
 
-In the Node Properties tab, write a name for this child object.
+5. In the Node Properties tab, write a name for this child object.
 
-imagen.png (170×336 px, 13 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e43e9dfd-824a-4aea-b9c1-ddd159e686c0)
 
 In this case, the name is "Remove Body Parts".
 
-Finally, create a [Remove Mesh Blocks](https://github.com/anticto/Mutable-Documentation/nodes/remove-mesh-blocks/index.html) node and connect it to the "LOD 0" of the Child Object node.
+6. Finally, create a [Remove Mesh Blocks](https://github.com/anticto/Mutable-Documentation/nodes/remove-mesh-blocks/index.html) node and connect it to the "LOD 0" of the Child Object node.
 
-image.png (380×1 px, 180 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5c711e5f-e87e-46fe-a76e-4b82adf09c4e)
 
-In the Node Properties tab, with the Remove Mesh Blocks node selected, a Parent sub-tab with a drop-down menu is displayed and an empty space below is saved for its related mesh layout.
+7. In the Node Properties tab, with the Remove Mesh Blocks node selected, a Parent sub-tab with a drop-down menu is displayed and an empty space below is saved for its related mesh layout.
 Select the parent's material on which the removal has to be performed and automatically, its mesh layout appears.
 
-imagen.png (638×520 px, 234 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e9248859-f05a-4103-84a7-ce77bdae7776)
 
 Choose the layout blocks that are wanted to be removed.
 
-imagen.png (494×531 px, 220 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/aad259da-c9f9-4332-8e1b-d1b7ed8917ae)
 
 In this example, the blocks selected are the ones related to the character's thighs.
 
 A Remove Mesh Blocks node doesn't work without a Mesh Layout node connected to its parent's mesh.
 
-Compile. In the Preview Instance Viewport tab, the character should appear without the part of the mesh whose blocks were selected.
+8. Compile. In the Preview Instance Viewport tab, the character should appear without the part of the mesh whose blocks were selected.
 
-imagen.png (890×592 px, 395 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2544d54f-f158-4cba-9e30-e644a8f559b7)
