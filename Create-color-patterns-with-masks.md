@@ -73,7 +73,7 @@ In this example, the Skeletal Mesh selected is “ColorPatterns_OnlyHandkerchief
 
 In this example, the Texture selected is “ColorPatterns_Handkerchief_N”.
 
-9. Add a [Texture Layer](https://github.com/anticto/Mutable-Documentation/nodes/texture-layer/index.html) node from the “Color” connection of the Extend Material node. This new node permits to add multiple layers and masks on a base texture.
+9. Add a [Texture Layer](Node-Texture-Layer) node from the “Color” connection of the Extend Material node. This new node permits to add multiple layers and masks on a base texture.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c461ed08-b5bd-46fa-8ae9-e255347d5aac)
 
@@ -227,11 +227,11 @@ A comment is used to join and spot all the nodes involving the “Lines Pattern�
 
 All the groups of nodes involving the “Lines Pattern” can be set aside for later.
 
-3. From the “Color” connection of the Extend Material node create a [Texture Switch](https://github.com/anticto/Mutable-Documentation/nodes/switch/index.html) node. This node allows having multiple Texture or Texture Layer node’s connected to it, that means that it permits choosing between different textures or texture group of nodes.
+3. From the “Color” connection of the Extend Material node create a [Texture Switch](Node-Switch) node. This node allows having multiple Texture or Texture Layer node’s connected to it, that means that it permits choosing between different textures or texture group of nodes.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/0968f6c2-a08b-4162-a574-a436e4295b75)
 
-4. To create eligible options in the Texture Switch node, another node is needed. Create an [Enum](https://github.com/anticto/Mutable-Documentation/nodes/enum/index.html) node and link its “Value” connection to the “Switch Parameter” of the Texture Switch.
+4. To create eligible options in the Texture Switch node, another node is needed. Create an [Enum](Node-Enum-Parameter) node and link its “Value” connection to the “Switch Parameter” of the Texture Switch.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/10dd1637-e024-4471-9db3-c55b7b1d886a)
 
@@ -257,7 +257,7 @@ The first choice is the “Lines” pattern, used in the first example, and the 
 
 Two new slots should appear named as the two layers of the Enum Parameter’s properties.
 
-7. As the “Lines Pattern” group of nodes is already created in the previous example, the second pattern is the one to create in this step. First, a Texture Layer node is needed to use multiple layers and masks in the same texture image connection. Add a [Texture Layer](https://github.com/anticto/Mutable-Documentation/nodes/texture-layer/index.html) node from the “Circles” connection of the Texture Switch node.
+7. As the “Lines Pattern” group of nodes is already created in the previous example, the second pattern is the one to create in this step. First, a Texture Layer node is needed to use multiple layers and masks in the same texture image connection. Add a [Texture Layer](Node-Texture-Layer) node from the “Circles” connection of the Texture Switch node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/59d48904-82a7-4621-9225-ec743c74f265)
 
