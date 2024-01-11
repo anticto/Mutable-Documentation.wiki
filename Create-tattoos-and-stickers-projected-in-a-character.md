@@ -129,58 +129,77 @@ A second texture with color and alpha channels (an image to project)
 ### Steps
 
 This example starts where the previous one finished.
-Check that the Source Graph tab is similar to this image below.
 
-Step1_SourceGraphPrevious.png (356×1 px, 99 KB)
+1. Check that the Source Graph tab is similar to this image below.
 
-Change the name of the Child Object node. It is no longer useful to have the name of a specific tattoo but rather a generic one that includes multiple tattoo images.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7d40fa39-7cc7-4728-9d97-73382377d029)
 
-Step2_ChangeChildObjectName.png (208×868 px, 42 KB)
+2. Change the name of the Child Object node. It is no longer useful to have the name of a specific tattoo but rather a generic one that includes multiple tattoo images.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b7b1f28b-5352-4647-acd7-f05a5ff949c6)
 
 In this case, the Object Name is “Tattoo”.
 
-Disconnect the Texture node of the image projected from the “Image 0” connection of the Texture Project node. Keep it aside for later.
+3. Disconnect the Texture node of the image projected from the “Image 0” connection of the Texture Project node. Keep it aside for later.
 Now, as the objective is to select among multiple tattoos, it is needed a node that allows switching between different textures. Create a [Texture Switch](https://github.com/anticto/Mutable-Documentation/nodes/switch/index.html) node and link its “Image” connection to the “Image 0” one of the Texture Project node.
 
-Step3_TextureSwitch.png (226×592 px, 37 KB)
-From the “Switch Parameter” connection of the Texture Switch node create an [Enum Parameter](https://github.com/anticto/Mutable-Documentation/nodes/enum/index.html) node. This node allows adding multiple values grouped by the parameter name in the Texture Switch node.
-Step4_EnumParameter.png (295×422 px, 22 KB)
-In the Node Properties tab, name the parameter in the Parameter Name sub-tab.
-Step5A_ParameterName.png (185×443 px, 13 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/444fd4ad-1eb0-445a-a7b0-f013074cd861)
+
+4. From the “Switch Parameter” connection of the Texture Switch node create an [Enum Parameter](https://github.com/anticto/Mutable-Documentation/nodes/enum/index.html) node. This node allows adding multiple values grouped by the parameter name in the Texture Switch node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/74b67ae3-506b-42b9-9d8e-d3676219c6be)
+
+5. In the Node Properties tab, name the parameter in the Parameter Name sub-tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2209da0c-4a85-4c26-a638-9d969c0366a3)
+
 In this example, the Parameter Name is “Tattoo Types”.
 
 Then, click the “+” button to add a new value layer. Write a name related to the first image to project.
 
-Step5B_BloodDrops.png (259×449 px, 16 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/767b4dc0-8a5d-424a-817a-0163c61de9b4)
+
 In this example, the name is “Blood Drops”.
 
 Add another layer. Write a name related to the second image to project.
 
-Step5C_FleurDeLys.png (322×435 px, 20 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5d751128-0d04-46b6-bc8f-1eabdf3f62cc)
+
 In this case, the name is “Fleur de Lys”.
 
 Finally, if the node has not been updated automatically, refresh the Texture Switch. The layers created should appear as in the image below.
 
-Step5D_Update.png (281×425 px, 24 KB)
-Re-approach the first projected texture kept aside and connect it to the first layer of the Texture Switch node.
-Step6_Texture1.png (222×417 px, 27 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bccd457d-d5cc-403a-a0c2-683f92f55f8e)
+
+6. Re-approach the first projected texture kept aside and connect it to the first layer of the Texture Switch node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2cdb4da2-a678-4428-af11-690dcb564938)
+
 In this example, the texture is “Tattoo_BloodDrops” and the connection on the Texture Switch node is “Blood Drops”.
 
-Create a Texture node to set the second image to project. Link it to the second layer of the Texture Switch node.
-Step7_Texture2.png (225×417 px, 32 KB)
-In the Node Properties tab, and with the last Texture node selected, choose the second image to project in the texture sub-tab.
-Step8_Lys.png (209×377 px, 11 KB)
+7. Create a Texture node to set the second image to project. Link it to the second layer of the Texture Switch node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/4b6175c2-a633-4667-8408-c42ce6f8c0b1)
+
+8. In the Node Properties tab, and with the last Texture node selected, choose the second image to project in the texture sub-tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2762d68f-8a92-45f3-a232-d7326c7e684b)
+
 In this case, the second texture to project is “Tattoo_FleurDeLys”.
 
-Check that the Source Graph tab looks similar to the image below. All the “projection” connections are already solved in the previous example, so verify that the “Switch” connections are correct.
-Step9_SourceGraph.png (392×1 px, 123 KB)
-Compile. In the Preview Instance Properties tab, enable the toggle button “Tattoo”. Then, the “Tattoo Types” title of a drop-down menu should appear.
-Step10A_EnableTattoos.png (251×395 px, 15 KB)
+9. Check that the Source Graph tab looks similar to the image below. All the “projection” connections are already solved in the previous example, so verify that the “Switch” connections are correct.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/805996f7-c613-48b4-b656-df019bcadaa3)
+
+10. Compile. In the Preview Instance Properties tab, enable the toggle button “Tattoo”. Then, the “Tattoo Types” title of a drop-down menu should appear.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/62b36382-4269-406f-a520-26574874e2ad)
+
 Check that both tattoo options work well on the character.
 
-Step10B_BloodDrops.png (602×398 px, 191 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b8972e82-7f92-45d7-8aa9-05f6c010714d)
 
-Step10C_Lys.png (630×397 px, 204 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1bbe487a-12de-4ed3-a571-4be487470c38)
 
 ## Projector Parameter (Planar)
 
@@ -194,118 +213,123 @@ One texture only with an alpha channel (a mask texture)
 ### Steps
 
 This example starts where the first one finished.
-Check that the Source Graph tab is similar to this image below.
 
-Step1_SourceGraph.png (377×1 px, 117 KB)
+1. Check that the Source Graph tab is similar to this image below.
 
-Remove all the nodes connected to the Texture Project node. In this example, the projector has to be different to allow the end-user to move, rotate and scale the projection area while it is projecting an image over a surface in real-time and without compiling.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/029c196a-d8c3-4140-bd98-9988b62a43bc)
 
-Step2_RemoveNodes.png (373×1 px, 103 KB)
+2. Remove all the nodes connected to the Texture Project node. In this example, the projector has to be different to allow the end-user to move, rotate and scale the projection area while it is projecting an image over a surface in real-time and without compiling.
 
-Change the name of the Child Object node if wanted.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/be3e2c09-b24a-4048-abce-a2ba724af60f)
 
-Step3_Santiago.png (213×292 px, 13 KB)
+3. Change the name of the Child Object node if wanted.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/96a411a0-5f0b-4c85-9646-d0c95acac4ab)
 
 In this case, the Object Name is “Santiago”, because the image projected is Santiago’s cross.
 
-As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
+4. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
 
-Step4_ProjectorParameter.png (240×490 px, 30 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9dd95f2b-9b56-4c75-9191-6d4ba3f98803)
 
-In the Node Properties tab, write a name in the Parameter Name sub-tab.
+5. In the Node Properties tab, write a name in the Parameter Name sub-tab.
 
-Step5A_NodepropertiesProjectorparameter.png (303×360 px, 19 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2128290a-bb2e-4f67-b7de-e2e7c099275d)
 
 In this example, the Parameter Name is “Tattoo Position”.
 
 With the Projector Parameter node selected, move and place the projector in the Preview Instance Viewport tab, keeping in mind that the projection area must always cross the mesh on which the image has to be projected. Finally, choose its default placement, but remember that this can be changed afterward by the end-user after compiling.
 
-Step5B_ProjectorDefault.png (487×554 px, 217 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/93570166-24ff-4229-86f6-296e853b61e3)
 
-Drag and drop from the “Image 0” connection of the Texture Project node to create a Texture node.
+6. Drag and drop from the “Image 0” connection of the Texture Project node to create a Texture node.
 
-Step6_Texture.png (224×479 px, 41 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/aca970f1-d6b0-4620-9a16-3d1b270b1975)
 
-In the Node Properties tab, set an image to be projected. This image must have an alpha channel.
+7. In the Node Properties tab, set an image to be projected. This image must have an alpha channel.
 
-Step7_TextureProperties.png (203×360 px, 11 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3aa52b81-6c36-4f9c-9ce8-184ca26739f2)
 
 In this case, the texture applied is “Tattoo_Santiago”.
 
-Compile. A toggle button of the tattoo should appear. Enable it.
+8. Compile. A toggle button of the tattoo should appear. Enable it.
 
-Step8A_EnableTattoos.png (251×538 px, 18 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2369dea4-0baf-4bc8-9309-d23654293af1)
 
 In this case, the button is called “Santiago”.
 
 By default, the projection appears where the Projector Parameter node is placed.
 
-Step8B_TattooDefault.png (489×537 px, 219 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2c68b04c-5433-4c0f-9ee0-0d43e5d9e4b4)
 
 After enabling the toggle button, some other buttons should appear next to the Project Parameter’s name. Click the “Select Projector” button. Now, the red default projector should be hidden and instead of it, a green one should appear. This green projector is the instance one, which allows displaying automatically the result when moving, rotating or scaling it without losing the default position.
 
-Extra Step: Fading angles
-The “projection” nodes are already functional, but this tool permits adding some new nodes to adjust the implementation over tricky parts. The fading angles values help avoiding deformations of the projected images on different surfaces’ reliefs setting a range of suitable angles’ values.
+#### Extra Step: Fading angles
 
-imagen.png (590×629 px, 292 KB)
+9. The “projection” nodes are already functional, but this tool permits adding some new nodes to adjust the implementation over tricky parts. The fading angles values help avoiding deformations of the projected images on different surfaces’ reliefs setting a range of suitable angles’ values.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ad2043ae-3439-4a09-a486-2d7456b6b41e)
 
 Projection without fading angles’ value.
 
 In the Texture Projector node, there are two connections related to the fading angles’ issue. Create two [Float Constant](https://github.com/url/index.html) nodes to set values to the “Fade Start Angle” and “Fade End Angle”.
 
-imagen.png (295×751 px, 81 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/03f8abd0-526c-44be-870e-8dc2464aec7f)
 
-imagen.png (291×767 px, 81 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/78a56e06-653b-45ec-9869-79d246dc2219)
 
 In this example, the Fade Start Angle has a value of 25º and the Fade End Angle of 45º
 
 Compile and check that even in the tricky surfaces, the projection looks good.
 
-imagen.png (585×626 px, 304 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a67e217c-a379-4c7b-9181-c271692d6d9d)
 
-Extra Steps: Use a mask to create a tattoo
-Another simple way to create a single-color image projected is by using a mask texture (only with alpha channel) and a Color Parameter node to pick the preferred color.
+#### Extra Steps: Use a mask to create a tattoo
+
+10. Another simple way to create a single-color image projected is by using a mask texture (only with alpha channel) and a Color Parameter node to pick the preferred color.
 To do so, select the Texture node of the image projected and, in the Node Properties tab, choose a mask texture.
 
-Step10_Mask.png (220×863 px, 52 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/4a64959b-d713-4253-aa29-e16aba089aae)
 
 The texture applied is “Tattoo_santiago_mask”.
 
-Then, as the mask texture only has the alpha channel, the color one has to be created. To do so, select the Texture Project node and, in the Node Properties tab, add another texture in the Texture sub-tab.
-Step11_TextureProject2Channels.png (225×558 px, 37 KB)
+11. Then, as the mask texture only has the alpha channel, the color one has to be created. To do so, select the Texture Project node and, in the Node Properties tab, add another texture in the Texture sub-tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1a477d27-09f2-4aee-8549-e06cf426b1b6)
+
 The node should have been updated and now should integrate another connection. Leave the mask Texture node connected to “Image 1”.
 
-Remove the Texture To Channels node. It is no longer necessary to extract the alpha channel from the Texture node because the new texture is already a mask. Link the “Image 1” connection of the Texture Project node to the “Base Color Mask” one of the Edit Material node.
+12. Remove the Texture To Channels node. It is no longer necessary to extract the alpha channel from the Texture node because the new texture is already a mask. Link the “Image 1” connection of the Texture Project node to the “Base Color Mask” one of the Edit Material node.
 
-Step12_RemoveAndLink.png (317×833 px, 63 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ef83b994-f996-45d8-b8ac-010a4ef9e998)
 
 Now, the alpha channel of the image projected is already set.
 
-Now, it only remains the color information of the image. Create a [Color Parameter](https://github.com/anticto/Mutable-Documentation/nodes/color-parameter/index.html) node and, in the Node Properties tab, pick a color in the Default Value panel and write a name in the Parameter Name box.
+13. Now, it only remains the color information of the image. Create a [Color Parameter](https://github.com/anticto/Mutable-Documentation/nodes/color-parameter/index.html) node and, in the Node Properties tab, pick a color in the Default Value panel and write a name in the Parameter Name box.
 
-Step13_ColorParameter.png (257×825 px, 64 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8b46c738-e2bc-468e-a9cf-ee21ccd32229)
 
 In this example, a shade of red is picked and the Parameter Names is "Tattoo Color".
 
-To link the Color Parameter node to an image connection, it is necessary to add an intermediary node. In this case, the most suitable one is the Texture From Color node. Create a [Texture From Color](https://github.com/url/index.html) and link its “Color” connection to the Color Parameter node and its “Image” one to the “Image 0” of the Texture Project. This node allows using a color type of node as a texture.
+14. To link the Color Parameter node to an image connection, it is necessary to add an intermediary node. In this case, the most suitable one is the Texture From Color node. Create a [Texture From Color](https://github.com/url/index.html) and link its “Color” connection to the Color Parameter node and its “Image” one to the “Image 0” of the Texture Project. This node allows using a color type of node as a texture.
 
-Step14_TextureFromColor.png (241×706 px, 55 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/de107e9c-d0a6-4193-8330-da98edfed211)
 
-Check that the modified nodes look like the image below.
+15. Check that the modified nodes look like the image below.
 
-Step15A_Changedpart.png (269×739 px, 56 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/64e51544-4330-458c-8a60-bce4f7837b57)
 
 Add the nodes created in the “Fading Angles” extra step if wanted to have a more complete result.
 
-Step15B_SourceGraphTab.png (468×1 px, 140 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/32969012-b52b-4919-a10c-870b20e1301c)
 
 Compile. In the Preview Instance Properties tab, the color-picker should appear altogether with the projector buttons.
 
-imagen.png (220×617 px, 17 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e8eea46b-c1d0-4f3f-b567-382555c57aef)
 
 Try picking a different color, moving the projector, or resetting its position.
 
-imagen.png (759×618 px, 428 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/fb8a9e39-ffa4-4dfc-a706-dc283b4f1b4c)
 
 ## Projector Parameter (Cylindrical)
 
