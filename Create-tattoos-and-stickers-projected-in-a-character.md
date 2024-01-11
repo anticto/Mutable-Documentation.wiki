@@ -340,61 +340,65 @@ This type of projection is only recommended for cylindrical body parts or surfac
 ### Steps
 
 This example starts where the first one finished.
-Check that the Source Graph tab is similar to this image below.
 
-Step1_SourceGraph.png (377×1 px, 117 KB)
+1. Check that the Source Graph tab is similar to this image below.
 
-Remove all the nodes connected to the Texture Project node. In this example the projector is similar to the one in the third example, the Projector parameter (Planar), but instead of a planar projection, the image is to be wrapped around a cylindrical surface.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/88e8a2b0-f7fd-45f2-9566-43518530b7fb)
 
-Step2_RemoveNodes.png (373×1 px, 103 KB)
+2. Remove all the nodes connected to the Texture Project node. In this example the projector is similar to the one in the third example, the Projector parameter (Planar), but instead of a planar projection, the image is to be wrapped around a cylindrical surface.
 
-Change the name of the Child Object node if wanted.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9b695fc8-ce9e-49eb-a65e-b2e7bf586b7f)
 
-Step3A_Santiago.png (213×292 px, 13 KB)
+3. Change the name of the Child Object node if wanted.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/4e3f365a-f558-4f67-aef1-843f012d0d93)
 
 In this case, the Object Name is “Santiago”, because the image projected is Santiago’s cross.
 
 And the name of the Group node as well.
 
-Step3B_GroupName.png (165×313 px, 11 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/53d4351c-193f-49d0-8593-ee3169ab3ce6)
 
-Create a Texture node from the “Image 0” connection of the Texture Project node.
+4. Create a Texture node from the “Image 0” connection of the Texture Project node.
 
-Step4_Texture.png (216×478 px, 35 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3b629126-74aa-4ffa-a824-3454ad567133)
 
-In the Node Properties tab, set an image to be projected. This image must have an alpha channel.
+5. In the Node Properties tab, set an image to be projected. This image must have an alpha channel.
 
-Step5_TextureProperties.png (203×360 px, 11 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d5778779-f3af-4e0b-a395-53e3274f1461)
 
 In this case, the texture applied is “Tattoo_Santiago”.
 
-As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
+6. As the objective is to create a projector that can be controlled and modified directly by the end-user, a Projector Parameter node is needed. Create a [Projector Parameter](https://github.com/url/index.html) and link it to the “Projector” connection of the Texture Project node.
 
-Step6_ProjectorParameter.png (249×486 px, 40 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bb54c7ea-d435-4b85-b3f0-59eca2b4f9dd)
 
-In the Node Properties tab, write a name in the Parameter Name sub-tab. In the Projection Type's drop-down menu select “Cylindrical projection” and, for the moment, leave the Projection Angle value by default.
+7. In the Node Properties tab, write a name in the Parameter Name sub-tab. In the Projection Type's drop-down menu select “Cylindrical projection” and, for the moment, leave the Projection Angle value by default.
 
-Step7A_PropertiesProjectParameter.png (111×321 px, 7 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/04e351e1-6f1f-4b58-a3e1-9b0eaf468ea3)
 
 In this case, the Parameter Name is “Tattoo Position”
 
 For placing the projected image on a “cylindrical” body part there are two options, using the gizmo to control the projector (as in the previous example) or using the “snap to bone” option.
 Inside the Projector Parameter node properties, there is a drop-down menu of all the character’s bones named Projector Bone. Unfold it and select the bone in which the origin of the cylindrical projection is to be placed.
 
-Step7B_Bone.png (305×322 px, 19 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bfbeee19-683b-41c5-bb8d-108b983d5cb4)
 
 Automatically, in the Preview Instance Viewport tab, the cylindrical projector should appear surrounding the left arm. Now, adjust it with the gizmo if necessary and be sure the projection area exceeds the wrapped mesh’s volume.
 
-Step7C_PropertiesProjectParameter.png (513×452 px, 220 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/862b4274-691a-4b2d-9e3e-429df52082d5)
 
-In the Node Properties tab, change the Projection Angle's value to reduce the angular range of the projected image if wanted. This range is defined by the yellow lines of the projection area displayed in the Preview Instance Viewport.
-imagen.png (257×405 px, 21 KB)
+8. In the Node Properties tab, change the Projection Angle's value to reduce the angular range of the projected image if wanted. This range is defined by the yellow lines of the projection area displayed in the Preview Instance Viewport.
 
-imagen.png (588×522 px, 343 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9aa91cf0-dbfc-48bf-b7d9-288a531e5de2)
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/508c3b85-fa60-4f52-a4f7-616071bac19d)
+
 In this example, the Projection Angle's value is 180
 
-Compile.
-imagen.png (590×635 px, 300 KB)
+9. Compile.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/064c022c-5cac-4ebf-a155-d95b2e0be773)
 
 ## Projector Parameter (Wrapping)
 
