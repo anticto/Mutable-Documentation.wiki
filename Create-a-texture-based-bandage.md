@@ -42,21 +42,23 @@ In this example, the grid proportion required is 16x16.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/80f2afb8-65b2-4a24-86fb-ffc465cd1b7e)
 
-In the Node Properties tab, write a name in the Group Name sub-tab and choose the Group Type preferred.
-Step5_GroupNodeNameType.png (155×262 px, 28 KB)
+5. In the **Node Properties** tab, write a name in the **Group Name** sub-tab and choose the **Group Type** preferred.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3bc9442c-e3bb-4cbb-9d67-44afdaa7db13)
+
 In this example, the name is “Bandage” and the type of group is “Toggle”.
 
-6. From this Group node, one bandage option is to be created. From the “Objects” connection of the Group node create a [Child object](https://github.com/anticto/Mutable-Documentation/nodes/child-object/index.html) node.
+6. From this **Group** node, one bandage option is to be created. From the “Objects” connection of the **Group** node create a [Child object](Node-Child-Object) node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/76be8a0e-1d4c-412c-a717-ab42cd36e910)
 
-7. At the Node Properties tab, write a name for this object in the Object Name sub-tab. This name is to be displayed as the title of the toggle button.
+7. At the **Node Properties** tab, write a name for this object in the Object Name sub-tab. This name is to be displayed as the title of the toggle button.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/00620c70-924b-4a30-8cf0-55ddcf0801ae)
 
 In this case, the children object’s name is “Right Hand Bandage”.
 
-8. Drag and drop from the “LOD 0” connection of the Child Object node to create an [Edit Material](https://github.com/anticto/Mutable-Documentation/nodes/edit-material/index.html) node. This node is used to modify the parent’s material parameters by inheriting them and editing the layout block's selection and/or adding masks.
+8. Drag and drop from the “LOD 0” connection of the Child Object node to create an [Edit Material](Node-Edit-Material) node. This node is used to modify the parent’s material parameters by inheriting them and editing the layout block's selection and/or adding masks.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3e4b2d07-91ae-486e-adef-88b23b7fc03d)
 
@@ -89,41 +91,41 @@ At least one block from the layout must be selected to apply any texture variati
 
 In this case, the Texture chosen is “TextureBandage_BandageLong_D”.
 
-12. Create another Texture node from the “Normal” connection of the Edit Material node. The corresponding long-bandaged normal map texture is needed as well.
+12. Create another **Texture** node from the “Normal” connection of the **Edit Material** node. The corresponding long-bandaged normal map texture is needed as well.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/29702b76-88c8-49f7-bb1d-6f2676caeefb)
 
-13. With the previous Texture node selected, apply the normal map including the long bandage in the Node Properties tab.
+13. With the previous **Texture** node selected, apply the normal map including the long bandage in the Node Properties tab.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1beb1197-1819-4e1b-9e04-7e91a04dcca7)
 
 In this example, the Texture selected is “TextureBandage_BandageLong_N”.
 
-14. Finally, in this Edit Material node, a mask is needed to restrict the modification of the color and normal texture to the affected area of the character’s body. Create a Texture node from the “Base Color Mask” connection of the Edit Material.
+14. Finally, in this **Edit Material** node, a mask is needed to restrict the modification of the color and normal texture to the affected area of the character’s body. Create a **Texture** node from the “Base Color Mask” connection of the **Edit Material**.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3f129134-687d-4226-ab48-65774f276c77)
 
-15. In the Node Properties tab, set a mask texture of the character’s body parts that are affected by the long-bandaged textures.
+15. In the **Node Properties** tab, set a mask texture of the character’s body parts that are affected by the long-bandaged textures.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1fc0f92e-067e-458d-ac22-fb4b5edb7fdc)
 
-In this example, the Texture selected is “TextureBandage_MaskBandageLong”.
+In this example, the **Texture** selected is “TextureBandage_MaskBandageLong”.
 
 16. As the mask limits the modifications just for a specific area of the body texture, the previous mask texture must be used on the normal channel as well.
 
-Link the mask Texture node to the “Normal Mask” connection of the Edit Material node. Now, both “masks” connections should be linked to this Texture node.
+Link the mask **Texture** node to the “Normal Mask” connection of the **Edit Material** node. Now, both “masks” connections should be linked to this Texture node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/4e06361b-8fa7-4f86-8c4f-661121ec093a)
 
-17. Check that the nodes in the Source Graph tab look similar to the image below.
+17. Check that the nodes in the **Source Graph** tab look similar to the image below.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7eaf175a-7cca-477c-8465-47e7c53d52b6)
 
-18. Compile. In the Preview Instance Properties tab, a toggle button should appear headed by the Child Object’s name. By default, the toggle group type is disabled.
+18. Compile. In the **Preview Instance Properties** tab, a toggle button should appear headed by the **Child Object**’s name. By default, the toggle group type is disabled.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e9e29322-9a46-41ff-a287-f0d9f2e5aa45)
 
-Enable the bandage option. In the Preview Instance Viewport tab, the character should look like this:
+Enable the bandage option. In the **Preview Instance Viewport** tab, the character should look like this:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/626dd189-1aaf-4864-a73b-014ee493938f)
 
