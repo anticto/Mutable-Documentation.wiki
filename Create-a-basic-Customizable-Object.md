@@ -12,13 +12,13 @@ We recommend visiting the [[ Basic Concepts | Basic-Concepts ]] page before star
 
 In this example, a [[ Skeletal Mesh | Node-Skeletal-Mesh ]] and its [[ Material | Node-Material ]] are set up.
 
-The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject"
+The resulting Customizable Object of this example can be found in the[Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject"
 
 ### Assets required
 
 One material asset or material instance without any parameter (it can have textures but not converted to parameters)
 One skeletal mesh with only one material Slot
-The assets used in this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject
+The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject
 
 ### Steps
 
@@ -86,7 +86,7 @@ In this example, "BaseObject_SingleMaterial" has been used
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c94dde07-f30f-47fe-96a7-1fde0357a386)
 
-The resulting mesh in the [ Preview Instance Viewport | https://github.com/anticto/Mutable-Documentation/wiki/basic-concepts#editors ] tab
+The resulting mesh in the [ Preview Instance Viewport | basic-concepts#customizable-object-editor ] tab
 
 The result of this example is a Customizable Object ready to have its own [Instances](https://github.com/anticto/Mutable-Documentation/basic-concepts/index.html#customizable-object-instance). As there are no customizations or parameters created, the object has the same visual result as the source skeletal mesh with the assigned material asset.
 
