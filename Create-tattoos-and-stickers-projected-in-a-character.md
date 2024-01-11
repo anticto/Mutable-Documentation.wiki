@@ -23,75 +23,75 @@ The assets used in this example can be found in the [Legacy Village Demo](https:
 
 1. The first step is to create a basic [Customizable Object](Create-a-basic-Customizable-Object) asset with the Base Object, the Material and the Skeletal Mesh. Connect all the parameters with the same name.
 
-Step1_CO.png (162×837 px, 414 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e9b7a9ed-a2b0-48de-b1ec-0a496d1f4ed1)
 
 In this example, the Customizable Object asset is named "Tattoo", the Reference Skeletal is "Tattoo_BaseBody", the Material is called “Tattoo_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
 2. As the objective is to project a tattoo on the character’s skin, it is necessary to have the character’s mesh layout divided into blocks so the ones affected can be selected afterward. Create a [Mesh Layout](https://github.com/anticto/Mutable-Documentation/nodes/mesh-layout/index.html) node and link it to the “Tattoo_M Layout” of the Skeletal Mesh node.
 
-Step2_MeshLayout.png (165×1 px, 513 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/becaf973-8bc7-4a89-9475-6a433b9a81a5)
 
 3. In the Node Properties tab, select the Mesh Layout node and create the number of blocks needed to enclose each body part of the character’s mesh.
 
-Step3_MeshLayoutNodeProperties.png (766×634 px, 1 MB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c68fdbd6-97e9-4541-a03a-fd9ca81dbac4)
 
 In this example, the grid proportion required is 16x16.
 
 4. Then, as the projection is a visual option that can be enabled or disabled a Group node is needed. This group is containing all the nodes related to the projection and permits it to become a toggle choice if wanted.
 Create a [Group](Node-Object-Group) node from the “Children” connection of the Base Object.
 
-Step4_Group.png (349×1 px, 1 MB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2bdcba6f-25ec-42a3-b802-a94130cba3e2)
 
 5. In the Node Properties tab, write a name in the Group Name sub-tab and choose the Group Type preferred. Remember that the Group Name is the title of the button or drop-down menu displayed after compiling.
 
-Step5_GroupName.png (159×284 px, 149 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/4ecd13bf-9c44-48e6-8e78-e1844c9bdcf1)
 
 In this example, the name is “Tattoo” and the type of group is “Toggle”.
 
 6. From this Group node, one child object has to be created because it is just one image to be projected. From the “Objects” connection of the Group node create a [Child object](Node-Child-Object) node.
 
-Step6_ChildObject.png (344×975 px, 1000 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/478629ad-74de-4c64-8d17-7a9792b23d37)
 
 7. In the Node Properties tab, write a name for this object in the Object Name sub-tab. This name is to be displayed as the projected image toggle button’s title.
 
-Step7_ChildName.png (203×354 px, 228 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/28205823-769c-4512-9739-383b71fb69af)
 
 In this case, the children object’s name is “Blood Drops”.
 
 8. Drag and drop from the “LOD 0” connection of the Child Object node to create an [Edit Material](https://github.com/anticto/Mutable-Documentation/nodes/edit-material/index.html) node. This node permits editing somehow the parent’s material parameters by inheriting them and adding one mask slot for each.
 
-Step8_EditMaterial.png (131×606 px, 250 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f6afe882-a476-40b1-be7b-aa7563bfe412)
 
 9. With the Edit Material node selected, in the Node Properties’ Parent sub-tab, choose the parent’s material. Afterward, the Edit Material node should have been updated integrating the inherited slots and two masks connections. In this case, to apply the projected tattoo, the “Base Color” parameter and its related mask are the ones needed.
 
-Step9A_EditMaterialParent.png (136×333 px, 150 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ba732c80-924f-4478-8864-faae683a1521)
 
 In this example, the selected material is “Tattoo_M”
 
 Below the Parent sub-tab, the parent’s mesh layout with the blocks created should appear. The projection can be applied on any part of the character’s skin except the eyes.
 Click on the “Select All” button and deselect the eyes’ block.
 
-Step9B_EditMaterialBlocks.png (583×551 px, 959 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d8a89e61-7d70-46b7-a0fd-c79182c96fc8)
 
 In this example, all blocks are selected but the eyes’ one.
 
 10. In this step, the node in charge of projecting an image has to be created. From the “Base Color” connection of the Edit Material node create a [Texture Project](Node-Texture-Project) node. This node allows projecting an image on a mesh providing multiple adjustable options to achieve the most suitable result.
 
-Step10_TextureProject.png (224×561 px, 385 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dedddc37-78ce-4a80-8c55-bae937ff2b79)
 
 11. From the “Image” connection of the Texture Project node create a [Texture](Node-Texture) node. This node has to enclose the Tattoo’s image.
 
-Step11_AddTexture.png (224×430 px, 299 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/11706a12-2c12-4c26-9023-12b09903bf81)
 
 12. In the Node Properties, set the Tattoo’s texture preferred.
 
-Step12_TextureSetBloodDrops.png (179×344 px, 197 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/483b19fa-ec76-4332-8464-91b1244db622)
 
 In this case, the Texture selected is “Tattoo_BloodDrops”.
 
 13. This last image has an alpha channel responsible for outlining the tattoo’s silhouette with a transparent background. Enable this alpha channel for the projection by creating a [Texture To Channels](Node-Texture-To-Channels) node. Link its “Image” connection to the “Image 0” one of the Texture Project node and its “A” connection, the alpha channel, to the "Base Color Mask" connection of the Edit Material node.
 
-Step13_TextureToChannels.png (229×744 px, 516 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bb5921b4-a9af-42e3-af7c-713ffac9af78)
 
 This way of getting the alpha channel from the image itself is highly recommended when the tattoo or sticker has multiple colors. The main reason is that with just one image both color and alpha channels can be obtained. For tattoos with a simple customizable color, an alpha image could be enough. More information in the Extra Step 10 of the Projector Parameter (Planar) example.
 
@@ -99,23 +99,23 @@ This way of getting the alpha channel from the image itself is highly recommende
 
 Create a [Projector Constant](Node-Projector-Constant) node from the “Projector” connection of the Texture Project node.
 
-Step14A_ProjectorConstant.png (242×485 px, 361 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c0a0b1af-b422-4d5d-878c-ea8f8d9358b9)
 
 Move the projector keeping in mind that the projection area must always cross the mesh where the image has to be projected. Choose its placement.
 
-Step14B_PlaceProjector.png (563×398 px, 674 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d6e44a80-eb3a-4b94-bdca-5818c67e9d60)
 
 15. Finally, to finish this example, the Texture Project node must be connected to the mesh on which the image has to be projected. Link the “Mesh” connection of the Texture Project node to the “Tattoo_M Mesh” of the character base’s Skeletal Mesh node.
 
-Step15_SourceGraph.png (409×1 px, 1 MB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/faffd588-ce6e-443d-8c84-d06a22c87eda)
 
 16. Compile. In the Preview Instance Properties, a toggle button should appear with the Tattoo’s name.
 
-Step16_PreviewProperties.png (225×392 px, 31 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1f8e0da5-970b-4fd3-9d4d-01c044eb5c16)
 
 Enable it. The tattoo should appear where the projection area crosses the skin’s mesh.
 
-Step16_PreviewViewport.png (654×406 px, 186 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bd375166-dc2c-4f6d-8eda-7ce144193504)
 
 ## Selectable Projection
 
