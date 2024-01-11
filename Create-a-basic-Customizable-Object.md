@@ -142,9 +142,9 @@ This example gets the value for the "Base Color" parameter from the value in the
 
 As the *Material* node has a connection from the parameter of the set material, it can be now connected to other nodes to change its value. In this bonus example, another texture is set as "Base Color".
 
-The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject_MatParam_3"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject_MatParam_3"
 
-1. From the "Base Color" connection in the Material node, create a [Texture](https://github.com/anticto/Mutable-Documentation/nodes/texture/index.html) node.
+1. From the "Base Color" connection in the Material node, create a [Texture](Node-Texture) node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c96430d3-a5c8-4c29-8f93-101180d244a6)
 
@@ -162,13 +162,16 @@ The resulting mesh with the new texture value.
 
 ## Objects with more than one material
 
-The Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject_MoreMaterials"
+The Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject_MoreMaterials"
+
 In case a skeletal mesh used in a Customizable Object has more than one material, the Skeletal Mesh node will detect it and set its inner connections with its values. In this case, there must be one Material node for each material used. Any number of Material nodes can be connected from the Base Object node.
 
 The following image shows the most basic example of this. A Customizable Object with a skeletal mesh with two materials.
 
-imagen.png (181×777 px, 61 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/aad40d72-b8c3-44ef-bf23-af290d42a739)
+
 Once the skeletal mesh is set in the Skeletal Mesh node, the node is updated with its material connections. In this case, there are two materials without any parameters
 
-image.png (829×937 px, 1 MB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/eaa44a31-ec5b-43e4-8839-3e0c0931263c)
+
 The resulting mesh. Notice that the character now have eyelashes.
