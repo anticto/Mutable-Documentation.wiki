@@ -116,7 +116,7 @@ In this example it is called "Material with parameter".
 
 5. Set the material asset with the parameter in the Material node in the Graph Node Properties tab. The parameter should now appear as a new soft blue connection in the Material node.
 
-[imagen.png (276×927 px, 64 KB)](https://work.anticto.com/file/data/djju2mhbdx55sfet57te/PHID-FILE-v7wlvyftkzjrmis4pgds/imagen.png)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a3e5a82c-734e-4a10-9ac0-0d0827709835)
 
 In this example, the material asset used is "BaseObject_Param". This material has a parameter called "Base Color" which appears in the Material node.
 
