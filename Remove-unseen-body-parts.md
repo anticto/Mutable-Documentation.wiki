@@ -1,6 +1,6 @@
 ### Overview
 
-This article explains several ways to use **Mutable to remove unseen parts of meshes. The most common examples are the parts underneath cloth pieces from a character's body. In this case, some parts of a character's base body are removed when a shirt, trousers and boots are activated.
+This article explains several ways to use **Mutable** to remove unseen parts of meshes. The most common examples are the parts underneath cloth pieces from a character's body. In this case, some parts of a character's base body are removed when a shirt, trousers and boots are activated.
 
 Each cloth piece is a Child Object of the body and has a different way to remove meshes.
 
@@ -77,7 +77,7 @@ In this example, the Skeletal Mesh is “RemoveUnseen_Shirt”.
 
 Link its “Unnamed Material Mesh” connection to the “Mesh”’ Material node’s one. With this connection, the child object is already created.
 
-9. Once the child object is created, the objective of this exercise is to remove the mesh of the character’s body hidden under the shirt using a clipping volume method. Create a [Clip Mesh With Mesh](https://github.com/anticto/Mutable-Documentation/nodes/clip-mesh-mesh/index.html) node from the “LOD 0” connection of the Child Object node.
+9. Once the child object is created, the objective of this exercise is to remove the mesh of the character’s body hidden under the shirt using a clipping volume method. Create a [Clip Mesh With Mesh](Node-Clip-Mesh-With-Mesh) node from the “LOD 0” connection of the Child Object node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7e25cbc0-fba1-4e44-9195-eaabb53ac95a)
 
@@ -174,7 +174,7 @@ Afterward, link the “meshes” connections of the Skeletal Mesh node and the M
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9a057012-e911-427d-8e8a-e3e9a978c934)
 
-6. The second child object is already created. Now, a different method of removing the unseen mesh is required. From the “LOD 0” connection of the Child Object node, create a [Remove Mesh](https://github.com/anticto/Mutable-Documentation/nodes/remove-mesh/index.html) node. This node removes coincident identical faces, normally a part of a duplicate of the base mesh.
+6. The second child object is already created. Now, a different method of removing the unseen mesh is required. From the “LOD 0” connection of the Child Object node, create a [Remove Mesh](Node-Remove-Mesh) node. This node removes coincident identical faces, normally a part of a duplicate of the base mesh.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d33efe46-0d7a-4127-b94a-fcbc3f7d6728)
 
@@ -255,7 +255,7 @@ Don’t forget to link the “meshes” connections of the Skeletal Mesh and Mat
 
 To move on to the next step it is recommended to compile and enable the boots.
 
-6. In this step, the third removal mesh method is introduced. The [Clip Morph Mesh](https://github.com/anticto/Mutable-Documentation/nodes/clip-morph-mesh/index.html) node uses a plane from which the mesh is clipped and moreover it can be deformed to suit better its purpose. In this case, the node is needed to remove part of the trousers’ mesh to simulate they are inside the boots when both are enabled at the same time. Create Clip Morph Mesh from the “LOD 0” connection of the Child Object.
+6. In this step, the third removal mesh method is introduced. The [Clip Morph Mesh](Node-Clip-Morph-Mesh) node uses a plane from which the mesh is clipped and moreover it can be deformed to suit better its purpose. In this case, the node is needed to remove part of the trousers’ mesh to simulate they are inside the boots when both are enabled at the same time. Create Clip Morph Mesh from the “LOD 0” connection of the Child Object.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/fe8d3214-e80c-4645-bcfc-4c158b5eba87)
 
@@ -352,13 +352,13 @@ This is a very simple case created to show how the blocks' removal works. This e
 
 ### Steps
 
-1. The first step is to create a basic [Customizable Object](https://github.com/anticto/Mutable-Documentation/create-a-basic-customizable-object/index.html) asset with the Base Object, a Material node, and a Skeletal Mesh. Link all the connections of the same color.
+1. The first step is to create a basic [Customizable Object](Basic-Concepts#customizable-object) asset with the Base Object, a Material node, and a Skeletal Mesh. Link all the connections of the same color.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6a7ab602-c5d6-4316-b310-976c85a20d34)
 
 In this example, the Customizable Object asset is named "RemoveBlocks", the Reference Skeletal is "RemoveBlocks_BaseBody", the Material is called “RemoveBlocks_M” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
-2. Before using this removal method, the different character's mesh parts should be enclosed into blocks so they can work separately. Create a [Mesh Layout](https://github.com/anticto/Mutable-Documentation/nodes/mesh-layout/index.html) node and link it to the "Unnamed Material Layout" connection of the Skeletal Mesh node.
+2. Before using this removal method, the different character's mesh parts should be enclosed into blocks so they can work separately. Create a [Mesh Layout](Node-Mesh-Layout) node and link it to the "Unnamed Material Layout" connection of the Skeletal Mesh node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dbc735a6-9d3f-4a62-8a0b-2ae95f3aca4f)
 
@@ -380,7 +380,7 @@ In this example, the grid proportion required is 16x16.
 
 In this case, the name is "Remove Body Parts".
 
-6. Finally, create a [Remove Mesh Blocks](https://github.com/anticto/Mutable-Documentation/nodes/remove-mesh-blocks/index.html) node and connect it to the "LOD 0" of the Child Object node.
+6. Finally, create a [Remove Mesh Blocks](Remove-Mesh-Blocks) node and connect it to the "LOD 0" of the Child Object node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5c711e5f-e87e-46fe-a76e-4b82adf09c4e)
 
