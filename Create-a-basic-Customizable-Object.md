@@ -12,7 +12,7 @@ We recommend visiting the [[ Basic Concepts | Basic-Concepts ]] page before star
 
 In this example, a [[ Skeletal Mesh | Node-Skeletal-Mesh ]] and its [[ Material | Node-Material ]] are set up.
 
-The resulting Customizable Object of this example can be found in the[Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/BasicObject named "BaseObject"
 
 ### Assets required
 
@@ -74,7 +74,7 @@ In this example, "BaseObject_NoParam" has been used
 
 In this example, "BaseObject_SingleMaterial" has been used
 
-9. The Skeletal Mesh node should have been updated and now it incorporates two slots. Link the "Unnamed Material Mesh" to the"Mesh" connection of the Material node.
+9. The Skeletal Mesh node should have been updated and now it incorporates two slots. Link the "Unnamed Material Mesh" to the "Mesh" connection of the Material node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5ab90a58-6c0f-40ef-8c1c-81a79dc973f2)
 
@@ -86,9 +86,9 @@ In this example, "BaseObject_SingleMaterial" has been used
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c94dde07-f30f-47fe-96a7-1fde0357a386)
 
-The resulting mesh in the [ Preview Instance Viewport | basic-concepts#customizable-object-editor ] tab
+The resulting mesh in the [[ Preview Instance Viewport | basic-concepts#customizable-object-editor ]] tab
 
-The result of this example is a Customizable Object ready to have its own [Instances](https://github.com/anticto/Mutable-Documentation/basic-concepts/index.html#customizable-object-instance). As there are no customizations or parameters created, the object has the same visual result as the source skeletal mesh with the assigned material asset.
+The result of this example is a Customizable Object ready to have its own [Instances](basic-concepts#customizable-object-instance). As there are no customizations or parameters created, the object has the same visual result as the source skeletal mesh with the assigned material asset.
 
 ## Materials with parameters
 
