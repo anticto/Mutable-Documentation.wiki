@@ -10,7 +10,7 @@ We recommend visiting the [[ Basic Concepts | Basic-Concepts ]] page before star
 
 ## Basic Object
 
-In this example, a [[ Skeletal Mesh | Node-Skeletal-Mesh ]] and its [[ Material || Node-Material ]] are set up.
+In this example, a [[ Skeletal Mesh | Node-Skeletal-Mesh ]] and its [[ Material | Node-Material ]] are set up.
 
 The resulting Customizable Object of this example can be found in the [Village Demo](https://github.com/anticto/examples/index.html#village-demo) in Content/HowTo/BasicObject named "BaseObject"
 
@@ -48,7 +48,7 @@ Every Customizable Object has one Base Object node that is the root of the Objec
 
 In this example, the node is named "Base Object"
 
-5. Create a [[ Material || Node-Material ]] node. To do it you can click and drag the "LOD 0" connection from the Base Object node to any empty space in the graph and then writing "Material" in the contextual menu.
+5. Create a [[ Material | Node-Material ]] node. To do it you can click and drag the "LOD 0" connection from the Base Object node to any empty space in the graph and then writing "Material" in the contextual menu.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/df30acb3-37dd-40ae-98f4-eebba160b854)
 
@@ -60,25 +60,33 @@ You can also create any node by right-clicking in the background of the graph an
 
 6. Set a material asset or a material instance to the Material node. To do this, select the Material node and set the material in the Graph Node Properties tab.
 
-imagen.png (270×382 px, 28 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d55926fb-0c13-4e4e-a622-da5496bcd6ba)
 
 In this example, "BaseObject_NoParam" has been used
 
-Create a [Skeletal Mesh](https://github.com/anticto/Mutable-Documentation/nodes/skeletal-mesh/index.html) node.
-imagen.png (139×638 px, 32 KB)
-With the Skeletal Mesh node selected, set a skeletal mesh in the Graph Node Properties tab.
-imagen.png (202×384 px, 20 KB)
+7. Create a [[ Skeletal Mesh | Node-Skeletal-Mesh ]] node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/08abcf65-d313-4494-ae29-ffafe5849d9d)
+
+8. With the Skeletal Mesh node selected, set a skeletal mesh in the Graph Node Properties tab.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3fc19e0b-8c0c-4fb8-8cb9-e12fcf96cfed)
+
 In this example, "BaseObject_SingleMaterial" has been used
 
-The Skeletal Mesh node should have been updated and now it incorporates two slots. Link the "Unnamed Material Mesh" to the"Mesh" connection of the Material node.
-imagen.png (115×635 px, 32 KB)
-Compile the Customizable Object by clicking on the Compile button in the top bar of Mutable Editor.
-imagen.png (175×479 px, 28 KB)
+9. The Skeletal Mesh node should have been updated and now it incorporates two slots. Link the "Unnamed Material Mesh" to the"Mesh" connection of the Material node.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5ab90a58-6c0f-40ef-8c1c-81a79dc973f2)
+
+10. Compile the Customizable Object by clicking on the Compile button in the top bar of Mutable Editor.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/59cc49e8-1426-4e19-a32b-bfbc0dbbe490)
 
 ### Result
 
-imagen.png (638×535 px, 226 KB)
-The resulting mesh in the [Preview Instance Viewport](https://github.com/anticto/Mutable-Documentation/basic-concepts/index.html#editors) tab
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c94dde07-f30f-47fe-96a7-1fde0357a386)
+
+The resulting mesh in the [ Preview Instance Viewport | https://github.com/anticto/Mutable-Documentation/wiki/basic-concepts#editors ] tab
 
 The result of this example is a Customizable Object ready to have its own [Instances](https://github.com/anticto/Mutable-Documentation/basic-concepts/index.html#customizable-object-instance). As there are no customizations or parameters created, the object has the same visual result as the source skeletal mesh with the assigned material asset.
 
