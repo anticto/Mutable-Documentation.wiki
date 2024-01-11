@@ -217,7 +217,7 @@ This example begins where the previous one finished.
 
 1. Check that the Source Graph tab is similar to this image below.
 
-imagen.png (577×1 px, 163 KB)
+
 
 A comment is used to join and spot all the nodes involving the “Lines Pattern” used in the previous example.
 
