@@ -407,54 +407,55 @@ This last case shows how to project an image on a side of the character’s trun
 ### Steps
 
 This example starts where the first one finished.
-Check that the Source Graph tab is similar to this image below.
 
-imageStep1.png (533×1 px, 131 KB)
+1. Check that the Source Graph tab is similar to this image below.
 
-Remove just the Projector Parameter node connected to the Texture Project one. A new node is to be used with the default parameter’s details.
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ae23dc49-2fe3-41b7-a7fd-c7ca1924c85c)
 
-imageStep2A.png (484×1 px, 124 KB)
+2. Remove just the Projector Parameter node connected to the Texture Project one. A new node is to be used with the default parameter’s details.
+
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9e018adb-f5d4-42b1-8eda-dcde65c8c9eb)
 
 You can change the name of the Group node as well for better organisation.
 
-imageStep2B.png (190×486 px, 27 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8724a5aa-937b-4bbf-be15-dc12d4a3c781)
 
 In this case, the name is changed into “Tattoo Wrapping”.
 
-Create a new Project Parameter node and link it to the “Projector” connection of the Texture Project node.
+3. Create a new Project Parameter node and link it to the “Projector” connection of the Texture Project node.
 
-imageStep3.png (236×454 px, 41 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c8c8af51-60c2-463a-a0e2-de5c3efe8de4)
 
-With the Project Parameter node selected, name this parameter at the Node Properties tab. In the Projection Type's drop-down menu select “Wrapping projection”.
+4. With the Project Parameter node selected, name this parameter at the Node Properties tab. In the Projection Type's drop-down menu select “Wrapping projection”.
 
-imageStep4.png (200×382 px, 13 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f8c2c916-3de3-4643-972a-7a3b228f8545)
 
 In this example, the Parameter Name is “Tattoo Position”.
 
-In the Preview Instance Viewport, place the projector aiming at an “organically irregular” body part of the character by using the gizmo to control it. Note that the red arrow of the gizmo (x-axis) points at the projection’s direction.
+5. In the Preview Instance Viewport, place the projector aiming at an “organically irregular” body part of the character by using the gizmo to control it. Note that the red arrow of the gizmo (x-axis) points at the projection’s direction.
 
-imageStep5.png (676×529 px, 322 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/28c64b43-1a02-4412-a560-fbc6dc9a7f43)
 
 In this example, the projection area is placed over the left side of the character’s trunk.
 
-Compile. Enable the "Santiago" toggle button in the Preview Instance Properties tab. Check that the image is well displayed over the character’s surface.
+6. Compile. Enable the "Santiago" toggle button in the Preview Instance Properties tab. Check that the image is well displayed over the character’s surface.
 
-imageStep6A.png (214×521 px, 15 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/73d15ff9-59e1-480e-80c8-f2a597131796)
 
-imageStep6B.png (668×516 px, 369 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7a276ce8-2828-4dc5-95cf-b697ba23677e)
 
-Play around with the end-user projector buttons that should appear on the Preview Instance Properties tab. Click on the «Select Projector» button and enlarge the projected image in order to maximize the «wrapping effect» around the surface if desired.
+7. Play around with the end-user projector buttons that should appear on the Preview Instance Properties tab. Click on the «Select Projector» button and enlarge the projected image in order to maximize the «wrapping effect» around the surface if desired.
 
-imageStep7A.png (632×510 px, 303 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3a562839-2d1b-43de-805b-b32130d258e6)
 
 Final result:
 
-imageStep7B.png (439×337 px, 162 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9cdbd9bf-6dbb-41eb-a3bd-e4bdc59ff054)
 
-imageStep7C.png (392×362 px, 160 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9125afd0-079c-4f79-b6ec-c06b86186b10)
 
 Copy the new placement created with the end-user button by selecting «Copy Transform» and clicking on «Paste» once inside the Projector Parameter node’s properties. This allows saving the final position as default.
 
-extraA.png (65×589 px, 6 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2a265291-4170-4a60-9f42-09298d64ca8b)
 
-extraB.png (93×501 px, 16 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2e550be1-18bb-4d97-93ac-efa162a5eb01)
