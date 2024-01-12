@@ -16,7 +16,7 @@ The assets used in this example can be found in the [Legacy Village Demo](https:
 
 1. The first step is to create a basic [Customizable Object](Create-a-basic-Customizable-Object) asset with the Base Object, the Material, and the Skeletal Mesh. Link all the connections.
 
-imagen.png (166×1 px, 79 KB)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f71475e1-9664-43ff-9eae-3c99e4e66335)
 
 In this example, the Customizable Object asset is named "CustomizableObject_MorphStackNodes", the Reference Skeletal is "BaseObject_MorphStackNodes", the Material is called “BaseMaterial_MorphStackNodes” and the Skeletal Mesh is the same as the Reference Skeletal’s one.
 
