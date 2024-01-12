@@ -11,7 +11,7 @@
 - [[ Create multilayer projections on switchable parts ]]
 - [[ Interpolate between two textures ]]
 - [[ Create material variations]]
-- [[ Adjust the previews of your Customizable Objects ]]
+- [[ Adjust the previews of your Customizable Objects | Preview-Options ]]
 - [[ Use mesh morph stack nodes]] 
 - [[ Use Data Tables with Table Nodes ]] 
 
