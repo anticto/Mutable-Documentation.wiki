@@ -119,7 +119,7 @@ How are customized objects stored and replicated on the network?
 
 
 #### [[Example workflows|Workflows]]
-Description of how the different ways of using Mutable work, and how to set them up.
+Description of how the different ways of using Mutable, and how to set them up.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235165307-e0b07951-cc57-4f56-b2f4-2c548c6b1256.png">
 
