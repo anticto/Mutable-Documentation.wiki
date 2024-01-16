@@ -44,13 +44,13 @@ The main panels of this interface are:
 * **Source Graph** : It contains the diagram of nodes that define this CustomizableObject structure, including its LODs, materials, meshes, textures, parameters and effects that connect them all.
 * **Object Properties** : This panel has the general properties of the object.
 * **Node Properties** : When a node is selected in the //Source Graph// its properties are displayed here.
-* **Preview Instance Viewport** : When an objects is open and compiled, this panel will show the 3D preview. See the article [[ mutable/unreal-engine-4/user-documentation/preview-object/| Tuning the Preview Of An Object ]] for details.
-* **Preview Instance Parameters** : This panel shows the current parameters for the preview object. They can be directly modified here. It can also "Bake" the current instance into a set of standard Unreal Engine assets. See this article for details on [[ mutable/unreal-engine-4/user-documentation/baking-instances/ | baking objects ]].
+* **Preview Instance Viewport** : When an objects is open and compiled, this panel will show the 3D preview. See the article [[ Tuning the Preview Of An Object | Preview-Options ]] for details.
+* **Preview Instance Parameters** : This panel shows the current parameters for the preview object. They can be directly modified here. It can also "Bake" the current instance into a set of standard Unreal Engine assets. See this article for details on [[ baking objects | baking-instances ]].
 
 The editor contains its own tool bar with the following elements:
 
 * **Save** Saves the current object.
-* **Compile** Compile the current object with all of its children and update the preview. This is necessary to reflect changes in the graph. Find out more about the compilation options in the [[ mutable/unreal-engine-4/technical/#performance | Performance Tuning ]] documentation.
+* **Compile** Compile the current object with all of its children and update the preview. This is necessary to reflect changes in the graph. Find out more about the compilation options in the [Performance Tuning](https://github.com/anticto/Mutable-Documentation/wiki#performance) documentation.
 * **Compile Only Selected** Compile the current object, and only the children that are currently in use in the preview. This is useful for faster iteration when the customizable object is very big.
 
 ## Customizable Object Instance Editor
@@ -117,7 +117,7 @@ Mutable has several features to handle object interactions. The most basic one i
 
 Additionally, Mutable has a system to create different variations of an object based on what other objects are added to an instance. For example, you may have a character with several hair styles, and optionally hats. You may want to create variations for some of the hairstyles to be used when a type of hat is also present in the character.  You can use the Material Variations for this.
 
-Another example of object interaction is the selective removal of mesh fragments. This can be seen in the section [[ mutable/unreal-engine-4/user-documentation/remove-unseen-parts/|Remove unseen mesh parts]].
+Another example of object interaction is the selective removal of mesh fragments. This can be seen in the section [[ Remove unseen mesh parts | Remove-unseen-body-parts ]].
 
 These two types of object interactions use the Tag system. You can define your own Tags and they are enabled when an object is active in an instance. The Material Node is the place where you can add the tags which are just text labels. Then, there are several nodes that will act differently based on what tags are enabled in a particular instance, like the Material Variation Node, or the Clip Mesh With Mesh Node.
 
