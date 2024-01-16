@@ -30,4 +30,4 @@
 * [Baking Instances](https://github.com/anticto/Mutable-Documentation/wiki/baking-instances)
 * [Populations and Crowds](https://github.com/anticto/Mutable-Documentation/wiki/Populations)
 
-[Demo project](https://github.com/anticto/Mutable-Documentation/wiki#demo-project)
+[Sample projects](https://github.com/anticto/Mutable-Documentation/wiki#demo-project)
