@@ -44,7 +44,7 @@ No. Mutable only builds meshes and textures for your static or skeletal objects,
 
 ### Does Mutable provide a crowd system?
 
-Yes, Mutable provide a built-in out-of-the-box system to generate crowds.  its customization features combined with LOD support is used to easily create populations. Check for <a href="https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/population/">more information here
+Yes, Mutable provide a built-in out-of-the-box system to generate crowds.  its customization features combined with LOD support is used to easily create populations. Check [[ this page | Populations ]] for more information.
 
 ### Is it possible to connect the solution to any Navigation System, IK solver, and Crowd System?
 
