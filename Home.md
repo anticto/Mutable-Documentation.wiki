@@ -163,5 +163,5 @@ Tools to generate static characters assets inside the editor.
 Tools to generate crowds of mutable objects with specific conditions and constraints.
 
 
-## Demo project
+## Sample projects
 
