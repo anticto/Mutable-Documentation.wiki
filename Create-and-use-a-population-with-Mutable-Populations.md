@@ -29,52 +29,48 @@ For this example:
 
 4.1. Select the Parameter "Shirts":
 
-> add "Cheap" to "None"
-
-> add "Cheap" to "Basic"
-
-> add "Cheap" to "Poor"
-
-> add "Expensive" to "2nd"
-
-> add "Expensive" to "3rd"
+* add "Cheap" to "None"
+* add "Cheap" to "Basic"
+* add "Cheap" to "Poor"
+* add "Expensive" to "2nd"
+* add "Expensive" to "3rd"
 
 4.2. Select the Parameter "Shoes":
 
-> add "Cheap" to "None"
-> add "Expensive" to "Boots"
+* add "Cheap" to "None"
+* add "Expensive" to "Boots"
 
 4.3. Select the Parameter "Trousers":
 
-> add "Expensive" to "Leggins Officer"
-> add "Cheap" to "Long"
-> add "Cheap" to "Short Farmer"
+* add "Expensive" to "Leggins Officer"
+* add "Cheap" to "Long"
+* add "Cheap" to "Short Farmer"
 
 4.4. Select the Parameter "Bandage Left Hand":
 
-> add "Cheap" to "Forearm L"
-> add "Cheap" to "Hand L"
+* add "Cheap" to "Forearm L"
+* add "Cheap" to "Hand L"
 
 4.4. Select the Parameter "Bandage Right Hand":
 
-> add "Cheap" to "Forearm R"
-> add "Cheap" to "Hand R"
+* add "Cheap" to "Forearm R"
+* add "Cheap" to "Hand R"
 
 4.6. Select the Parameter "Wrist Cover Left":
 
-> add "Cheap" to "None"
+* add "Cheap" to "None"
 
 4.7. Select the Parameter "Wrist Cover Right":
 
-> add "Cheap" to "None"
+* add "Cheap" to "None"
 
-5. Add tags to the class wide population tag lists
+### 5. Add tags to the class wide population tag lists
 
 For this example: add "Cheap" to the White List, "Expensive" to the Black List.
 
 At this stage, when you are at your own, it's recommended to start using the "Test Population Class" button. Each Constraint added reduces the randomness but gives more personality to the Population Class. It's a balance act that depends on the variety of your Customizable Object. In this tutorial, if you execute it now, you'll see that the poor folks have proper (miserable) clothing, but the other details don't match the image we are looking for. The colors are too cheerful, and some things are out of place.
 
-6. Add characteristics for specific parameters
+### 6. Add characteristics for specific parameters
 
 6.1. Add a Characteristic for the Parameter "Amulet" and a Constraint of type Bool:
 
@@ -93,20 +89,20 @@ Add range, set 1.0 as the maximum range and set 0.85 as the minimum range
 
 Choose the discrete value "Lines"
 
-7. Create other Population Classes to add variety to the Population
+### 7. Create other Population Classes to add variety to the Population
 For example, a Population Class can be made in the following simple steps:
 
 Create a new Population Class using Bandit_forRPG, name it "Rich"
 Add "Expensive" to the Population Class class-wide whitelist.
 
-= Population creation
+# Population creation
 
 1. Create a Customizable Population asset.
 2. Name it. For this example, "Townsfolk".
 3. Add one element to class weights. For this example, set the class to Poor and the class weight to 9.
 3. Add one element to class weights. For this example, set the class to Rich and let the class weight be 1.
 
-= Population usage
+# Population usage
 
 From where you want to generate Customizable Object Instances, simply call "generate population" on a Population asset. You can choose how many are created in a single pass, and regenerate the same Customizable Object Instance for them from a seed. You can get the seed on each generated instance call.
 
