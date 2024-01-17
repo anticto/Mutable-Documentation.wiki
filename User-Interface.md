@@ -11,13 +11,11 @@ This article explains the steps to go from an existing Customizable Object to a 
 # Create States
 This chapter covers the creation and configuration of two States: one in-game State and one edition State.
 
-(NOTE) The resulting Customizable Object of this example can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
-
 ## Assets required
 
 * A Customizable Object with at least one **Group Object Node** in the hierarchy
 
-(NOTE) The asset used in this step can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/RemoveUnseen// named "RemoveUnseen" together with the assets that create it.
+(NOTE) The resulting Customizable Object of this example can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
 
 ## Steps
 
