@@ -1,7 +1,7 @@
-# Village Demo
-This demo shows how to create a complex model with a lot of customization options. The quality level is for a game with many characters on screen. It also shows how to use it to create a player customization lobby, game-designed created instances to place in a level, and procedural instances created on the fly. It is also the demo that contains the data used for most examples and tutorials in this documentation.
+# Village Sample
+This sample shows how to create a complex model with a lot of customization options. The quality level is for a game with many characters on screen. It also shows how to use it to create a player customization lobby, game-designed created instances to place in a level, and procedural instances created on the fly. It is also the sample that contains the data used for most examples and tutorials in this documentation.
 
-The demo has 2 different levels:
+The sample has 2 different levels:
 
 * Village: It's an example of a pre-designed level with character instances designed in the editor like it would be done in an RPG village. There is also a spot where in-game customization of your character can be done.
 
@@ -11,9 +11,9 @@ The demo has 2 different levels:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6c9ea9ac-c48c-415b-b10f-70d237969483)
 
-# Cyborg and Weapon Demo
+# Cyborg and Weapon Sample
 
-This demo shows how to build a high-end 3D model with the best looking features. It also showcases an example of using Mutable for inanimate objects, in this case a customizable weapon. To work with this demo a workstation with 32Gb of memory is required.
+This sample shows how to build a high-end 3D model with the best looking features. It also showcases an example of using Mutable for inanimate objects, in this case a customizable weapon. To work with this sample a workstation with 32Gb of memory is required.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d0f7f812-62d1-4111-88c8-d481ae828a06)
 
