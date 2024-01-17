@@ -31,3 +31,4 @@
 * [Populations and Crowds](https://github.com/anticto/Mutable-Documentation/wiki/Populations)
 
 [Sample projects](https://github.com/anticto/Mutable-Documentation/wiki#demo-project)
+* [Legacy Sample Projects](Legacy-Sample-Projects)
