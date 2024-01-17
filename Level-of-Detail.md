@@ -16,6 +16,6 @@ If the LOD pin of a node has nothing connected to it, the object will disappear 
 
 Since customizable objects may become very big, there is a way to simplify the generation of LODs without having to multiply all the nodes. This method can be enabled by choosing the right option for the **AutoLOD Strategy** field in [[ Base Object | Node-Base-Object ]]  and  [[ Child Object | Node-Child-Object ]] nodes:
 
-* //Manual//: Use the LODs as defined in this node.
-* //Automatic//: Generate as many LODs as the parent object requires, using the same diagram connected to LOD 0. However for StaticMesh and SkeletalMesh nodes connected to this diagram, if they have LODs, the matching LOD will be used for each LOD of the node.
-* //Inherit from parent object// : it will use the same strategy used by the parent object of a child object. It is not a valid option for the root Base Object, so choosing it there will be considered as having it set to //Manual//.
+* **Manual**: Use the LODs as defined in this node.
+* **Automatic**: Generate as many LODs as the parent object requires, using the same diagram connected to LOD 0. However for StaticMesh and SkeletalMesh nodes connected to this diagram, if they have LODs, the matching LOD will be used for each LOD of the node.
+* **Inherit from parent object** : it will use the same strategy used by the parent object of a child object. It is not a valid option for the root Base Object, so choosing it there will be considered as having it set to **Manual**.
