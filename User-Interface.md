@@ -4,7 +4,7 @@ This article explains the steps to go from an existing Customizable Object to a 
 
 * **[[Create States|User-Interface#create-states]]:** Create an configure the multiple States.
 * **[[Set UI data|User-Interface#set-ui-data]]:** Add metadata to Customizable Objects to automatically create an UI.
-* **[[Access the UI data|#access-data]]:** Read the UI metadata of a Customizable Object to adapt widgets to the character parameters.
+* **[[Access the UI data|User-Interface#access-ui-data]]:** Read the UI metadata of a Customizable Object to adapt widgets to the character parameters.
 
 (WARNING) We recommend visiting the [[Basic Concepts | basic-concepts]] and [[ States | States ]] pages before start creating any State.
 
