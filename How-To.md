@@ -14,6 +14,7 @@
 - [[ Adjust the previews of your Customizable Objects | Preview-Options ]]
 - [[ Use mesh morph stack nodes]] 
 - [[ Use Data Tables with Table Nodes ]] 
+- [[ Create and use a population with Mutable Populations ]]
 
 
 
