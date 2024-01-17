@@ -8,7 +8,7 @@ This article explains the steps to go from an existing Customizable Object to a 
 
 (WARNING) We recommend visiting the [[mutable/unreal-engine-4/user-documentation/basic-concepts/ | Basic Concepts ]] and [[mutable/unreal-engine-4/user-documentation/states/ | States]] pages before start creating any State.
 
-# Create States{anchor #create-states}
+# Create States
 This chapter covers the creation and configuration of two States: one in-game State and one edition State.
 
 (NOTE) The resulting Customizable Object of this example can be found in the [[mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
@@ -16,9 +16,10 @@ This chapter covers the creation and configuration of two States: one in-game St
 ## Assets required
 * A Customizable Object with at least one **Group Object Node** in the hierarchy
 
-(NOTE) The asset used in this step can be found in the [[ mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/RemoveUnseen// named "RemoveUnseen" together with the assets that create it.
+(NOTE) The asset used in this step can be found in the [[ Village Demo | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/RemoveUnseen// named "RemoveUnseen" together with the assets that create it.
 
 ## Steps
+
 1) The first step is to create the States at the Customizable Object where they are most relevant. Add two States for the Base Object, at the **node properties States** array.
 
 ![image](https://user-images.githubusercontent.com/7405808/227285591-73eba5e5-0a44-4d55-83b0-96014bff9e99.png)
@@ -26,6 +27,7 @@ This chapter covers the creation and configuration of two States: one in-game St
 >In this example, the **Customizable Object** has been renamed "Data Driven UI Character"
 
 ---
+
 2) The second step is to create an in-game state to use in situations where there's no plan on changing properties fast. Name the first state created, and make sure the options "Don not compress Runtime Textures" and "Build Only First LOD" are **off**.
 
 ![image](https://user-images.githubusercontent.com/7405808/227285655-54549710-da74-4c6c-8f38-b8c3e65b624d.png)
@@ -33,6 +35,7 @@ This chapter covers the creation and configuration of two States: one in-game St
 >In this example, the **State** has been named "InGame"
 
 ---
+
 3) The third step is to create a state to use in a character edition lobby, where many parameter changes are expected. Name the second state created, and make sure the options "Don't compress Runtime Textures" and "Build Only First LOD" are **on**.
 
 ![image](https://user-images.githubusercontent.com/7405808/227285730-be921ac7-5ec1-4c30-b786-e16189cede9b.png)
@@ -40,51 +43,71 @@ This chapter covers the creation and configuration of two States: one in-game St
 >In this example, the **State** has been named "Clothing"
 
 ---
+
 4) To finish the edition State, add the parameters which are important to this State. To do so, add as many properties as needed in the **Runtime Parameters** array. For this guide we are going to add all the clothing parameters.
 
 ![image](https://user-images.githubusercontent.com/7405808/227285753-eca102b8-fb0c-4e36-9460-4d55a912e07d.png)
 
->In this example, we need three parameters, named "Boots", "Trousers" and "Shirt". Because the Group Type is of type **Toggle**, it defines an independent parameter for each of its child objects. In the example, as we want to use all of the objects, we add all three parameters (one from each child). ![image](https://user-images.githubusercontent.com/7405808/227285833-971adcca-6deb-4285-bcb0-d2a732e1d972.png)![image](https://user-images.githubusercontent.com/7405808/227285869-3ad4ef40-f307-4520-9654-c8a686bb0ae1.png)
+>In this example, we need three parameters, named "Boots", "Trousers" and "Shirt". Because the Group Type is of type **Toggle**, it defines an independent parameter for each of its child objects. In the example, as we want to use all of the objects, we add all three parameters (one from each child). 
 
-(WARNING) When the parameter comes from a Group Object with the Group Type of types **Toggle**, the parameter name is the Object Name of each Child Object. ![image](https://user-images.githubusercontent.com/7405808/227285900-b46fae82-c262-4cf1-a0c8-d8196e41f8d6.png)
+![image](https://user-images.githubusercontent.com/7405808/227285833-971adcca-6deb-4285-bcb0-d2a732e1d972.png)
 
-(WARNING) When the parameter comes from a Group Object with the Group Type of types **At least one Option** or **One or None**, the name of this parameter is the **Group Name** of that Group Object. ![image](https://user-images.githubusercontent.com/7405808/227285944-b9a9c995-8b70-4122-80d2-54cb7d1be542.png)
+![image](https://user-images.githubusercontent.com/7405808/227285869-3ad4ef40-f307-4520-9654-c8a686bb0ae1.png)
 
-(WARNING) When the parameter comes from a Parameter Node, the parameter name is the **Parameter Name** from that Parameter Node. ![image](https://user-images.githubusercontent.com/7405808/227285985-ace7d61f-cf57-4f6c-b868-a64027fcd0df.png)
+(WARNING) When the parameter comes from a Group Object with the Group Type of types **Toggle**, the parameter name is the Object Name of each Child Object. 
+
+![image](https://user-images.githubusercontent.com/7405808/227285900-b46fae82-c262-4cf1-a0c8-d8196e41f8d6.png)
+
+(WARNING) When the parameter comes from a Group Object with the Group Type of types **At least one Option** or **One or None**, the name of this parameter is the **Group Name** of that Group Object. 
+
+![image](https://user-images.githubusercontent.com/7405808/227285944-b9a9c995-8b70-4122-80d2-54cb7d1be542.png)
+
+(WARNING) When the parameter comes from a Parameter Node, the parameter name is the **Parameter Name** from that Parameter Node. 
+
+![image](https://user-images.githubusercontent.com/7405808/227285985-ace7d61f-cf57-4f6c-b868-a64027fcd0df.png)
 
 ---
+
 ## Result
+
 This is now a Customizable Object with correctly set States, ready to use under two different conditions by enabling one of its States. It is ready for a game, but contains no interface information to automatically generate one.
 
-# Set UI data{anchor #create-data}
+# Set UI data
 This chapter covers the addition of metadata to Customizable Objects to automatically create an UI.
 
-(NOTE) The resulting Customizable Object of this example can be found in the [[mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
+(NOTE) The resulting Customizable Object of this example can be found in the [[Village Sample | Legacy-Sample-Projects#village-sample]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
 
 ## Assets required
 *  One icon image asset for every toggle parameter.
 
-(NOTE) The assets used in this step can be found in the [[ mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI//.
+(NOTE) The assets used in this step can be found in the [[Village Sample | Legacy-Sample-Projects#village-sample]] in //Content/HowTo/DataDrivenUI//.
 
 ---
+
 ## Steps
+
 1) Choose a thumbnail image for each toggle parameter. In each **Child Object Node** of the group, inside the **Parameter UI Metadata** node property, set each chosen image asset as the **UIThumbnail** property.
+
 ![image](https://user-images.githubusercontent.com/7405808/227286049-cb7f3d1d-8a43-4121-bba8-8960345582c7.png)
 
 > In this example, the "Shirt" child object is given the "DDUI_Shirt" image.
+
 ![image](https://user-images.githubusercontent.com/7405808/227286102-7615e0f4-033c-441f-ba24-1be30cfa8065.png)
 
 > In this example, the "Trousers" child object is given the "DDUI_Trousers" image.
-![image](https://user-images.githubusercontent.com/7405808/227286142-cc1e6beb-a6f2-472f-a98a-6a5e5d740d4a.png)
 
+![image](https://user-images.githubusercontent.com/7405808/227286142-cc1e6beb-a6f2-472f-a98a-6a5e5d740d4a.png)
 
 > In this example, the "Boots" child object is given the "DDUI_Boots" image.
 
 ---
+
 ## Result
+
 This is now a Customizable Object with UI metadata set, ready to be used by the game in any way it sees fit when generating the UI.
 
-= Access UI data{anchor #access-data}
+# Access UI data{anchor #access-data}
+
 This chapter covers how to read the UI metadata of a Customizable Object to adapt widgets to the character parameters. It includes the usage of the Customizable Object UI metadata to automatically generate an interface that allows the modification of the character and reads the character State to determine what are the parameter values when it's created.
 
 (WARNING) This tutorial does not cover how to create a playable character, a level or how to setup a basic widget. Those are, however, provided, as mentioned at the Assets Required section. How to create a character from a [[mutable/unreal-engine-4/user-documentation/basic-concepts/#customizable-object-instance|Customizable Object Instance]] of the Customizable Object that has been made in the previous steps can be done following [[mutable/unreal-engine-4/technical/#create-character| these steps]].
@@ -93,6 +116,7 @@ This chapter covers how to read the UI metadata of a Customizable Object to adap
 
 
 ## Assets required
+
 * A level to play in
 * A Customizable Object Instance as playing character
 * A user interface container widget
