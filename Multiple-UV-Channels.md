@@ -6,7 +6,7 @@ In order to use multiple UV channels inside Mutable, we must configure the mater
 
 These textures must be declared as texture parameters inside the material graph, so they are exposed in the Mutable graph. Also, these textures must have a TexCoord node in the material graph to indicate which UV layout we are going to use.
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a5abd017-96e9-4603-902a-645c0da02211)
+![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ee0defeb-05ca-4ccd-9cd6-ee43e23f19a9)
 
 The following is a list of the nodes that are involved in the use of multiple UV channels in a Customizable Object and the way they must be set.
 
