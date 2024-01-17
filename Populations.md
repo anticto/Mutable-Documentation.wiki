@@ -9,7 +9,7 @@ Within Populations Editor you can control randomness to create endless variation
 
 **Mutable Populations** generate random [[ Customizable Object Instances | basic-concepts#customizable-object-instance ]] based on their internal configuration, which consists of [[ Population Classes | Populations#population-class ]] and relative chances to appear.
 
-Each Population Class is based on a single [[ Customizable Object | basic-concepts#customizable-object ]], and it defines its typical traits. It does so by choosing which [[ Parameter | basic-concepts#parameter ]] values should be able to be produced on random Customizable Object Instances and how often.
+Each Population Class is based on a single [[ Customizable Object | basic-concepts#customizable-object ]], and it defines its typical traits. It does so by choosing which [[ Parameter | basic-concepts#parameters ]] values should be able to be produced on random Customizable Object Instances and how often.
 
 ---
 
