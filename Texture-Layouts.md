@@ -76,7 +76,7 @@ The following images show the resulting textures.
 
 # Use blocks for mesh removal
 
-Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ mutable/unreal-engine-4/user-documentation/nodes/remove-mesh-blocks/ | Remove Mesh Blocks ]] node.
+Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]] node.
 
 In this extension of the previous example, a bigger and blue base is added to the yellow pillar. A part of the yellow pillar mesh will be overlapped by the new blue base, so this part will be removed.
 
@@ -122,7 +122,7 @@ The following image shows the resulting texture when the second Child Object is 
 
 Several nodes in Mutable allow to select some parts of the mesh by selecting the needed blocks.
 
-[[ mutable/unreal-engine-4/user-documentation/nodes/edit-material/ | Edit Material ]] node and [[ mutable/unreal-engine-4/user-documentation/nodes/texture-project/ | Texture Project ]] node allows the selection of the parent's material blocks. The selected blocks will be affected by the operation, Unselected blocks won't.
+[[ Edit Material | Node-Edit-Material ]] node and [[ Texture Project | Node-Texture-Project ]] node allows the selection of the parent's material blocks. The selected blocks will be affected by the operation, Unselected blocks won't.
 
 # Example with a complex block structure
 
