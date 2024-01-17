@@ -2,21 +2,22 @@
 
 This article explains the steps to go from an existing Customizable Object to a playing character that can be modified with an interface automatically generated from the object data. The article covers the following chapters:
 
-* **[[Create States|#create-states]]:** Create an configure the multiple States.
-* **[[Set UI data|#create-data]]:** Add metadata to Customizable Objects to automatically create an UI.
+* **[[Create States|User-Interface#create-states]]:** Create an configure the multiple States.
+* **[[Set UI data|User-Interface#set-ui-data]]:** Add metadata to Customizable Objects to automatically create an UI.
 * **[[Access the UI data|#access-data]]:** Read the UI metadata of a Customizable Object to adapt widgets to the character parameters.
 
-(WARNING) We recommend visiting the [[mutable/unreal-engine-4/user-documentation/basic-concepts/ | Basic Concepts ]] and [[mutable/unreal-engine-4/user-documentation/states/ | States]] pages before start creating any State.
+(WARNING) We recommend visiting the [[Basic Concepts | basic-concepts]] and [[ States | States ]] pages before start creating any State.
 
 # Create States
 This chapter covers the creation and configuration of two States: one in-game State and one edition State.
 
-(NOTE) The resulting Customizable Object of this example can be found in the [[mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
+(NOTE) The resulting Customizable Object of this example can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
 
 ## Assets required
+
 * A Customizable Object with at least one **Group Object Node** in the hierarchy
 
-(NOTE) The asset used in this step can be found in the [[ Village Demo | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/RemoveUnseen// named "RemoveUnseen" together with the assets that create it.
+(NOTE) The asset used in this step can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/RemoveUnseen// named "RemoveUnseen" together with the assets that create it.
 
 ## Steps
 
@@ -106,13 +107,13 @@ This chapter covers the addition of metadata to Customizable Objects to automati
 
 This is now a Customizable Object with UI metadata set, ready to be used by the game in any way it sees fit when generating the UI.
 
-# Access UI data{anchor #access-data}
+# Access UI data
 
 This chapter covers how to read the UI metadata of a Customizable Object to adapt widgets to the character parameters. It includes the usage of the Customizable Object UI metadata to automatically generate an interface that allows the modification of the character and reads the character State to determine what are the parameter values when it's created.
 
 (WARNING) This tutorial does not cover how to create a playable character, a level or how to setup a basic widget. Those are, however, provided, as mentioned at the Assets Required section. How to create a character from a [[mutable/unreal-engine-4/user-documentation/basic-concepts/#customizable-object-instance|Customizable Object Instance]] of the Customizable Object that has been made in the previous steps can be done following [[mutable/unreal-engine-4/technical/#create-character| these steps]].
 
-(NOTE) The resulting widgets of this example can be found in the [[mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI//. The widgets final configurations are "DDUI_Container_Final" and "DDUI_Toggle_Final", and the level final configuration is "DataDrivenUI_Level".
+(NOTE) The resulting widgets of this example can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI//. The widgets final configurations are "DDUI_Container_Final" and "DDUI_Toggle_Final", and the level final configuration is "DataDrivenUI_Level".
 
 
 ## Assets required
@@ -122,10 +123,12 @@ This chapter covers how to read the UI metadata of a Customizable Object to adap
 * A user interface container widget
 * A user interface toggle button widget
 
-(NOTE) The assets used in this step can be found in the [[ mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/DataDrivenUI//. The widgets initial configurations are "DDUI_Container_Initial" and "DDUI_Toggle_Initial", and are referred to as **container widget** and **button widget** respectively in the following steps. The level initial configuration is "DataDrivenUI_Level_Initial", and is referred to as **level**.
+(NOTE) The assets used in this step can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI//. The widgets initial configurations are "DDUI_Container_Initial" and "DDUI_Toggle_Initial", and are referred to as **container widget** and **button widget** respectively in the following steps. The level initial configuration is "DataDrivenUI_Level_Initial", and is referred to as **level**.
 
 ---
+
 ## Steps
+
 1) The first step is to prepare the container widget to know what instance is it working with. To do so, go to the container widget graph and add a variable of the type **Customizable Object Instance reference**.
 
 ![image](https://user-images.githubusercontent.com/7405808/227286191-38220d88-19b7-4f59-89b9-aa2ccd51f3d5.png)
@@ -206,10 +209,7 @@ This chapter covers how to read the UI metadata of a Customizable Object to adap
 >In this example, the playing State name is "InGame".
 
 ---
+
 ## Result
+
 This is now a playable Customizable Object character in a level with an automatically generated UI that allows to change its parameters at runtime.
-
----
-# Permission to use the DemoUI in your game
-
-(NOTE) The fully fledged UI widgets and blueprints provided as example with the demos is free for you to copy and use for any purpose, including commercial purposes and/or further customize it to fit your needs. This applies to all the widgets and assets found inside the mutable plugin content path: //Content/UI/DynamicallyGeneratedGUI_DGGUI//.
