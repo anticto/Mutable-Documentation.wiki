@@ -1,4 +1,4 @@
-As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of usage with the **Mesh Layout** node.
+As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of usage with the [[Mesh Layout | Node-Mesh-Layout]] node.
 
 (NOTE) The resulting Customizable Object of this example can be found in the [[ Legacy Village Sample | Legacy-Sample-Projects#village-demo ]] in //Content/HowTo/TextureLayout// named "TextureLayout_Object"
 
