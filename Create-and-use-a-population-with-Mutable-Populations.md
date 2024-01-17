@@ -1,4 +1,4 @@
-= Overview
+# Overview
 This is an example about how to set up [Mutable Populations](https://github.com/anticto/Mutable-Documentation/index.html) and use a Population and its Population Classes.
 The basic workflow is:
 
@@ -7,28 +7,36 @@ The basic workflow is:
 1. Create a Population choosing which Population Classes appear in it, and how often.
 1. Use a Population at runtime to generate randomized Customizable Object Instances according to the properties defined in the Population.
 
-= Population Class creation
+# Population Class creation
+
 This example covers the "Poor" CO
 
-1.  Name the Population Class
+### 1.  Name the Population Class
+
 For this example: Poor.
 
-2. Choose a Customizable Object to base the class on
+### 2. Choose a Customizable Object to base the class on
 For this example: Bandit_forRPG.
 
-3. Add tags to the Customizable Object
+### 3. Add tags to the Customizable Object
+
 If it does not have them already.
 For this example: Cheap, Expensive.
 
-4. Add tags to the Parameter options
+### 4. Add tags to the Parameter options
+
 For this example:
 
 4.1. Select the Parameter "Shirts":
 
 > add "Cheap" to "None"
+
 > add "Cheap" to "Basic"
+
 > add "Cheap" to "Poor"
+
 > add "Expensive" to "2nd"
+
 > add "Expensive" to "3rd"
 
 4.2. Select the Parameter "Shoes":
