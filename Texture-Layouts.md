@@ -1,8 +1,6 @@
-(WARNING) The content discussed in this page is directly related to the **[[mutable/unreal-engine-4/user-documentation/nodes/mesh-layout/|Mesh Layout]]** node. More information about the node can be found in its [[ mutable/unreal-engine-4/user-documentation/nodes/mesh-layout/ | Node Reference page ]].
+As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of usage with the **Mesh Layout** node.
 
-As told in the [[ mutable/unreal-engine-4/user-documentation/basic-concepts/#texture-layouts | Basic Concepts page ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of usage with the **Mesh Layout** node.
-
-(NOTE) The resulting Customizable Object of this example can be found in the [[ mutable/unreal-engine-4/examples/#village-demo | Village Demo ]] in //Content/HowTo/TextureLayout// named "TextureLayout_Object"
+(NOTE) The resulting Customizable Object of this example can be found in the [[ Legacy Village Sample | Legacy-Sample-Projects#village-demo ]] in //Content/HowTo/TextureLayout// named "TextureLayout_Object"
 
 # Texture and Material merge
 
@@ -30,7 +28,7 @@ The node graph of this example consist of a Base Object with a Child Object. The
 
 ## The Mesh Layout blocks
 
-The [[ mutable/unreal-engine-4/user-documentation/nodes/mesh-layout/ | Mesh Layout ]] node must be connected to the left connections in a Skeletal Mesh node, in the material that is going to be separated or set in blocks.
+The [[ Mesh Layout | Node-Mesh-Layout ]] node must be connected to the left connections in a Skeletal Mesh node, in the material that is going to be separated or set in blocks.
 
 In its properties tab, the node allows to set a grid resolution in which to create the blocks. The resolution of the base mesh's Mesh Layout will establish the resolution of all the child meshes of the same Customizable Object hierarchy.
 
@@ -54,13 +52,11 @@ The Child Object only extends the material of its parent. This means that its me
 
 > In this case, the original texture of this child mesh is 256x256, but as it is set in a 1x1 block, it will be resized to 128x128 when merged with the base object texture. If the texture was already 128x128 no resizing would be applied.
 
-(IMPORTANT) Texture size and block resolution must be planned when creating asset's UV layouts in order to have the most optimized and desired quality and appearence.
+(IMPORTANT) Texture size and block resolution must be planned when creating asset's UV layouts in order to have the most optimized and desired quality and appearance.
 
 The following image shows the resulting UV layout with this Child Object active.
 
-
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ea3a5f9b-f9cb-4195-9331-01ae7eb69ad5)
-
 
 > The 1x1 block has been added to the empty spot.
 
