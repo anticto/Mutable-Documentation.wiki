@@ -111,7 +111,7 @@ This is now a Customizable Object with UI metadata set, ready to be used by the 
 
 This chapter covers how to read the UI metadata of a Customizable Object to adapt widgets to the character parameters. It includes the usage of the Customizable Object UI metadata to automatically generate an interface that allows the modification of the character and reads the character State to determine what are the parameter values when it's created.
 
-(WARNING) This tutorial does not cover how to create a playable character, a level or how to setup a basic widget. Those are, however, provided, as mentioned at the Assets Required section. How to create a character from a [[mutable/unreal-engine-4/user-documentation/basic-concepts/#customizable-object-instance|Customizable Object Instance]] of the Customizable Object that has been made in the previous steps can be done following [[mutable/unreal-engine-4/technical/#create-character| these steps]].
+(WARNING) This tutorial does not cover how to create a playable character, a level or how to setup a basic widget. Those are, however, provided, as mentioned at the Assets Required section. How to create a character from a [[Customizable Object Instance | basic-concepts#customizable-object-instance]] of the Customizable Object that has been made in the previous steps can be done following [[these steps | Create-a-basic-Customizable-Object]].
 
 (NOTE) The resulting widgets of this example can be found in the [[ Village Sample | Legacy-Sample-Projects#village-sample ]] in //Content/HowTo/DataDrivenUI//. The widgets final configurations are "DDUI_Container_Final" and "DDUI_Toggle_Final", and the level final configuration is "DataDrivenUI_Level".
 
