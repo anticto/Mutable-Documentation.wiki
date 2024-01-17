@@ -2,9 +2,9 @@
 
 This article explains the steps to go from an existing Customizable Object to a playing character that can be modified with an interface automatically generated from the object data. The article covers the following chapters:
 
-* **[[#create-states|Create States:]]:** Create an configure the multiple States.
-* **[[#create-data|Set UI data:]]** Add metadata to Customizable Objects to automatically create an UI.
-* **[[#access-data|Access the UI data:]]** Read the UI metadata of a Customizable Object to adapt widgets to the character parameters.
+* **[[Create States|#create-states]]:** Create an configure the multiple States.
+* **[[Set UI data|#create-data]]:** Add metadata to Customizable Objects to automatically create an UI.
+* **[[Access the UI data|#access-data]]:** Read the UI metadata of a Customizable Object to adapt widgets to the character parameters.
 
 (WARNING) We recommend visiting the [[mutable/unreal-engine-4/user-documentation/basic-concepts/ | Basic Concepts ]] and [[mutable/unreal-engine-4/user-documentation/states/ | States]] pages before start creating any State.
 
