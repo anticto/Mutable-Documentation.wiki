@@ -1,8 +1,8 @@
 # Overview
-This is an example about how to set up [Mutable Populations](https://github.com/anticto/Mutable-Documentation/index.html) and use a Population and its Population Classes.
+This is an example about how to set up [Mutable Populations](Populations) and use a Population and its Population Classes.
 The basic workflow is:
 
-1. Create Customizable Objects (Covered in [other tutorials](https://github.com/anticto/how-to/index.html) and [documentation](https://github.com/anticto/index.html)).
+1. Create Customizable Objects (Covered in [other tutorials](how-to).
 1. Create a Population Class, defining which values its parameters can take, and how often. Repeat to create different Population Classes from the same or different Customizable Objects.
 1. Create a Population choosing which Population Classes appear in it, and how often.
 1. Use a Population at runtime to generate randomized Customizable Object Instances according to the properties defined in the Population.
