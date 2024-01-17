@@ -115,4 +115,4 @@ Truth table for allowlists and denylists:
 | no | **yes** | **yes** | **NO**
 | **yes** | **yes** | **yes** | **NO**
 
-(NOTE) There's [[mutable/unreal-engine-4/user-documentation/population/create-use-population/|a step by step tutorial based on the village demo]] where the basics are put into practice. It's recommendable to go trough it.
+(NOTE) There's [[ a step by step tutorial based on the village demo | Create-and-use-a-population-with-Mutable-Populations ]] where the basics are put into practice. It's recommendable to go trough it.
