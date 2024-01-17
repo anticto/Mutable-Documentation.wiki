@@ -15,6 +15,7 @@
 - [[ Use mesh morph stack nodes]] 
 - [[ Use Data Tables with Table Nodes ]] 
 - [[ Create and use a population with Mutable Populations ]]
+- [[ Create objects with multiple components ]]
 
 
 
