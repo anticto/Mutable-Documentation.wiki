@@ -165,3 +165,9 @@ Tools to generate crowds of mutable objects with specific conditions and constra
 
 ## Sample projects
 
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232073732-b5e4fe48-944c-4c69-9b9e-5b870182c038.PNG">
+
+
+#### [[Legacy Sample Projects|Legacy-Sample-Projects]]
+Old *Mutable* sample projects used in some documentation.
