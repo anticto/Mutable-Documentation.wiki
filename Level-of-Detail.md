@@ -6,7 +6,7 @@ As an example lets imagine a character bracelet. In the top LOD used during clos
 
 ## Defining the levels of detail of an object
 
-The LODs can be defined in the different object nodes in a diagram. The most important location is the [[mutable/unreal-engine-4/user-documentation/nodes/base-object |Base Object]] node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in the [[ mutable/unreal-engine-4/user-documentation/nodes/base-object/ | Child Object ]] nodes: if a base object defines 2 LODs, there is no point on defining 3 on the child object, and the LODs beyond 2 will be ignored.
+The LODs can be defined in the different object nodes in a diagram. The most important location is the [[Base Object | Node-Base-Object ]] node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in the [[ Child Object | Node-Child-Object ]] nodes: if a base object defines 2 LODs, there is no point on defining 3 on the child object, and the LODs beyond 2 will be ignored.
 
 The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. 
 
@@ -14,7 +14,7 @@ If the LOD pin of a node has nothing connected to it, the object will disappear 
 
 ## Automatic level of detail
 
-Since customizable objects may become very big, there is a way to simplify the generation of LODs without having to multiply all the nodes. This method can be enabled by choosing the right option for the **AutoLOD Strategy** field in [[mutable/unreal-engine-4/user-documentation/nodes/base-object |Base Object]]  and  [[ mutable/unreal-engine-4/user-documentation/nodes/base-object/ | Child Object ]] nodes:
+Since customizable objects may become very big, there is a way to simplify the generation of LODs without having to multiply all the nodes. This method can be enabled by choosing the right option for the **AutoLOD Strategy** field in [[ Base Object | Node-Base-Object ]]  and  [[ Child Object | Node-Child-Object ]] nodes:
 
 * //Manual//: Use the LODs as defined in this node.
 * //Automatic//: Generate as many LODs as the parent object requires, using the same diagram connected to LOD 0. However for StaticMesh and SkeletalMesh nodes connected to this diagram, if they have LODs, the matching LOD will be used for each LOD of the node.
