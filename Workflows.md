@@ -1,5 +1,3 @@
-**Work-in-progress draft.**
-
 ## Overview
 
 This page explains and compares the different ways Mutable can be used to generate characters for a project. Every project has different needs and can use Mutable in any of these ways or a combination of them for different assets.
