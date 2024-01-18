@@ -168,4 +168,4 @@ How are customized objects stored and replicated on the network?
 
 
 #### [[Legacy Sample Projects|Legacy-Sample-Projects]]
-Old *Mutable* sample projects used in some documentation.
+Old Mutable sample projects used in some documentation.
