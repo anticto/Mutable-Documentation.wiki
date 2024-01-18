@@ -21,28 +21,52 @@ The different ways Mutable can help your project and a summary of its features.
 #### [[Basic concepts|Basic-Concepts]]
 Assets, classes and other concepts used by Mutable.
 
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235158696-d3848ac5-de22-4c5c-9746-0db5180e61af.png">
+
+
+#### [[Example workflows|Workflows]]
+Description of how the different ways of using Mutable, and how to set them up.
+
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232075345-7b3a1bbe-54d7-46ef-a942-c4afb3c234d3.png">
 
 
 #### [[Frequently asked questions|FAQ]]
 List of common inquires and requests.
 
-## Integration
+## User Reference
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235125297-bd28a3d1-46f3-49cc-a570-9f94312fd3dc.png">
-
-
-
-#### [[Using Mutable from C++|Using-Mutable-from-Code]]
-Explain the different ways Mutable can be used from C++.
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232095919-d64c1db6-6579-471c-b743-cd82219c406d.png">
 
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
+#### [[How To...|How-To]]
+Step by step guides for common uses.
 
 
-#### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
-Explain the different ways Mutable can be used from Blueprint.
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232082393-ba7ae0c7-8d73-4411-ae77-d8b3ba92f7df.png">
 
+
+#### [[Node Reference|Node Reference]]
+Description of all available nodes and their options.
+
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
+
+
+#### [[Texture Layouts|Texture Layouts]]
+Management of UV coordinates by Mutable.
+
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232091037-2986082b-babb-46f9-be1a-aa4f028ec4a6.png">
+
+
+#### [[Baking Instances|Baking-Instances]]
+Tools to generate static characters assets inside the editor.
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232087467-41cc043b-0f57-4bce-8a10-149d42ce3993.png">
+
+
+#### [[Populations and Crowds|Populations]]
+Tools to generate crowds of mutable objects with specific conditions and constraints.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
@@ -68,6 +92,30 @@ Explain how to use Unreal Engine's grooms with Mutable.
 
 #### [[MetaHuman|MetaHuman]]
 Can mutable work with MetaHuman data?
+
+
+## Integration
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235125297-bd28a3d1-46f3-49cc-a570-9f94312fd3dc.png">
+
+
+
+#### [[Using Mutable from C++|Using-Mutable-from-Code]]
+Explain the different ways Mutable can be used from C++.
+
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
+
+
+#### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
+Explain the different ways Mutable can be used from Blueprint.
+
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235165307-e0b07951-cc57-4f56-b2f4-2c548c6b1256.png">
+
+
+#### [[Procedural User Interfaces|User-Interface]]
+How to use Mutable with data-driven procedurally generated user interfaces.
+
 
 ## Performance
 
@@ -111,56 +159,6 @@ Interactions between Mutable and the Unreal Engine the texture streaming.
 
 #### [[Storage and replication|Storage-And-Replication]]
 How are customized objects stored and replicated on the network?
-
-## Productivity
-
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235158696-d3848ac5-de22-4c5c-9746-0db5180e61af.png">
-
-
-#### [[Example workflows|Workflows]]
-Description of how the different ways of using Mutable, and how to set them up.
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235165307-e0b07951-cc57-4f56-b2f4-2c548c6b1256.png">
-
-
-#### [[Procedural User Interfaces|User-Interface]]
-How to use Mutable with data-driven procedurally generated user interfaces.
-
-## User Reference
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232095919-d64c1db6-6579-471c-b743-cd82219c406d.png">
-
-
-#### [[How To...|How-To]]
-Step by step guides for common uses.
-
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232082393-ba7ae0c7-8d73-4411-ae77-d8b3ba92f7df.png">
-
-
-#### [[Node Reference|Node Reference]]
-Description of all available nodes and their options.
-
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
-
-
-#### [[Texture Layouts|Texture Layouts]]
-Management of UV coordinates by Mutable.
-
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232091037-2986082b-babb-46f9-be1a-aa4f028ec4a6.png">
-
-
-#### [[Baking Instances|Baking-Instances]]
-Tools to generate static characters assets inside the editor.
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232087467-41cc043b-0f57-4bce-8a10-149d42ce3993.png">
-
-
-#### [[Populations and Crowds|Populations]]
-Tools to generate crowds of mutable objects with specific conditions and constraints.
 
 
 ## Sample projects
