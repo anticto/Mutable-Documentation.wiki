@@ -3,7 +3,6 @@
 
 <img align="left" width="100%" height="100%" src="https://user-images.githubusercontent.com/57942474/232061325-50cc0cda-bf86-4448-9498-2fcfa8dbdc70.png">
 
----
 
 **Mutable** is a plugin for Unreal Engine that generates dynamic skeletal meshes, materials and textures at runtime. It is mostly used to create character customization systems but it can be used for all kinds of dynamic content. Mutable is already included with Unreal Engine starting with version 5.1 as an experimental plugin. 
 
