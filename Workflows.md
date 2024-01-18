@@ -19,7 +19,7 @@ In this scenario, we want the artists or designers to create the different insta
 This is a similar scenario than #3, but in this case the instances are baked into standard Unreal assets in the editor. This removes all the performance impact from Mutable, but it may result in duplicated data (no mesh data will be shared among instances).
 
 ## Comparison
-In this table, **Object** refers to CustomizableObject assets, and **Instance** refers to **CustomizableObjectInstance*** assets.
+In this table, **Object** refers to CustomizableObject assets, and **Instance** refers to **CustomizableObjectInstance** assets.
 
 |                             | 1. Player customization      | 2. Gameplay effects     | 3. Predefined instances    | 4. Baked instances              |
 | --------------------------- | ---------------------------- | ----------------------- | -------------------------- | ------------------------------- |
