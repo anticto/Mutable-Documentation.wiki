@@ -40,7 +40,7 @@ This is a similar scenario than #3, but in this case the instances are baked int
 Steps:
 * In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
 * In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
-* In the Editor: Bake every CustomizableObjectInstance asset into standard Unreal assets.
+* In the Editor: [Bake](Baking-Instances) every CustomizableObjectInstance asset into standard Unreal assets.
 * In the gameplay code: used the baked assets as required.
 * When packaging, the baked SkeletalMesh, Material and Texture assets will be cooked.
 
