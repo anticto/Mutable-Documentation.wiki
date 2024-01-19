@@ -6,9 +6,20 @@ This page explains and compares the different ways Mutable can be used to genera
 
 This is the most common scenario in which the game lets the players change parameters of their character or any other game object (their pet, their weapon, the furniture on their house). This happens in-game at **realtime** in gameplay-specific scenarios (like a customization lobby), or just at **runtime** when loading into a level, or an object customized by another player becomes relevant.
 
+Steps:
+* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
+* In the Editor: Set the default values for each parameter in the CustomizableObject **or** create CustomizableObjectInstances with multiple example default values as a starting point for the player.
+* In the Editor: Create **[Object States](States)** for every scenario where the player will be modifying parameters, and an additional state for the in-game version of the characters.
+* In the gameplay code: Add the gameplay states and UI for the customization scenarios. Optionally use a **[data-driven UI](User-Interface)** for scalability and reduced development iteration.
+
 ## 2. Gameplay effects
 
 This is similar the the previous one but instead of the player, it is the gameplay code that changes object parameters. This may happen when a character puts of a helmet power-up it found in-game, or when the character walks into a mud pool at it becomes dirty, etc.
+
+Steps:
+* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
+* In the Editor: Create **[Object States](States)** for every scenario where the gameplay code will be modifying parameters.
+* In the gameplay code: Manage the different CustomizableObjectInstance states and change the CustomizableObjectInstance parameters as required.
 
 ## 3. Predefined instances
 
