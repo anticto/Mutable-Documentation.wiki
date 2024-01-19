@@ -11,23 +11,38 @@ Steps:
 * In the Editor: Set the default values for each parameter in the CustomizableObject **or** create CustomizableObjectInstances with multiple example default values as a starting point for the player.
 * In the Editor: Create **[Object States](States)** for every scenario where the player will be modifying parameters, and an additional state for the in-game version of the characters.
 * In the gameplay code: Add the gameplay states and UI for the customization scenarios. Optionally use a **[data-driven UI](User-Interface)** for scalability and reduced development iteration.
+* When packaging, the CustomizableObject and CustomizableObjectInstance assets will be cooked.
 
 ## 2. Gameplay effects
 
 This is similar the the previous one but instead of the player, it is the gameplay code that changes object parameters. This may happen when a character puts of a helmet power-up it found in-game, or when the character walks into a mud pool at it becomes dirty, etc.
 
 Steps:
-* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
+* In the Editor: Create a CustomizableObject asset with the parameters that the game code will be able to change.
 * In the Editor: Create **[Object States](States)** for every scenario where the gameplay code will be modifying parameters.
-* In the gameplay code: Manage the different CustomizableObjectInstance states and change the CustomizableObjectInstance parameters as required.
+* In the gameplay code: Create the different CustomizableObjectInstance at runtime and manage its states to change the parameters as required.
+* When packaging, the CustomizableObject assets will be cooked.
 
 ## 3. Predefined instances
 
 In this scenario, we want the artists or designers to create the different instances whose parameters will not change in-game. This can be used to create NPCs, or all the different versions of the player character when you don't want them to have fine-tuned control. The instances are still generated at runtime from Mutable data.
 
+Steps:
+* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
+* In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
+* In the gameplay code: Load and generate the CustomizableObjectInstances as required.
+* When packaging, the CustomizableObject and CustomizableObjectInstance assets will be cooked.
+
 ## 4. Baked instances
 
 This is a similar scenario than #3, but in this case the instances are baked into standard Unreal assets in the editor. This removes all the performance impact from Mutable, but it may result in duplicated data (no mesh data will be shared among instances).
+
+Steps:
+* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
+* In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
+* In the Editor: Bake every CustomizableObjectInstance asset into standard Unreal assets.
+* In the gameplay code: used the baked assets as required.
+* When packaging, the baked SkeletalMesh, Material and Texture assets will be cooked.
 
 ## Comparison
 In this table, **Object** refers to CustomizableObject assets, and **Instance** refers to **CustomizableObjectInstance** assets.
