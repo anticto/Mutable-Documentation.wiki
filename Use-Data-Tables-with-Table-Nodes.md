@@ -36,7 +36,7 @@ If we want to create a mesh variation with a Node Table first, as we said, we ne
 
 ![image5](https://github.com/anticto/Mutable-Documentation/assets/69459179/8a5f4e62-30ea-4d35-820d-34971726fa0d)
 
-As we already have a default variable created we are going to use it for our mesh. To do so, we have to select the drop down menu which specifies the type of our variable. We are going to search for Skeletal Mesh and the create a **Soft Class Reference". We are going to name our mesh variable "Hair Mesh" which would be the name of the column in our Data Table and the name of our pin in the Table Node.
+As we already have a default variable created we are going to use it for our mesh. To do so, we have to select the drop down menu which specifies the type of our variable. We are going to search for Skeletal Mesh and the create a **Soft Object Reference". We are going to name our mesh variable "Hair Mesh" which would be the name of the column in our Data Table and the name of our pin in the Table Node.
 
 ![image14](https://github.com/anticto/Mutable-Documentation/assets/69459179/51663501-d35e-4156-bfcb-03c0f3f9089b)
 
