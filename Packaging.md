@@ -22,13 +22,13 @@ CustomizableObject assets are always recompiled during packaging. The compilatio
 
 In general CustomizableObjects have a lot more data that is required to build one instance. Most of the CustomizableObject data is streamed on demand during the generation of an instance, to save memory. This data is stored in NameOfObject-xxxxxxxx.mut files, where the xxxxxxxx is a hash of the content to ease patching and caching. These files will be stored next to the normal NameOfObject.uasset file. If your projects uses PAK files, the bulk data files will be compressed and included in the PAK files as usual. 
 
-There are some options available to control how these bulk data files are generated:
+The maximum size of the NameOfObject-xxxxxxxx.mut files can be set in the compilation options using the value in **Packaged Data File Max Limit**. This is only relevant when packaging a project. 
 
-<insert packaging options image here>
+![packaging](https://github.com/anticto/Mutable-Documentation/assets/7405808/55c889f1-292e-46e7-93ab-2e0cfd4f9995)
 
 ## Very small data
 
-Some pieces of data are too small to store in separate files efficiently. To compensate that, it is possible to store it embedded with the main asset data so that it doesn't need to be streamed. This uses some additional memory whenever the CustomizableObject asset is loaded, but it may save time. The **** setting in the compilation options is used to set the threshold of data that will be embedded. Values of 256 or 128 bytes usually provide good tradeoffs.
+Some pieces of data are too small to store in separate files efficiently. To compensate that, it is possible to store this data embedded with the main asset data so that it doesn't need to be streamed. This uses some additional memory whenever the CustomizableObject asset is loaded, but it may save time. The **Embedded Data Limit** setting in the compilation options is used to set the threshold of data that will be embedded. Values of 256 or 128 bytes usually provide good tradeoffs.
 
 # Instance assets
 
