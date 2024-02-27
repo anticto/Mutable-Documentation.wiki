@@ -1,6 +1,6 @@
 # Download
 
-**[Download the updated projects for Unreal 5.4 here.](https://github.com/anticto/Mutable-Documentation/releases/tag/5.4-a)**
+**[Download the updated projects for Unreal 5.4 here.](https://github.com/anticto/Mutable-Documentation/releases)**
 
 # Village Sample
 This sample shows how to create a complex model with a lot of customization options. The quality level is for a game with many characters on screen. It also shows how to use it to create a player customization lobby, game-designed created instances to place in a level, and procedural instances created on the fly. It is also the sample that contains the data used for most examples and tutorials in this documentation.
