@@ -32,4 +32,6 @@ Some pieces of data are too small to store in separate files efficiently. To com
 
 # Instance assets
 
-CustomizableObjectInstances are also packaged, but their size is usually tiny, since they only contain parameter values.
+CustomizableObjectInstances are also packaged, but their size is usually tiny, since they only contain parameter values. 
+
+The parameters for each CustomizableObjectInstance are stored in a portable way to try to survive any update applied to the CustomizableObject that could change them. This means that during packaging, no update of the instance parameters will happen in the case of a CustomizableObjet change that has added, removed or changed parameters. This will be adjusted at runtime if possible. See the section for [Storage and Replication](https://github.com/anticto/Mutable-Documentation/wiki/Storage-And-Replication) for details. 
