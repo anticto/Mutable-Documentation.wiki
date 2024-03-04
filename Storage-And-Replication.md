@@ -21,7 +21,7 @@ If the CustomizableObject changes it may be one of the following:
 * A parameter changes name. The CustomizableObject parameters have a UID that can be used to be able to adapt data in this case.
 * The values of an enum parameter change. This is similar to a parameter change, since there are UIDs for each of the possible values that can be used to match the new object.
 
-Most projects choose to implement their own data structures and storage to implement this description, and they feed it to CustomizableObjectInstances from game code.
+Most projects choose to implement their own data structures and storage to implement this description, and they feed it to CustomizableObjectInstances from game code, but for in-editor creation the CustomizableObjectInstance asset handles the parameters in this way.
 
 ## Transient usage
 
