@@ -8,7 +8,7 @@ Now, Base Object nodes have a new property called "Num Mesh Components". This pr
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b2986f46-5939-4b2f-9ed8-c5c52db41c71)
 
-Once we have set the number of components that are going to be generated we have to set a Reference Skeletal Mesh for each of these components. To do so, we have to add a new slot to the "Reference Skeletal Meshes" array in the "Objects Properties" tab. As we said, we have to add a new element for each component.
+Once we have set the number of components that are going to be generated, we have to set a Reference Skeletal Mesh for each of these components. To do so, we have to add a new slot to the "Reference Skeletal Meshes" array in the "Objects Properties" tab. As we said, we have to add a new element for each component.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9def27c1-fb34-499d-b91e-2ba7d9b25d34)
 
@@ -16,7 +16,7 @@ If we compile the Customizable Object we will already have a multicomponent asse
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/18143e8c-d736-4951-b1cf-024b7ed502ac)
 
-To fill the components, we have do one last step. The node that decides what goes to each component is the Material Node. There is a new parameter called "Mesh Component Index" where we select the component that will contain the Section related to this Material.
+To fill the components, we have to do one last step. The node that decides what goes to each component is the Material Node. There is a new parameter called "Mesh Component Index" where we select the component that will contain the Section related to this Material.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/cca9722e-1b62-47c5-bbe9-7380e6108a8c)
 
