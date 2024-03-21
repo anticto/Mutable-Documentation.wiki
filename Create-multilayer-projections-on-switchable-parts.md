@@ -38,7 +38,7 @@ Optionally textures can be added using a Data Table. See [Option Images Data Tab
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/0108b8a1-5d9d-4e9c-9727-ffee1943b5e8)
 
-7. Important! If you change a base material to add a StickerLayer channel, the Mutable Material nodes in each shirt/item will not get the change automatically. They should have to be manually refreshed in each Mutable shirt/item child asset, but Mutable offers an automated solution, right-click on the shit/item group node and click on "Refresh all material nodes in children", then save all modified assets:
+7. Important! If you change a base material to add a StickerLayer channel, the Mutable Material nodes in each shirt/item will not get the change automatically. They should have to be manually refreshed in each Mutable shirt/item child asset, but Mutable offers an automated solution, right-click on the shirt/item group node and click on "Refresh all material nodes in children", then save all modified assets:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/3034ae1d-dc0d-45b4-9b75-e6ec80a736ac)
 
