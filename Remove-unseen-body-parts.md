@@ -11,7 +11,7 @@ We recommend visiting the [Basic Concepts](Basic-Concepts) page before start cre
 
 This case explains how to remove the part of the body under a long sleeve shirt with a Clip Mesh With Mesh node. The method requires a third volume mesh that, when overlaid to the base body mesh, deletes any face that is entirely within it. Besides this, the mesh to be removed must have the same tag set in the Clip Mesh With Mesh node.
 
-The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/RemoveUnseen named "RemoveUnseen_ResultExample"
+The resulting Customizable Object of this example can be found in the [Legacy Village Demo](https://github.com/anticto/Mutable-Documentation/releases) in Content/HowTo/RemoveUnseen named "RemoveUnseen_ResultExample"
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7848861d-a89d-4ba0-933a-020ad4fdcc6b)
 
