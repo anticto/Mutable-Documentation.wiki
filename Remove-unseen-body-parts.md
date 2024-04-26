@@ -28,7 +28,7 @@ Clip Mesh With Mesh node only removes faces from Materials that have the tag ass
 * One skeletal mesh of the shirt with one material slot only
 * One skeletal mesh of a clipping volume that overlays the shirt’s one
 
-The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/UnrealEngine-Backports/releases/tag/5.2-MutableBackport-2023-09-a) in Content/HowTo/RemoveUnseen
+The assets used in this example can be found in the [Legacy Village Demo](https://github.com/anticto/Mutable-Documentation/releases) in Content/HowTo/RemoveUnseen
 
 ### Steps
 
