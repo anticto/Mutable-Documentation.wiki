@@ -10,7 +10,7 @@ Inverts the colors of a texture.
 
 ## Use Cases
 
-Allows to invert the colors of an image getting the oposite color. This node can invert a mask.
+Allows to invert the colors of a texture getting the opposite color. This node can invert a mask.
 
 (NOTE) When this node's output is used on a constant and only used within a single Customizable Object, this node has the same performance than a manually inverted texture.
 
@@ -20,10 +20,10 @@ Allows to invert the colors of an image getting the oposite color. This node can
 
 ## Input Pins
 
-**Base Image:** Base texture to invert.
+**Base Texture:** Base texture to invert.
 
 ***
 
 ## Output Pins
 
-**Image:** Base texture with the colors inverted, channel by channel.
+**Texture:** Base texture with the colors inverted, channel by channel.
