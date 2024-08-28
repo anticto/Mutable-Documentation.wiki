@@ -10,7 +10,7 @@ Make a colored texture with transparency from four grayscale textures that repre
 
 ## Use Cases
 
-Rebuild an image separated from a [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-to-channels/|texture to channels node]] after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
+Rebuild a texture separated from a [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-to-channels/|texture to channels node]] after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
 
 ***
 
@@ -28,4 +28,4 @@ Rebuild an image separated from a [[/w/mutable/unreal-engine-4/user-documentatio
 
 ## Output Pins
 
-**Image:** Texture resulting from taking the four input textures as color + alpha channels.
+**Texture:** Texture resulting from taking the four input textures as color + alpha channels.
