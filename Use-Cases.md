@@ -9,7 +9,7 @@ Unreal Engine already contains many tools that allow the creators to modify cont
 In short if you just need some body part swapping and texture effects that can be done in a material, you are much better off using standard Unreal tools. However, Mutable can help you greatly if you need to:
 - support deep customization involving many parameters and texture layers
 - support complex mesh interactions
-- support image effects that are not gpu-friendly (wrapping projections, many planar projections)
+- support texture effects that are not gpu-friendly (wrapping projections, many planar projections)
 - optimize memory usage
 - reduce shader cost
 - reduce the draw call count
@@ -32,7 +32,7 @@ Using Mutable translates some of the CPU and memory cost at character generation
 ### Textures
 - Bake images at runtime combining multiple effects.
 - Support multiple type of projectors: planar, cylindrical and wrapping.
-- Support multiple image blending modes: multiply, soft light, hard light, burn, dodge, etc.
+- Support multiple texture blending modes: multiply, soft light, hard light, burn, dodge, etc.
 - Manage UV layouts to remove unnecessary texture parts dynamically.
 
 ### Animation And Physics
