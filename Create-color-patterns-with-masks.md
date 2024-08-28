@@ -115,7 +115,7 @@ In this case, the “ColorPatterns_Handkerchief_D” is the selected one. It is 
 
 In this example, the “ColorPatterns_Lines_MaskA” is the selected one.
 
-16. In this step, the group of nodes that allow having a color bar instead of a simple color begins to be created. Create a [Sample Texture](Node-Sample-Texture) and link its “Color” connection to the “Layer 0” one of the Texture Layer node. This node takes individual sample values from multiple color information images, like a color bar.
+16. In this step, the group of nodes that allow having a color bar instead of a simple color begins to be created. Create a [Sample Texture](Node-Sample-Texture) and link its “Color” connection to the “Layer 0” one of the Texture Layer node. This node takes individual sample values from multiple color information textures, like a color bar.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5b92480a-ca9b-41c2-90d8-48556b583666)
 
@@ -142,20 +142,6 @@ This parameter requires an axis from which to extract the values. In a color bar
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/db6421c6-b57f-4ac4-a33b-62b0d7cfe2b2)
 
 In this example, the Parameter Name is “Main Color”. The Default Value is changed into 0.0 to make the slider's selector pick the first color of the color bar as default.
-
-Click the “+” button in the Description Image sub-tab to add a new slot in the Float Parameter node. This new connection allows displaying the color bar image over the slider after compiling, so the end-user could see the color options.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/850000a9-2837-4f01-9833-77d1f9b05445)
-
-Unfold the new layer sub-tab “0” and write a descriptive name for this node's connection. Refresh the Float Parameter node if it doesn’t upload automatically.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/09d66791-b3be-4ed8-b361-809c86c7419d)
-
-In this case, the name is “Main Color Bar”.
-
-21. Link the Float Parameter’s new connection “Main Color Bar” to the “Image” one of the Texture node. This image, the color bar, will be displayed on top of the slider after compiling.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/29e0002a-37e7-456c-90f8-596584bdd37c)
 
 22. The first part of the colored pattern’s nodes is already created. The next step is to add the complementary mask of the pattern. Drag and drop from the “Mask 1” connection of the Texture Layer node to create a Texture node.
 
@@ -191,7 +177,7 @@ The same Float Parameter is now connected to both Sample Texture nodes.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/70d4fe80-e1ed-47e5-8610-7297912a5804)
 
-29. Compile. A slider with the main color bar image should appear in the Preview Instance Properties tab.
+29. Compile. A slider with the main color bar texture should appear in the Preview Instance Properties tab.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/28b5c428-5108-4bfa-86ef-bd67aea0c5e5)
 
@@ -221,7 +207,7 @@ This example begins where the previous one finished.
 
 A comment is used to join and spot all the nodes involving the “Lines Pattern” used in the previous example.
 
-2. As the first objective of this example is to be able to switch between two different patterns, another node has to be used before the Texture Layer. Unlink the “Color” connection of the Extend Material node from the “Image” one of the Texture Layer node.
+2. As the first objective of this example is to be able to switch between two different patterns, another node has to be used before the Texture Layer. Unlink the “Color” connection of the Extend Material node from the “Texture” one of the Texture Layer node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8c9a64c3-7d18-4c34-b073-64a89dda6c5b)
 
@@ -257,7 +243,7 @@ The first choice is the “Lines” pattern, used in the first example, and the 
 
 Two new slots should appear named as the two layers of the Enum Parameter’s properties.
 
-7. As the “Lines Pattern” group of nodes is already created in the previous example, the second pattern is the one to create in this step. First, a Texture Layer node is needed to use multiple layers and masks in the same texture image connection. Add a [Texture Layer](Node-Texture-Layer) node from the “Circles” connection of the Texture Switch node.
+7. As the “Lines Pattern” group of nodes is already created in the previous example, the second pattern is the one to create in this step. First, a Texture Layer node is needed to use multiple layers and masks in the same texture connection. Add a [Texture Layer](Node-Texture-Layer) node from the “Circles” connection of the Texture Switch node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/59d48904-82a7-4621-9225-ec743c74f265)
 
@@ -317,18 +303,6 @@ In the Graph Node Properties tab, write a name in the Parameter name sub-tab. Th
 
 In this example, the name is “Handkerchief Color 1”. The Default Value is changed to 0.0, so by default the first color of the color bar will be displayed after compiling.
 
-Click on the “+” button in the Description Image sub-tab to add the color bar texture on top of the slider. Unfold the sub-sub-tab of the new layer and name the new connection.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ccd3cce6-2480-4ee6-8c81-4188deeb73f1)
-
-In this example, the name is “Color Bar 1”.
-
-14. Refresh the Float Parameter node, if it hasn’t been updated automatically, and link the “Color Bar 1” connection to the “Image” of the Texture node so it will appear on top of the slider after compiling, The nodes for this first slider are already created.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/df6e80f0-ac3d-4523-aeef-862a5fadd73d)
-
-In this example, the connection is called “Color Bar 1”, the name written at the Description Image sub-tab gap.
-
 15. From the “Mask 1” connection of the Texture Layer node, create a Texture node. This node is used to apply the complementary mask of the pattern.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6ae4e4ca-ae4e-425e-87d4-0a685aefc0e8)
@@ -363,15 +337,6 @@ In the Graph Node Properties tab, write a name for this parameter. This is to be
 
 In this example, the Parameter Name is “Handkerchief Color 2” and the Default Value is changed to 0.0, as in the first Float Parameter properties.
 
-Add a Description Image layer by clicking on the “+” button. It is necessary that this second color bar image appears on top of the second slider after compiling, so the end-user can see all the options. Unfold the sub-tab of the new layer and write a name for the new connection to the color bar image.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a093b371-1274-41a4-907c-ecf038221276)
-
-In this example, the Name of this Description Image is “Color Bar 2”.
-
-19. Refresh the Float Parameter node if needed and link its “Color Bar 2” to the “Image” connection of the Texture node.
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9b951d51-e178-486a-bc71-868fb0c39b5c)
 
 20. Check that all the “Circle Pattern” nodes are similar to the image below.
 
@@ -379,7 +344,7 @@ In this example, the Name of this Description Image is “Color Bar 2”.
 
 Create, if wanted, a "Comment" to frame this group of nodes and identify quicker each "pattern" in the Source Graph tab.
 
-21. Approach the other pattern group of nodes created in the previous example, the “Lines Pattern”, and link the “Image” connection of its Texture Layer node to the “Lines” one of the Texture Switch node. After that, both patterns are already connected to the Texture Switch, and therefore, to the handkerchief mesh.
+21. Approach the other pattern group of nodes created in the previous example, the “Lines Pattern”, and link the “Texture” connection of its Texture Layer node to the “Lines” one of the Texture Switch node. After that, both patterns are already connected to the Texture Switch, and therefore, to the handkerchief mesh.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/079cd8bd-591c-4739-bb08-310284e643fe)
 
