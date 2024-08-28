@@ -30,7 +30,7 @@ Bellow is shown a simple example where you can see the node in action:
 
 **Mask.** Determines what areas of the "Base" texture will be affected by the operation of this node. Values lower than 0.5 (gray) will not be processed. It is optional.
 
-**Map.** Gradient image that will be used to map each pixel on the "Base" texture to the according pixel on this gradient texture based on the value of the "Base" texture pixel For example, a value of 0 on a pixel from the base texture will mean that the pixel will be swapped by the color found on the X=0 position on the gradient. On the other hand, a value of 0.5 will be swapped by the color found on the middle of the map texture. 
+**Map.** Gradient texture that will be used to map each pixel on the "Base" texture to the according pixel on this gradient texture based on the value of the "Base" texture pixel For example, a value of 0 on a pixel from the base texture will mean that the pixel will be swapped by the color found on the X=0 position on the gradient. On the other hand, a value of 0.5 will be swapped by the color found on the middle of the map texture. 
 
 ***
 
