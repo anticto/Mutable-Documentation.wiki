@@ -74,7 +74,7 @@ Link the “Unnamed Material Mesh” connection of the new Skeletal Mesh node to
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/8464fe75-c020-4d36-bb75-950eac27f017)
 
-10. As this child object’s mesh has its own color and normal texture, both textures should be connected to the slots that the Extend Material node has inherited from its parent. Here, the base diffuse texture of the trousers should be connected. Add a Texture node and link its connection “Image” to the “Base Color” one of the Extend Material node.
+10. As this child object’s mesh has its own color and normal texture, both textures should be connected to the slots that the Extend Material node has inherited from its parent. Here, the base diffuse texture of the trousers should be connected. Add a Texture node and link its connection “Texture” to the “Base Color” one of the Extend Material node.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b5569523-7edc-4a77-88fc-18b11adf6b76)
 
