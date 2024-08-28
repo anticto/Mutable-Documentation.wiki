@@ -12,7 +12,7 @@ Expose a texture parameter from the Customizable Object. This can be used to inj
 
 Allow the character to use game-created textures as custom clan emblem in relevant clothing, like a tabard, cape or shoulder.
 
-(WARNING) It has a higher performance cost than images available at compile time, when most of the optimization happens. See more [[/w/mutable/image-parameters/|here]].
+(WARNING) It has a higher performance cost than textures available at compile time, when most of the optimization happens. See more [[/w/mutable/image-parameters/|here]].
 
 ***
 
