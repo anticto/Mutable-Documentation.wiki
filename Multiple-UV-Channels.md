@@ -12,7 +12,7 @@ The following is a list of the nodes that are involved in the use of multiple UV
 
 ## Material node
 
-In the Node Properties tab of this node, we can decide which texture parameters are exposed to the node. The selected ones will appear in the "Images" array inside "Customizable Object".
+In the Node Properties tab of this node, we can decide which texture parameters are exposed to the node. The selected ones will appear in the "Textures" array inside "Customizable Object".
 
 Each texture parameter must have assigned the proper channel in the "UVLayout" parameter.
 
