@@ -24,4 +24,4 @@ Creates a flat color texture from the color provided.
 
 ## Output Pins
 
-**Image:** Texture made entirely of the chosen color.
+**Texture:** Texture made entirely of the chosen color.
