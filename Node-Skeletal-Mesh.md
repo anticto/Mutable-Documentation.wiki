@@ -27,14 +27,14 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **Name **(Materials array item)**:** Name of the material slot. It's informative, sections cannot be renamed from here.
 
-**Show LODPins on Node **(LODs array item)**:** Toggles the appearence of the mesh output pins. Requires a node refresh to update the pins. When toggled off, for this LOD, material texture output pins are also hidden.
+**Show LODPins on Node **(LODs array item)**:** Toggles the appearance of the mesh output pins. Requires a node refresh to update the pins. When toggled off, for this LOD, material texture output pins are also hidden.
 
-**Show Image Pins on Node **(LODs array item)**:** Toggles the appearence of the material textures output pins. Requires a node refresh to update the pins.
+**Show Texture Pins on Node **(LODs array item)**:** Toggles the appearance of the material textures output pins. Requires a node refresh to update the pins.
 
 ***
 
 ## Input Pins
-**(material name) Layout:** Optional layout, that defines how the material is divided. It's used to optimize the resulting UV layout, to remove blocks, to select what blocks are affected by other modifiers and to define the relationsip between block size and resolution for this material when the material is extended. If left disconnected, it's considered a single 1x1 block. One pin appears for each material slot in the skeletal mesh for each LOD.
+**(material name) Layout:** Optional layout, that defines how the material is divided. It's used to optimize the resulting UV layout, to remove blocks, to select what blocks are affected by other modifiers and to define the relationship between block size and resolution for this material when the material is extended. If left disconnected, it's considered a single 1x1 block. One pin appears for each material slot in the skeletal mesh for each LOD.
 
 ***
 
@@ -42,4 +42,4 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **(material name) Mesh:** The mesh section of the chosen skeletal mesh. One pin appears for each material slot in the mesh for each LOD in which it is active.
 
-**(material channel name):** The texture in this material channel of the chosen mesh. One pin appears under the corresponding mesh material slot for each filled channel if that LOD has Show Image Pins on Node active. If it's a texture that will be connected directly to a [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/|Material Node]] and left unaltered, it's [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/#rmniptwumc|more efficient to just leave it disconnected]].
+**(material channel name):** The texture in this material channel of the chosen mesh. One pin appears under the corresponding mesh material slot for each filled channel if that LOD has Show Texture Pins on Node active. If it's a texture that will be connected directly to a [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/|Material Node]] and left unaltered, it's [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/#rmniptwumc|more efficient to just leave it disconnected]].
