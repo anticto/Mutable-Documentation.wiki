@@ -51,10 +51,10 @@ But this is perfect, as it gives more performance:
 
 ## Output Pins
 
-**Image:** Texture image resulting of blending all layers, from low index to high index, applying the corresponding effects to each layer limited by the corresponding mask.
+**Texture:** Texture resulting of blending all layers, from low index to high index, applying the corresponding effects to each layer limited by the corresponding mask.
 
 ***
 
 ## Blending Effects
 
-Image blending effects are mimicking the same layer effects that image editing programs like Gimp or Photoshop use.
+Texture blending effects are mimicking the same layer effects that image editing programs like Gimp or Photoshop use.
