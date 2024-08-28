@@ -90,8 +90,6 @@ In this example, the material selected is “MaterialVariations_Handkerchief_M�
 
 9. Finally, create a Skeletal Mesh node to add the handkerchief’s mesh. In the Node Properties tab, set the corresponding handkerchief’s mesh.
 
-imagen.png (179×430 px, 20 KB)
-
 In this case, the mesh selected is “MaterialVariations_Handkerchief”.
 
 Link the "Mesh" connections of both Skeletal Mesh and Material nodes.
