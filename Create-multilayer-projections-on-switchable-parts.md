@@ -1,4 +1,4 @@
-Please read the [Create projected tattoos or stickers](Create-tattoos-and-stickers-projected-in-a-character) section before reading this one. This section describes some issues that may arise implementing complex image projection with nodes and the solutions Mutable provides to streamline the process. There's a complementary guide for programmers [Multilayer projection programming](https://github.com/multilayerprojectionprogramming/index.html).
+Please read the [Create projected tattoos or stickers](Create-tattoos-and-stickers-projected-in-a-character) section before reading this one. This section describes some issues that may arise implementing complex texture projection with nodes and the solutions Mutable provides to streamline the process. There's a complementary guide for programmers [Multilayer projection programming](https://github.com/multilayerprojectionprogramming/index.html).
 
 The multilayer functionality only works with switchable parts that are implemented in child objects and use their own material nodes (not extend material nodes).
 
@@ -8,7 +8,7 @@ It's much easier to implement if all the switchable parts share a common base UE
 
 Some games may need a lot of stickers, so creating nodes for each and every one of them can be cumbersome and create huge graphs. In fact, it may even be unknown during development how many will be needed because it could be up to the player to decide how many are wanted.
 
-On top of that, the surface onto they have to be projected may even be unknown, or even not exist yet! That is the case with switchable parts. You may want to project an image onto the jacket the player is wearing, but that jacket is switchable at run-time. Duplicating the nodes required for projection for each and every jacket is just too much work.
+On top of that, the surface onto they have to be projected may even be unknown, or even not exist yet! That is the case with switchable parts. You may want to project a texture onto the jacket the player is wearing, but that jacket is switchable at run-time. Duplicating the nodes required for projection for each and every jacket is just too much work.
 
 Multilayer sticker projection is Mutable's solution for both of these problems. With just one node, this system will let you set up multiple layers of stickers, on any item of a group. For example, instead of having to add projection nodes to every single jacket in the project, you just have to connect one node to the jacket group node in the Customizable Object root asset, and you will get multiple layers of stickers on any jacket.
 
@@ -24,7 +24,7 @@ Multilayer sticker projection is Mutable's solution for both of these problems. 
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a977e1eb-43cf-463c-a013-c3278b3cda8c)
 
-Optionally textures can be added using a Data Table. See [Option Images Data Table](Create-multilayer-projections-on-switchable-parts#option-images-data-table) section below.
+Optionally textures can be added using a Data Table. See [Option Textures Data Table](Create-multilayer-projections-on-switchable-parts#option-textures-data-table) section below.
 
 4. To perform editing of the projectors on characters that are not in the default T-pose in a customization lobby, fill up the "Option Poses" array. Set the name and the UE4 pose asset in each element.
 
@@ -56,7 +56,7 @@ Optionally textures can be added using a Data Table. See [Option Images Data Tab
 
 11. Set the reference texture property in the "Group Projector Parameter" node to let Mutable know what properties the generated projection textures should have (compression, sRGB, etc.).
 
-### Option Images Data Table
+### Option Textures Data Table
 
 To share multiple textures between multiple projector nodes, a Data Table can be used.
 
@@ -89,10 +89,10 @@ In this example, the DataTable has been named DataTable.
 The names of the Data Table rows will identify the stickers and will be used as Option Names.
 
 5. Configure the Group Projector Parameter to use the Data Table:
-* Select the Data Table (Option Images Data Table):
+* Select the Data Table (Option Textures Data Table):
 * Specify the column of the Data Table (Data Table Texture Column):
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/028fcfde-6605-4c2b-98c3-834fcd049aa5)
 
-Textures in the Option Images Data Table have priority over textures in the Option Images property if they share the same option name.
-If using Option Images Data Table, remember to set the column name where to look for the textures (Data Table Texture Column).
+Textures in the Option TexturesData Table have priority over textures in the Option Textures property if they share the same option name.
+If using Option TexturesData Table, remember to set the column name where to look for the textures (Data Table Texture Column).
