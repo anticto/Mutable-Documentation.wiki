@@ -28,8 +28,8 @@ Put on a hat to partially cover the messy hair.
 
 **Add Mesh:** The new mesh section that is added to the ancestor material. Clipping geometry is **NOT** automatically removed, there are [[/w/mutable/unreal-engine-4/user-documentation/remove-unseen-parts/|specific procedures to achieve that]].
 
-**(parent material image name):** Texture added to the corresponding ancestor's texture parameter.
-The ancestor material layout partition size defines the relative sizes of the materials. Each of the ancestor material images resolution defines what is the resolution of one block for that image for the added material. An extend material with a mesh layout with more partitions will use more space at the end, resulting in more detail but also a larger final texture. [[/w/mutable/unreal-engine-4/user-documentation/texture-layouts/|Further details and examples.]]
+**(parent material texture name):** Texture added to the corresponding ancestor's texture parameter.
+The ancestor material layout partition size defines the relative sizes of the materials. Each of the ancestor material textures resolution defines what is the resolution of one block for that texture for the added material. An extend material with a mesh layout with more partitions will use more space at the end, resulting in more detail but also a larger final texture. [[/w/mutable/unreal-engine-4/user-documentation/texture-layouts/|Further details and examples.]]
 
 ***
 
