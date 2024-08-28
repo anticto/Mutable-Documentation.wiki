@@ -4,7 +4,7 @@
 
 ## Function
 
-Define an image. 
+Add a texture to the graph. 
 
 ***
 
@@ -12,7 +12,6 @@ Define an image.
 
 Override one of the textures of a material.
 Define a mask to restrict other modifications.
-Make a color bar from where color samples will be taken.
 
 ***
 
@@ -20,10 +19,10 @@ Make a color bar from where color samples will be taken.
 
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bf407458-bd84-4d0d-908e-ce5c8bd0ec0e">
 
-**Texture:** Texture asset that will be this image output.
+**Texture:** Texture asset that will be this texture output.
 
 ***
 
 ## Output Pins
 
-**Image:** Image value defined by this node.
+**Texture:** Texture value defined by this node.
