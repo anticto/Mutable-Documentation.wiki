@@ -16,7 +16,7 @@ With a greyscale texture, mask part of a mesh by adjusting a float parameter. Th
 
 ## Input Pins
 
-**Base Image:** Base texture to multiply.
+**Base Texture:** Base texture to multiply.
 
 **Threshold:** Greyscale color, with 0 as white and 1 as black.
 
@@ -24,4 +24,4 @@ With a greyscale texture, mask part of a mesh by adjusting a float parameter. Th
 
 ## Output Pins
 
-**Image:** Base texture with the colors multiplyed, channel by channel, by a greyscale Color.
+**Texture:** Base texture with the colors multiplied, channel by channel, by a greyscale Color.
