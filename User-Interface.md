@@ -77,7 +77,7 @@ This chapter covers the addition of metadata to Customizable Objects to automati
 (NOTE) The resulting Customizable Object of this example can be found in the [[Village Sample | Legacy-Sample-Projects#village-sample]] in //Content/HowTo/DataDrivenUI// named "DataDrivenUICharacter".
 
 ## Assets required
-*  One icon image asset for every toggle parameter.
+*  One icon texture asset for every toggle parameter.
 
 (NOTE) The assets used in this step can be found in the [[Village Sample | Legacy-Sample-Projects#village-sample]] in //Content/HowTo/DataDrivenUI//.
 
@@ -85,7 +85,7 @@ This chapter covers the addition of metadata to Customizable Objects to automati
 
 ## Steps
 
-1) Choose a thumbnail image for each toggle parameter. In each **Child Object Node** of the group, inside the **Parameter UI Metadata** node property, set each chosen image asset as the **UIThumbnail** property.
+1) Choose a thumbnail texture for each toggle parameter. In each **Child Object Node** of the group, inside the **Parameter UI Metadata** node property, set each chosen texture asset as the **UIThumbnail** property.
 
 ![image](https://user-images.githubusercontent.com/7405808/227286049-cb7f3d1d-8a43-4121-bba8-8960345582c7.png)
 
