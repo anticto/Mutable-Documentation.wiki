@@ -10,13 +10,13 @@ Get the red, green, blue and alpha channels of a texture as four separate graysc
 
 ## Use Cases
 
-Separate an image into it's color components to modify each channel separately.
+Separate a texture into it's color components to modify each channel separately.
 
 ***
 
 ## Input Pins
 
-**Image:** Texture from which the channels are separated.
+**Texture:** Texture from which the channels are separated.
 
 ***
 
