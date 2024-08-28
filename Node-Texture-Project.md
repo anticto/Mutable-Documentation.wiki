@@ -4,14 +4,14 @@
 
 ## Function
 
-Projects one or more textures on a mesh. Transforms a flat image to a layed out version usable as texture for the input mesh. This node does not modify the mesh section or material.
+Projects one or more textures on a mesh. Transforms a flat texture to a laid out version usable as texture for the input mesh. This node does not modify the mesh section or material.
 
 ***
 
 ## Use Cases
 
 Put a logo customized by the player on a jacket back.
-Give the character a tatoo that can be placed anywhere, but no matter how the player moves it, won't affect the eyes or the nails.
+Give the character a tattoo that can be placed anywhere, but no matter how the player moves it, won't affect the eyes or the nails.
 
 ***
 
@@ -27,23 +27,23 @@ Give the character a tatoo that can be placed anywhere, but no matter how the pl
 
 ## Input Pins
 
-**Image (index):** Image to be projected on top of the mesh. As many input image pins as textures defined in the node properties.
+**Texture (index):** Texture to be projected on top of the mesh. As many input texture pins as textures defined in the node properties.
 
 **Mesh:** Mesh that will be used in the projection.
 
-**Mesh Mask:** Texture that defines what part of the mesh can receive the projector. White for full effect, black for no effect, and grayscale for partial projector aplication. This is not intended as a projector shape, but as to detail where the projector can apply. As an example, it would be useful to leave the visor of a helmet black and the hard surface white, to allow the player to project on any solid surface of the helmet but not obstruct the character visual field.
+**Mesh Mask:** Texture that defines what part of the mesh can receive the projector. White for full effect, black for no effect, and grayscale for partial projector application. This is not intended as a projector shape, but as to detail where the projector can apply. As an example, it would be useful to leave the visor of a helmet black and the hard surface white, to allow the player to project on any solid surface of the helmet but not obstruct the character visual field.
 
 **Fade Start Angle:** Maximum angle in degrees that a face can have and still receive the full effect of a planar projection. Angles larger than this will receive a faded effect up to the Fade End Angle defined below. The angle is calculated from the face normal to the projector normal. It has no effect on projector types other than planar.
 
 **Fade End Angle:** Maximum angle in degrees that a face can have and still receive any effect of a planar projection. Angles larger than this will receive no projection at all. The angle is calculated from the face normal to the projector normal. It has no effect on projector types other than planar.
 
-**Projector:** Projector input, defines the location, orientation and size of the projector. The image will be stretched and rotated to fit this projector, and the projector will have no impact on the texture outside this bounds. It's important that the projector intersects the mesh to get a projection effect.
+**Projector:** Projector input, defines the location, orientation and size of the projector. The texture will be stretched and rotated to fit this projector, and the projector will have no impact on the texture outside this bounds. It's important that the projector intersects the mesh to get a projection effect.
 
 ***
 
 ## Output Pins
 
-**Image (index):** Result texture from projecting the input image on top of the mesh, according to the layout selected in the node properties, and limiting its printable area as defined by the mesh mask. This contains only . As many output image pins as textures defined in the node properties, each output index corresponding to the same index in the input.
+**Texture (index):** Result texture from projecting the input texture on top of the mesh, according to the layout selected in the node properties, and limiting its printable area as defined by the mesh mask. This contains only . As many output texture pins as textures defined in the node properties, each output index corresponding to the same index in the input.
 
 ***
 
