@@ -2,9 +2,9 @@ As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]],
 
 (NOTE) The resulting Customizable Object of this example can be found in the [[ Legacy Village Sample | Legacy-Sample-Projects#village-demo ]] in //Content/HowTo/TextureLayout// named "TextureLayout_Object"
 
-# Texture and Material merge
+# Texture and Mesh Section merge
 
-Mutable allows different meshes' textures to be merged if they share material. This example shows a simple Customizable Object with a Child Object that adds a mesh and its texture to a base one. The example consists of a yellow and black pillar which can be extended with small pink pillars on the side.
+Mutable allows the textures of different meshes to be merged if they share material. This example shows a simple Customizable Object with a Child Object that adds a mesh and its texture to a base one. The example consists of a yellow and black pillar which can be extended with small pink pillars on the side.
 
 ## Assets
 
@@ -20,7 +20,7 @@ All these skeletal meshes share the same material with only a texture parameter 
 
 ## Object Structure
 
-The node graph of this example consist of a Base Object with a Child Object. The Child Object uses Extend Material to add a mesh with its texture to the parent.
+The node graph of this example consist of a Base Object with a Child Object. The Child Object uses Extend Mesh Section modifier to add a mesh fragment with its texture to the base mesh.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/22814442-ad57-4638-be03-f2a54d5c0df2)
 
@@ -42,7 +42,7 @@ The following image shows the resulting UV layout if no Child Object is active.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5f606912-3d02-46b1-8fe7-61f75b5869f9)
 
-> Resulting UV layouts of each material can be displayed by clicking on the "UV" button in the Preview Instance Viewport tab in Mutable editor.
+> Resulting UV layouts of each mesh section can be displayed by clicking on the "UV" button in the Preview Instance Viewport tab in Mutable editor.
 
 ## Texture Merge
 
@@ -102,7 +102,7 @@ In this case, the child mesh has a Mesh Layout with a resolution of 2x2 and only
 
 > One of the two blocks of this child will be placed in the empty space of the base layout and the other will replace the removed mesh of the base mesh.
 
-In addition to the Mesh Layout node, this Child Object has a Remove Mesh Blocks node that refers to the Base Object material. When this is set in the Node Properties tab, the blocks of the base mesh are displayed and they can be selected. The Remove Mesh Blocks node will remove any mesh that is inside a selected block.
+In addition to the Mesh Layout node, this Child Object has a Remove Mesh Blocks modifier node that refers to the Base Object mesh section. When this is set in the Node Properties tab, the blocks of the base mesh are displayed and they can be selected. The Remove Mesh Blocks node will remove any mesh that is inside a selected block.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1976b65b-4968-47cd-984d-8779aa111481)
 
@@ -122,7 +122,7 @@ The following image shows the resulting texture when the second Child Object is 
 
 Several nodes in Mutable allow to select some parts of the mesh by selecting the needed blocks.
 
-[[ Edit Material | Node-Edit-Material ]] node and [[ Texture Project | Node-Texture-Project ]] node allows the selection of the parent's material blocks. The selected blocks will be affected by the operation, Unselected blocks won't.
+[[ Edit Mesh Section| Node-Edit-Mesh-Section]] node and [[ Texture Project | Node-Texture-Project ]] node allows the selection of the parent's mesh section UV blocks. The selected blocks will be affected by the operation. Unselected blocks won't.
 
 # Example with a complex block structure
 
