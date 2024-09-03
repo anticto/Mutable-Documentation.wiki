@@ -4,7 +4,7 @@
 
 ## Function
 
-Modify the texture parameters of an ancestor's material partially or completely.
+Modify part of the textures connected to the material parameters of a Mesh Section.
 
 ***
 
@@ -32,12 +32,12 @@ Add wrinkles to make an aged face.
 
 ## Input Pins
 
-**(parent material texture parameter name):** The new texture, which should have the same resolution as the ancestor's texture being modified for consistency. There is one of these pins per texture parameter the chosen ancestor material has and giving it input is optional. When the pin is empty the corresponding ancestor material texture parameter will be left unaltered.
+**(modified material texture parameter name):** The new texture, which should have the same resolution as the ancestor's texture being modified for consistency. There is one of these pins per texture parameter in the reference material has and giving it input is optional. When the pin is empty the corresponding ancestor material texture parameter will be left unaltered.
 
-**(parent material texture parameter name) Mask:** Optional texture restricting the exact surface shape modified by the changes. White for what is completely replaced, black for what is left as the parent is. Grey to overwrite with the new texture parameter leaving a glimpse of the previous texture parameter, lighter for more change and darker for less. The mask only applies to the texture parameter with its same name, if there is something connected there, and only for the blocs selected at the layout selector.
+**(modified material texture parameter name) Mask:** Optional texture restricting the exact surface shape modified by the changes. White for what is completely replaced, black for what is left as the parent is. Grey to overwrite with the new texture parameter leaving a glimpse of the previous texture parameter, lighter for more change and darker for less. The mask only applies to the texture parameter with its same name, if there is something connected there, and only for the blocs selected at the layout selector.
 
 ***
 
 ## Output Pins
 
-**Material:** The resulting material with modified texture parameters. This node does substitute the need for the ancestor material node, it will still need to be connected to work.
+**Modifier:** The resulting modifier.
