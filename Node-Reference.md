@@ -15,21 +15,23 @@
 
 #### Meshes
 - [[ Skeletal Mesh | Node-Skeletal-Mesh ]]
-- [[ Remove Mesh | Node-Remove-Mesh ]]
-- [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]]
-- [[ Mesh Morph | Node-Mesh-Morph ]]
-- [[ Clip Mesh With Mesh | Node-Clip-Mesh-With-Mesh ]]
-- [[ Clip Morph Mesh | Node-Clip-Morph-Mesh ]]
 - [[ Mesh Layout | Node-Mesh-Layout ]]
+- [[ Mesh Morph | Node-Mesh-Morph ]]
 - [[ Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition ]]
 - [[ Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application ]]
 
-#### Materials
-- [[ Material | Node-Material ]]
-- [[ Copy Material | Node-Copy-Material ]]
-- [[ Edit Material | Node-Edit-Material ]]
-- [[ Extend Material | Node-Extend-Material ]]
-- [[ Morph Material | Node-Morph-Material ]]
+#### Mesh Sections
+- [[ Mesh Section | Node-Mesh-Section ]]
+- [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
+
+#### Modifiers
+- [[ Edit Mesh Section | Node-Edit-Mesh-Section ]]
+- [[ Extend Mesh Section | Node-Extend-Mesh-Section ]]
+- [[ Morph Mesh Section | Node-Morph-Mesh-Section ]]
+- [[ Remove Mesh | Node-Remove-Mesh ]]
+- [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]]
+- [[ Clip Mesh With Mesh | Node-Clip-Mesh-With-Mesh ]]
+- [[ Clip Morph Mesh | Node-Clip-Morph-Mesh ]]
 
 #### Textures
 - [[ Texture | Node-Texture ]]
