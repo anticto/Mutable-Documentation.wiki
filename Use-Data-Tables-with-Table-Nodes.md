@@ -17,7 +17,7 @@ There are some assets that require some conditions to work in a Table Node:
 * All Skeletal Meshes of the same column should have:
   * Same number of LODs.
   * Same number of Materials.
-  * Same Material Slot structure (All material sections should be in the same position).
+  * Same Mesh Section structure (All mesh sections should be in the same position).
 
   ![image28](https://github.com/anticto/Mutable-Documentation/assets/69459179/0482c2f2-a21e-46ee-8a2e-876a4219c464)
 
