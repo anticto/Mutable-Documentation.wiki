@@ -8,7 +8,7 @@
 - [[ Variation | Node-Variation ]]
 - [[ Table | Node-Table ]]
 
-#### Objects, Components and Sections
+#### Objects, Components and Mesh Sections
 - [[ Base Object | Node-Base-Object ]]
 - [[ Child Object | Node-Child-Object ]]
 - [[ Object Group | Node-Object-Group ]]
