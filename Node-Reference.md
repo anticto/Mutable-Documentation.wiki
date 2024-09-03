@@ -8,10 +8,12 @@
 - [[ Variation | Node-Variation ]]
 - [[ Table | Node-Table ]]
 
-#### Customizable Objects
+#### Objects, Components and Sections
 - [[ Base Object | Node-Base-Object ]]
 - [[ Child Object | Node-Child-Object ]]
 - [[ Object Group | Node-Object-Group ]]
+- [[ Mesh Section | Node-Mesh-Section ]]
+- [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 
 #### Meshes
 - [[ Skeletal Mesh | Node-Skeletal-Mesh ]]
@@ -19,10 +21,6 @@
 - [[ Mesh Morph | Node-Mesh-Morph ]]
 - [[ Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition ]]
 - [[ Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application ]]
-
-#### Mesh Sections
-- [[ Mesh Section | Node-Mesh-Section ]]
-- [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 
 #### Modifiers
 - [[ Edit Mesh Section | Node-Edit-Mesh-Section ]]
