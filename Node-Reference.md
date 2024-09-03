@@ -27,7 +27,7 @@
 - [[ Extend Mesh Section | Node-Extend-Mesh-Section ]]
 - [[ Morph Mesh Section | Node-Morph-Mesh-Section ]]
 - [[ Remove Mesh | Node-Remove-Mesh ]]
-- [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]]
+- [[ Remove Mesh Blocks | Node-Remove-Mesh-Blocks ]]
 - [[ Clip Mesh With Mesh | Node-Clip-Mesh-With-Mesh ]]
 - [[ Clip Morph Mesh | Node-Clip-Morph-Mesh ]]
 
