@@ -24,7 +24,7 @@ Yes, in fact at least two of them. All our own customizable characters seen in t
 
 The point is to give the developer maximum flexibility with no pre-defined templates, and to let non-programmers design and implement complex customizable characters.
 
-The graph is a base object node, where children objects can be hierarchically attached. All these objects can implement a mesh and material, be switched, cut, extended or have their materials transformed by other nodes.
+The graph is a base object node, where children objects can be hierarchically attached. All these objects can add meshes and materials, be replaced, cut, extended or have their materials transformed by other nodes.
 
 ### We use a non-standard material or rendering pipeline, can we use Mutable?
 
