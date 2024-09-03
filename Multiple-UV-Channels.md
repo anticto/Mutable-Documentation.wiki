@@ -1,4 +1,4 @@
-Mutable allows to use multiple UV channels in the Materials of the Customizable Objects. This way, the texture parameters used in several UV channels can be used inside Mutable to create customizations. The resulting materials from the Mutable Instances still have the UV channels used in the Customizable Object.
+Mutable allows to use multiple UV channels in the Mesh Sections and Materials of the Customizable Objects. This way, the texture parameters used in several UV channels can be used inside Mutable to create customizations.
 
 # How to use them?
 
@@ -10,7 +10,7 @@ These textures must be declared as texture parameters inside the material graph,
 
 The following is a list of the nodes that are involved in the use of multiple UV channels in a Customizable Object and the way they must be set.
 
-## Material node
+## Mesh Section node
 
 In the Node Properties tab of this node, we can decide which texture parameters are exposed to the node. The selected ones will appear in the "Textures" array inside "Customizable Object".
 
@@ -30,9 +30,9 @@ In case of needing Mesh Layouts for an UV channel, all the previous UV channels 
 
 **Example**: If a Skeletal Mesh with 4 UV channels is used (0, 1, 2 and 3) and a Mesh Layout for the channel 3 is needed, the channels 0, 1 and 2 will also need a Mesh Layout each one. If, in this Skeletal Mesh, only channel 1 needs a Mesh Layout node, channel 0 must have its own as well and Mesh Layouts in channels 2 and 3 would be optional.
 
-## Edit Material node
+## Edit Mesh Section Modifier node
 
-It is possible to edit texture parameters from a Customizable Object with an Edit Material node in a Child Object. Edit Material node lets you select which UV channel is edited.
+It is possible to edit texture parameters from a Customizable Object with an Edit Mesh Section modifier node in any Object. This node lets you select which textures are edited, and specify what part of the texture is affected, by using UV layout blocks.
 
 In the Node Properties tab of this node, there is a parameter called "Layout" with a drop-down menu. In this menu the UV channel can be selected. Once selected, the layout and the blocks from the Mesh Layout node will appear.
 
@@ -40,9 +40,11 @@ The selected Layout must match the channel of the texture to be edited in the no
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/131d0ff2-12bc-443f-9a97-07ca0cf35376)
 
-## Remove Mesh Blocks node
+In order to modify textures that use different UV channels, multiple Edit Mesh section nodes need to be added: one for each channel.
 
-It is also possible to decide from which UV Layout we want to remove blocks. This node has the same approach as the Edit Material node.
+## Remove Mesh Blocks modifier node
+
+It is also possible to decide from which UV Layout we want to use to define the blocks to remove. Of course the mesh fragment that is removed will disappear from all textures.
 
 [Remove Mesh Blocks node reference page](Remove-Mesh-Blocks).
 
