@@ -3,7 +3,7 @@
 ***
 
 ## Function
-Duplicates a  [[ /w/mutable/unreal-engine-4/user-documentation/nodes/material/  | Mesh Section Node]]. Duplicates all Mesh Section node inputs and properties except for the Mesh. A new Mesh has to be defined through the Mesh pin.
+Duplicates a Mesh Section node copying its inputs and properties except for the actual Mesh. A new Mesh can be defined through the Mesh pin.
 
 ***
 
