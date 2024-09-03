@@ -4,7 +4,7 @@
 ***
 
 ## Function
-Remove all the geometry in the chosen layout blocks from a material.
+Remove all the geometry in the chosen layout blocks from a mesh section.
 
 ***
 
@@ -29,4 +29,4 @@ Heavily optimize resources excluding geometry and whole blocs of textures that h
 
 ## Output Pins
 
-**Material:** Material without the removed mesh blocks. Removed blocks are not included in the final mesh, reducing geometry and freeing space from the final texture.
+**Modifier:** Modifier that will perform the mesh removal.
