@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/7405808/234922921-f961c81a-9fc3-449b-a0bc-ecb53b356aec.png)
 
 ## Function
-Define one or multiple parameters that are a collection of Customizable Objects that share a mutual relationship: they either are exclusive from each other, at most one of them can be active, or at least one of them has to be, or any combination of them can be enabled, or they define materials that will always be shown together.
+Define one or multiple parameters that are a collection of Customizable Objects that share a mutual relationship: they either are exclusive from each other, at most one of them can be active, or at least one of them has to be, or any combination of them can be enabled, or they define object parts that will always be shown together.
 
 ## Use Cases
 Define multiple objects that need one and just one of them active at all times, like noses.
