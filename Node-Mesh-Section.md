@@ -4,7 +4,7 @@
 
 ## Function
 
-Defines a Customizable Object material. Consists of a mesh section, a material asset to paint it, and the runtime modifiable inputs to the material asset parameters.
+Defines a Mesh Section than can be part of instances of the Customizable Object. It contains a mesh, a material asset to render it and the runtime modifiable inputs to the material asset parameters.
 
 ***
 
@@ -23,9 +23,7 @@ Modify scalar or vector parameters of a material, like globally increasing the s
 **Material:** Material asset to be applied to the mesh section. It's parameters will be offered as input pins to allow customization.
 
 **Texture Parameters Mode:** How to consider the disconnected pins: **Passthrough** leaves the texture parameter as it's in the skeletal mesh slot, it won't receive UV modifications or be affected in any way by mutable. **Mutable** the equivalent to connecting manually the texture from the skeletal mesh node, so it goes through mutable and adapts to UV changes and other changes that mutable may do to the textures for this material.
-**Tags **(array)**:** These tags allow the current material to activate other nodes, like mesh variation and mesh removal nodes, when this material is active.
-
-**Mesh Component Index:** Which component does this material get added to, leave at zero if material has only one component.
+**Tags **(array)**:** These tags allow the current mesh section to activate other modifiers and variations.
 
 **Pin viewer:** Section that allows modifying configurations that are unique to each material input and changing the visibility of pins in the node to ease the management of materials with large amount of parameters.
 The search box allows filtering parameters by name. The "Show All" and "Hide All" buttons toggle all the Visibility checkboxes of all the parameters in this material.
