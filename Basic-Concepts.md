@@ -41,7 +41,7 @@ The main UI of the editor looks like this:
 ![image](https://user-images.githubusercontent.com/7405808/226858319-2455b637-9ab2-4f10-a696-3460db680d87.png)
 
 The main panels of this interface are:
-* **Source Graph** : It contains the diagram of nodes that define this CustomizableObject structure, including its LODs, materials, meshes, textures, parameters and effects that connect them all.
+* **Source Graph** : It contains the diagram of nodes that define this CustomizableObject structure, including its LODs, mesh sections, meshes, textures, parameters and effects that connect them all.
 * **Object Properties** : This panel has the general properties of the object.
 * **Node Properties** : When a node is selected in the //Source Graph// its properties are displayed here.
 * **Preview Instance Viewport** : When an objects is open and compiled, this panel will show the 3D preview. See the article [[ Tuning the Preview Of An Object | Preview-Options ]] for details.
@@ -76,10 +76,10 @@ For this reason, projects usually use a simple or generic SkeletalMesh as Refere
 
 Mutable organizes the data for each Customizable Object in a hierarchy of parts. Each object has a root object node that can define a base mesh and materials with some parameters. This object can have any number of child objects that can:
 
-  - add new mesh fragments (materials) to the final object
-  - extend the mesh used by a material already present in a parent object
-  - remove part of the mesh in the parent object
-  - patch the textures of a material in the parent object
+  - add new meshes and mesh sections to the final object
+  - extend a mesh already present in another object
+  - remove part of the mesh in another object
+  - patch the textures of a material in another object
   - activate user-defined Tags that can be used in sibling objects to apply different effects.
 
 At the same time, child objects can have their own child objects in an unlimited hierarchy.
@@ -115,17 +115,17 @@ This is useful for editor data, but it has nothing to do with data streaming in 
 
 Mutable has several features to handle object interactions. The most basic one is the Object Groups, which create instance parameters that select only one child object from a set, so it is not possible to add more than one of them. An example of this is a group for character hats, that will let you select one hat or none, but never two hats. 
 
-Additionally, Mutable has a system to create different variations of an object based on what other objects are added to an instance. For example, you may have a character with several hair styles, and optionally hats. You may want to create variations for some of the hairstyles to be used when a type of hat is also present in the character.  You can use the Material Variations for this.
+Additionally, Mutable has a system to create different variations of an object based on what other objects are added to an instance. For example, you may have a character with several hair styles, and optionally hats. You may want to create variations for some of the hairstyles to be used when a type of hat is also present in the character.  You can use the Mesh Section Variations for this.
 
 Another example of object interaction is the selective removal of mesh fragments. This can be seen in the section [[ Remove unseen mesh parts | Remove-unseen-body-parts ]].
 
-These two types of object interactions use the Tag system. You can define your own Tags and they are enabled when an object is active in an instance. The Material Node is the place where you can add the tags which are just text labels. Then, there are several nodes that will act differently based on what tags are enabled in a particular instance, like the Material Variation Node, or the Clip Mesh With Mesh Node.
+These two types of object interactions use the Tag system. You can define your own Tags and they are enabled when an object is active in an instance. The Mesh Section Node is the place where you can add the tags which are just text labels. Then, there are several nodes that will act differently based on what tags are enabled in a particular instance, like the Mesh Section Variation Node, or the Clip Mesh With Mesh Node.
 
 
 # Texture Layouts
 {anchor #texture-layout-concept}
 
-Mutable can merge material meshes from several objects into a single material. It can also remove mesh fragments from existing materials. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ texture layout | Node-Mesh-Layout]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
+Mutable can merge meshes and mesh sections from several objects into a single mesh. It can also remove mesh fragments from existing meshes. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ texture layout | Node-Mesh-Layout]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
 
 (WARNING) Several usage examples of this can be found in the [[ Texture Layout | Texture-Layouts ]] page in the [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference) section.
 
