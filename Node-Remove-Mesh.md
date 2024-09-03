@@ -33,4 +33,4 @@ Heavily optimize resources excluding geometry and whole blocs of textures that h
 
 ## Output Pins
 
-**Material:** Material without the removed mesh section. If the removed mesh is big enough to include all the mesh of one or more layout blocs, the final mesh layout does not include those blocs, freeing space for other textures that can actually be seen in the final model.
+**Modifier:** Modifier that will remove the mesh when applied.
