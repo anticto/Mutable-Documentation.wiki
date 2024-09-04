@@ -28,4 +28,4 @@ Rebuild a texture separated from a [[/w/mutable/unreal-engine-4/user-documentati
 
 ## Output Pins
 
-**Texture:** Texture resulting from taking the four input textures as color + alpha channels.
+**Texture:** Texture resulting from taking the four input textures as color + alpha channels. In case different channels come from different sources the size of the resulting texture will be the size of the texture connected to the first connected pin with valid size from top to bottom.
