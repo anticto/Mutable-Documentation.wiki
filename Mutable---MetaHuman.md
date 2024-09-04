@@ -18,4 +18,6 @@ To enable 12 influences modify the CustomizableObjectNumBoneInfluences property 
 
 CustomizableObjectNumBoneInfluences=Twelve
 
-To enable 16 bit bone weights, open the Mutable plugin's settings page.
+To enable 16 bit bone weights, open the base Customizable Object, go to the "Object Properties" tab and in the "Compile Options" section tick the "Enable 16bit Bone Weights" checkbox.
+
+![image](https://github.com/user-attachments/assets/d5828396-288f-4764-8322-925e7d17381f)
