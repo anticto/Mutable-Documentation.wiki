@@ -21,3 +21,13 @@ CustomizableObjectNumBoneInfluences=Twelve
 To enable 16 bit bone weights, open the base Customizable Object, go to the "Object Properties" tab and in the "Compile Options" section tick the "Enable 16bit Bone Weights" checkbox.
 
 ![image](https://github.com/user-attachments/assets/d5828396-288f-4764-8322-925e7d17381f)
+
+# Enabling and using the Mutable RigLogic Extensions DNA plugin
+
+One thing that needs to set up is the Metahuman DNA if you want facial animation to work. If this is incorrectly set up, the facial bones will be in the wrong pose and the resulting character can end up with strange wrinkling artifacts on the face.
+
+First, make sure the RigLogic Extensions for Mutable plugin is present and enabled. You can check that in the Edit/Plugins menu:
+
+
+
+The right way to do it is to use an Import DNA node and connect it to the DNA input on the object node.
