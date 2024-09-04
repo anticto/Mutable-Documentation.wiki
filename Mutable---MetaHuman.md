@@ -10,4 +10,10 @@ What you cannot do within Mutable is the complex face creation and blending that
 
 # Configuring Mutable for optimal Metahuman results
 
-Although Metahuman assets imported into the UE Editor with Quixel bridge work out of the box with Mutable, there are a few Mutable configuration tweaks that will make them work better especially with animation.
+Although Metahuman assets imported into the UE Editor with Quixel bridge work out of the box with Mutable, there are a few Mutable configuration tweaks that will make them work better especially with skinning and animation. By default Mutable may not be set up for the number of bone influences and their precision needed for optimal Metahuman operation.
+
+To enable 12 influences modify the CustomizableObjectNumBoneInfluences property in the Engine\Plugins\Mutable\Config\DefaultMutable.ini or in the equivalent file in you project's config folder and set it to twelve. Ex:
+
+CustomizableObjectNumBoneInfluences=Twelve
+
+To enable 16 bit bone weights, open the Mutable plugin's settings page.
