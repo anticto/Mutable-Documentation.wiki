@@ -1,4 +1,4 @@
-# Can be Mutable be used with Metahuman characters and what can and cannot do with them?
+# Can be Mutable be used with Metahuman assets and what can and cannot do with them?
 
 The Metahuman framework offers developers the creation and animation of highly realistic human characters. Its creator/editor is confined to a remote cloud computer and doesn't really offer in-game real-time customization or streamlined in-editor modification and iteration on characters. That's where Mutable comes in, it can augment the Metahuman's framework functionality with its powerful customization features both in-editor and in-game. 
 
@@ -7,3 +7,7 @@ You can set up a Mutable Customizable Object directly using Metahuman skeletal m
 All this can be done in-game to for instance create a customization lobby for players to create their own character, or in-editor to literally create infinite variations of NPC characters that can be baked to regular skeletal meshes, and iterated multiple times over the development of your project.
 
 What you cannot do within Mutable is the complex face creation and blending that Metahuman is known for as everything is baked to the meshes and not available to Mutable. Than can only be changed within Metahuman Creator, and only after that it can be imported into UE and fed to a Mutable Customizable Object graph, where the actual physical looks of the face will stay fixed. From that point on, the only physical modifications you can do to the face/head are what the Mutable tools offer. You can only switch between different fixed heads and change any of their material parameters, modify or project onto the textures, apply procedural reshaping or clipping of the meshes.
+
+# Configuring Mutable for optimal Metahuman results
+
+Although Metahuman assets imported into the UE Editor with Quixel bridge work out of the box with Mutable, there are a few Mutable configuration tweaks that will make them work better especially with animation.
