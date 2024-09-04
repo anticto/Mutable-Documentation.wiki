@@ -1,1 +1,7 @@
-The Metahuman framework offers developers the creation and animation of highly realistic human characters. Its creator/editor is confined to a remote cloud computer and doesn't really offer in-game real-time customization or streamlined in-editor iteration on characters. That's where Mutable comes in, it can augment the Metahuman's framework functionality with its powerful customization features both in-editor and in-game.
+# Can be Mutable be used with Metahuman characters and what can and cannot do with them?
+
+The Metahuman framework offers developers the creation and animation of highly realistic human characters. Its creator/editor is confined to a remote cloud computer and doesn't really offer in-game real-time customization or streamlined in-editor modification and iteration on characters. That's where Mutable comes in, it can augment the Metahuman's framework functionality with its powerful customization features both in-editor and in-game. 
+
+You can set up a Mutable Customizable Object directly using Metahuman skeletal mesh, material and texture assets coming from Quixel Bridge without any kind of modification or extra import process. Even the hair grooms can be used. You can configure the graph to switch between different heads, bodies and garments, which can come from Metahuman Creator or any other source. All of Mutable's functionality can be leveraged so you can merge mesh sections and textures to reduce draw calls, layer the base body and clothing and clip/hide the covered parts, tug loose trousers into high boots, project decals onto the textures, bake morphs, etc.
+
+What you cannot do within Mutable is the complex 
