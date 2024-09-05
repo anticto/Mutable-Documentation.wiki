@@ -89,7 +89,7 @@ Explain how to use Unreal Engine's grooms with Mutable.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235164085-dce7c9a7-103b-4eeb-b19a-af4a5a63483d.png">
 
 
-#### [[Mutable-and-MetaHumans|Mutable-and-MetaHumans]]
+#### [[Mutable and MetaHumans|Mutable-and-MetaHumans]]
 Can mutable work with MetaHuman data?
 
 
