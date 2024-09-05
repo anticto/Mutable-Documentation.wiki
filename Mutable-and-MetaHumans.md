@@ -38,3 +38,7 @@ First, make sure the RigLogic Extensions for Mutable plugin is present and enabl
 The right way to do it is to use an DNA Constant node and connect it to the DNA input on the object node. Select the Metahuman face skeletal mesh with the DNA that you want on that object node.
 
 ![image](https://github.com/user-attachments/assets/6ae7882c-9129-40de-83e3-23d2902b4270)
+
+# Using the correct Animation BP
+
+The generated face skeletal mesh should be set up to use the Metahuman-provided post-process animation BP in order to have the correct face animation, but if you set the Face_Archetype skeletal mesh as the reference mesh in the face component node Mutable should copy the animation BP automatically anyway.
