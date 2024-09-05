@@ -42,3 +42,7 @@ The right way to do it is to use an DNA Constant node and connect it to the DNA 
 # Using the correct Animation BP
 
 The generated face skeletal mesh should be set up to use the Metahuman-provided post-process animation BP in order to have the correct face animation, but if you set the Face_Archetype skeletal mesh as the reference mesh in the face component node Mutable should copy the animation BP automatically anyway.
+
+# Passing the facial morphs to the GPU
+
+In order for the LOD0 facial animations to look completely right when zoomed-in, you should set up all the morphs in the face to be realtime. See the 
