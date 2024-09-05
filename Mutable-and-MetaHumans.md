@@ -28,6 +28,6 @@ One thing that needs to set up is the Metahuman DNA if you want facial animation
 
 First, make sure the RigLogic Extensions for Mutable plugin is present and enabled. You can check that in the Edit/Plugins menu:
 
+![image](https://github.com/user-attachments/assets/0749f66f-6c98-4348-8da5-c68b0467bc4b)
 
-
-The right way to do it is to use an Import DNA node and connect it to the DNA input on the object node.
+The right way to do it is to use an DNA Constant node and connect it to the DNA input on the object node. Select the face skeletal mesh on that object node.
