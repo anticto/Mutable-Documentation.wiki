@@ -30,4 +30,6 @@ First, make sure the RigLogic Extensions for Mutable plugin is present and enabl
 
 ![image](https://github.com/user-attachments/assets/0749f66f-6c98-4348-8da5-c68b0467bc4b)
 
-The right way to do it is to use an DNA Constant node and connect it to the DNA input on the object node. Select the face skeletal mesh on that object node.
+The right way to do it is to use an DNA Constant node and connect it to the DNA input on the object node. Select the Metahuman face skeletal mesh with the DNA that you want on that object node.
+
+![image](https://github.com/user-attachments/assets/6ae7882c-9129-40de-83e3-23d2902b4270)
