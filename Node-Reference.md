@@ -1,13 +1,6 @@
 
 ## Node Reference: List of Nodes
 
-#### Generic Nodes
-- [[ Switch | Node-Switch ]]
-- [[ Export Pin | Node-Export-Pin ]]
-- [[ Import Pin | Node-Import-Pin ]]
-- [[ Variation | Node-Variation ]]
-- [[ Table | Node-Table ]]
-
 #### Objects, Components and Mesh Sections
 - [[ Base Object | Node-Base-Object ]]
 - [[ Child Object | Node-Child-Object ]]
@@ -62,5 +55,10 @@
 - [[ Float Parameter | Node-Float-Parameter ]]
 - [[ Curve | Node-Curve ]]
 
-#### Enums
+#### Generic Nodes
 - [[ Enum Parameter | Node-Enum-Parameter ]]
+- [[ Switch | Node-Switch ]]
+- [[ Export Pin | Node-Export-Pin ]]
+- [[ Import Pin | Node-Import-Pin ]]
+- [[ Variation | Node-Variation ]]
+- [[ Table | Node-Table ]]
