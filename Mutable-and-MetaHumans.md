@@ -1,6 +1,6 @@
 # Why use Mutable with Metahuman assets?
 
-The Metahuman framework offers developers the creation and animation of highly realistic human characters. Its creator/editor is confined to a remote cloud computer and doesn't really offer in-game real-time customization or streamlined in-editor modification and iteration on characters. That's where Mutable can help, it can augment the Metahuman's framework functionality with its powerful customization features both in-editor and in-game. 
+The Metahuman framework offers developers the creation and animation of highly realistic human characters. Its creator/editor is confined to a remote cloud service and doesn't really offer in-game real-time customization or streamlined in-editor modification and iteration on characters. That's where Mutable can help, it can augment the Metahuman's framework functionality with its powerful customization features both in-editor and in-game. 
 
 # How to use them
 
