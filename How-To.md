@@ -1,5 +1,7 @@
 ## How to...
 
+Warning: Most of these "how-to"s are obsolete since 5.2 and need a refresh.
+
 - [[ Create a basic Customizable Object ]]
 - [[ Change the skin tone of a character ]]
 - [[ Create a texture-based bandage ]]
