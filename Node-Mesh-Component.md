@@ -17,7 +17,7 @@ Define multiple components
 
 ## Node Properties
 * **Component Name:** Unique name of the component. Gameplay code will reference this name.
-* **Reference Skeletal Mesh:**
+* **Reference Skeletal Mesh:** See Reference Skeletal Mesh section in https://github.com/anticto/Mutable-Documentation/wiki/Basic-Concepts
 * **Num LODs:** How many LODs will the USkeletalMesh have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
     * **Only manually created LODs:** Only connected LOD will appear in the resulting USkeletalMesh.
