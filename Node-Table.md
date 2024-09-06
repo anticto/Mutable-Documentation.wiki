@@ -9,23 +9,21 @@ Automatically exposes a new option parameter where each option is a row of a Dat
 Generate multiple variations of a garment with a single node since this node allows to change meshes, textures and materials with a single parameter.
 
 ## Node Properties
-<br>
-
-<img align=left width = 550 src="https://github.com/user-attachments/assets/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0">
+<img width = 550 src="https://github.com/user-attachments/assets/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0">
 
 ### Table Properties:
 
-**Parameter Name:** Name of the exposed parameter.
+* **Parameter Name:** Name of the exposed parameter.
 
-**Add None Option:** If checked, a new "None" option will be automatically added to the Parameter's options. A "None" option can be considered as a new Table row with all the asset columns empty.
+* **Add None Option:** If checked, a new "None" option will be automatically added to the Parameter's options. A "None" option can be considered as a new Table row with all the asset columns empty.
 
-**Table Gathering Mode:** Source where the node gathers the data.
-* **Data Table**: The data will be gathered from the provided Data Table asset.
-* **Struct + Asset Registry**: Users need to provide a Struct asset. On compilation time, the asset registry will search all Data Tables using the provided Struct asset as Row Structure. It acts as if all Data Table rows were merged into a single large Data Table.
+* **Table Gathering Mode:** Source where the node gathers the data.
+    * **Data Table**: The data will be gathered from the provided Data Table asset.
+    * **Struct + Asset Registry**: Users need to provide a Struct asset. On compilation time, the asset registry will search all Data Tables using the provided Struct asset as Row Structure. It acts as if all Data Table rows were merged into a single large Data Table.
 
-**Filter Paths:** If _Struct + Asset Registry_ is the method selected, users can specify where the asset registry can search the references of the struct. If there is no path specified, the asset registry will look through all the assets of the engine.
+* **Filter Paths:** If _Struct + Asset Registry_ is the method selected, users can specify where the asset registry can search the references of the struct. If there is no path specified, the asset registry will look through all the assets of the engine.
 
-**Default Row Name:** Determines the name of the row that will be used as the parameter's default value. If this value is not specified, the first row of the table will be selected as the default value. In case that a "None" option has been added automatically, it will be set as the first row of the table.
+* **Default Row Name:** Determines the name of the row that will be used as the parameter's default value. If this value is not specified, the first row of the table will be selected as the default value. In case that a "None" option has been added automatically, it will be set as the first row of the table.
 
 ### Compilation Restrictions:
 **Version Column:** If the CO has a **Version Bridge** asset specified, users can decide which rows of a Data Table will be compiled in the CO's compilation. As this asset can be any type of asset, with this node property, users can select which column of a Data Table will be used as the version of the rows.
