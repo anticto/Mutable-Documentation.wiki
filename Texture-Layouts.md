@@ -69,7 +69,7 @@ The following images show the resulting textures.
 
 # Use blocks for mesh removal
 
-Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]] modifier node.
+Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ Remove Mesh Blocks | Node-Remove-Mesh-Blocks ]] modifier node.
 
 In this extension of the previous example, a bigger and blue base is added to the yellow pillar. A part of the yellow pillar mesh will be overlapped by the new blue base, so this part will be removed.
 
