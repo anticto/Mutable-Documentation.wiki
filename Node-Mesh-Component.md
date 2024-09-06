@@ -20,8 +20,8 @@ Define multiple components
     * **Only manually created LODs:** Only connected LOD will appear in the resulting USkeletalMesh.
     * ** Automatic from mesh:** Automatically populates all LODs below this pin. It will automatically use consecutive LODs from connected Skeletal Mesh Nodes. Example:
     
-<img width="789" alt="image" src="https://github.com/user-attachments/assets/63426f36-c22a-4149-a65d-828942ea31f1">
-![image](https://github.com/user-attachments/assets/1449bc74-e85b-42f9-943d-fd60e4998d8f)
+    <img width="789" alt="image" src="https://github.com/user-attachments/assets/63426f36-c22a-4149-a65d-828942ea31f1">
+    <img width="812" alt="image" src="https://github.com/user-attachments/assets/88a31dd4-5971-40e2-a454-5d81a3f33550">
 
     * **Inherit from parent component:** Invalid. Only valid in Add To Mesh Component nodes.
 
