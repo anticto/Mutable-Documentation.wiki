@@ -92,7 +92,7 @@ Each Group has a Group Type which can be one of the followings:
 
 ## Components
 
-A CustomizableObject can generate several Actor Components used to represent a character. This is useful when a parameter may affect several components. These components are defined with Component Nodes.
+A CustomizableObject can generate several Actor Components used to represent a character. This is useful when a parameter affect several components at the same time, or when some components are optional depending on other parameter values. These components are defined with Component Nodes.
 
 ### Reference Skeletal Mesh
 
