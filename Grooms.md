@@ -10,7 +10,7 @@ This feature is currently experimental, so expect limitations, bugs, and future 
 ## Requirements
 To use grooms with Mutable you need to enable _Grooms Extensions For Mutable_ plugin in Project Settings. Once enabled, you will see a new pin appearing in existing Object nodes.
 
-<img width="466" alt="image" src="https://github.com/user-attachments/assets/0ff3f933-930c-46bd-99eb-ef85202a4be5">
+<img width="464" alt="image" src="https://github.com/user-attachments/assets/949e7969-f70a-4de6-a0ba-4d7839d1c54d">
 <img width="103" alt="image" src="https://github.com/user-attachments/assets/42974f3b-668e-4c43-8728-818c6b8413ff">
 
 ## Usage
