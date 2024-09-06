@@ -37,15 +37,19 @@ Generate multiple variations of assets with a single node.
 **Gather Tags:** If this option is checked and the data table contains a gameplay tags container, these tags will be added to the UI Metadata tags. This tags can be used to filter parameter options in the **Parameter Instance** tab.
 
 #### Animation Properties:
-**Mesh Column:**
-**Animation Blueprint Column:** Animation column that will be used for the mesh column selected previously
-**Animation Slot Column:** Integer column that will be used to select an Animation Slot from the Animation column selected previously.
-**Animation Tags Column:**
+**Mesh Column:** In this options, users can select a mesh column to edit its animation options.
+
+**Animation Blueprint Column:** Animation column that will be used for the mesh column selected previously.
+
+**Animation Slot Column:** Integer column that will be used to identify an Animation Slot for the Animation column selected previously.
+
+**Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
+> The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if users do not select a Mesh in the **Mesh Column** option.
 
 #### Layout Editor:
 **Mesh Section:** Mesh Section to edit in the layout editor
-**UV Channel:**
-**Layout Editor:** 
+**UV Channel:** UV channel from the mesh section to edit in the layout editor.
+**Layout Editor:** This widget allows to configurate the layout of the mesh section selected. You can find more information of how the layout editor works in the Texture Layout section.
 
 
 **Column:** .
