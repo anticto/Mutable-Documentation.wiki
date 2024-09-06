@@ -3,16 +3,16 @@
 
 
 ## Function
-Represents an Unreal's Skeletal Mesh Component.
+Represents a Skeletal Mesh Component. 
 
-Gameplay hierarchy:
-* **USkeletalMeshComponent**: Represented by this node. Referenced using a UCustomizableSkeletlaComponent or UCustomizableObjectInstanceUsage and the ComponentName
+Mutable vs UActor hierarchy:
+* **USkeletalMeshComponent**: Represented by this node.
     * **USkeletalMesh**: Mutable generated Skeletal Mesh.
         * **LOD**: Represented by a LOD pin.
             * **Section**: Represented by a Mesh Section node.
 
-## Use Cases
-Define multiple components
+Mutable will automatically populate existing USkeletalMeshComponent if they are tagged with a UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage. Example UActor BlueprintÑ
+<img width="292" alt="image" src="https://github.com/user-attachments/assets/27e21cd4-0135-46b2-b9e7-0afbb5a27f9a">
 
 
 ## Node Properties
