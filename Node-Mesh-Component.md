@@ -15,6 +15,8 @@ Mutable will automatically populate Skeletal Meshes in existing USkeletalMeshCom
 <img width="625" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a">
 
 ## Node Properties
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/6b136306-86b3-471c-a242-dacbbcb6b712">
+
 * **Component Name:** Unique name of the component. Gameplay code will reference this name.
 * **Reference Skeletal Mesh:** See [Reference Skeletal Mesh](Basic-Concepts#reference-skeletal-mesh) section.
 * **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.
