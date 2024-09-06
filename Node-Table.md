@@ -13,19 +13,49 @@ Generate multiple variations of assets with a single node.
 
 <img align=left width = 550 src="https://github.com/user-attachments/assets/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0">
 
+#### Table Properties:
+
 **Parameter Name:** Name of the parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Table:** Data Table asset that will be represented in the node.
+**Add None Option:** If this option is set to true, a "None" option will be added automatically to the Parameter's options. A "None" option could be considered as a new Table row with all the asset columns empty.
 
+**Table Gathering Mode:** Source where the node gather the data.
+* **Data Table**: The data will be gathered from a Data Table asset.
+* **Struct + Asset Registry**: The user needs to provide a Struct asset. On compilation time, the asset registry will search all Data Tables that were created from this struct. Then, a Composite Data Table will be generated from all these Data Tables. The Table Node will use the data from this Composite Data Table to generate the Parameter Options.
+
+**Filter Paths:** If **Struct + Asset Registry** is the method selected, the user can specify where the asset registry can search the references of the struct. If there is no path specified, the asset registry will look through all the assets of the engine.
+
+**Default Row Name:** Determines the name of the row that will be used as the parameter's default value. If this value is not specified, the first row of the table will be selected as the default value. In case that a "None" option has been added automatically, it will be set as the first row of the table.
+
+####Compilation Restrictions Category:
+**Version Column:** If the CO has a **Version Bridge** asset specified, the user can decide which rows of a Data Table will be compiled in the CO's compilation. As this asset can be any type of asset, with this node property, the user can select which column of a Data Table will be used as the version of the rows.
+**Disable Checked Rows:** Users can specify a bool column to determine if a row will be compiled or not. If this node option is set to true and there is a bool column in the Data Table, all rows with the bool value set to **True** will be discarded from the CO's compilation and will not appear as a Parameter Option.
+
+####UI Category:
+**Options UI Metadata Column:**
+**Options Thumbnail Column:**
 **Parameter UI Metadata:** Metadata associated to this texture parameter.
+**Gather Tags:**
 
-**Column:** Mesh column to edit in the layout editor.
+####Animation Properties Category:
+**Mesh Column:**
+**Animation Blueprint Column:** Animation column that will be used for the mesh column selected previously
+**Animation Slot Column:** Integer column that will be used to select an Animation Slot from the Animation column selected previously.
+**Animation Tags Column:**
+
+####Layout Editor Category:
+**Mesh Section:** Mesh Section to edit in the layout editor
+**UV Channel:**
+**Layout Editor:** 
+
+
+**Column:** .
 
 **Layout:** Layout of the mesh to edit in the layout editor.
 
-**Animation Column:** Animation column that will be used for the mesh column selected previously.
+**Animation Column:** .
 
-**Animation Slot:** Integer column that will be used to select an Animation Slot from the Animation column selected previously.
+**Animation Slot:** 
 
 **Add Block:** Creates a new block in the block editor.
 
