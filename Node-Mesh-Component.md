@@ -5,6 +5,7 @@
 ## Function
 Represents an Unreal's Skeletal Mesh Component.
 
+Gameplay hierarchy:
 * USkeletalMeshComponent (Represented by this node)
     * USkeletalMesh (Mutable generated Skeletal Mesh)
         * LOD (Represented by a LOD pin)
@@ -30,9 +31,9 @@ Example:
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/88a31dd4-5971-40e2-a454-5d81a3f33550">
 
 ## Input Pins
-* **LOD N:** Adds a Mesh Section to the specified LOD generated Skeletal Mesh.
+* **LOD N:** Adds a new Mesh Section to the specified LOD.
 
 
 ## Output Pins
-* **Component:**
+* **Component:** Output pin representing a component.
 
