@@ -14,7 +14,7 @@ To use grooms with Mutable you need to enable _Grooms Extensions For Mutable_ pl
 <img width="103" alt="image" src="https://github.com/user-attachments/assets/42974f3b-668e-4c43-8728-818c6b8413ff">
 
 ## Usage
-Grooms can be added to any Skeletal Mesh Component tagged by Mutable. Simply create a new Groom Constant node and specify which component do you want to attach it. Additionally, grooms can be conditionally activated using Object nodes.
+Grooms can be added to any Skeletal Mesh Component tagged by Mutable (see [Node Mesh Component](Node-Mesh-Component)). Simply create a new Groom Constant node and specify which component do you want to attach it. Additionally, grooms can be conditionally activated using Object nodes.
 
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/b61dda94-24c6-496a-a3e9-c14c5162a440">
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/bb9b151e-fde2-4cba-9c54-28b23fb90a32">
