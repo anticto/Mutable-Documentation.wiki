@@ -3,7 +3,7 @@
 
 
 ## Function
-Represents a Skeletal Mesh Component. 
+Represents a Skeletal Mesh Component with a Mutable generated Skeletal Mesh. 
 
 Mutable vs UActor hierarchy:
 * **USkeletalMeshComponent**: Represented by this node.
