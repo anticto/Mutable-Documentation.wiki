@@ -17,9 +17,9 @@ Mutable will automatically populate Skeletal Meshes in existing USkeletalMeshCom
 ## Node Properties
 * **Component Name:** Unique name of the component. Gameplay code will reference this name.
 * **Reference Skeletal Mesh:** See [Reference Skeletal Mesh](Basic-Concepts#reference-skeletal-mesh) section.
-* **Num LODs:** How many LODs Mutable's generated Skeletal Mesh will have. See Auto LOD Strategy below.
+* **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
-    * **Only manually created LODs:** Only LOD with connections will appear in the resulting USkeletalMesh.
+    * **Only manually created LODs:** Only LOD with connections will appear in the generated Skeletal.
     * **Automatic from mesh:** Automatically populates lower resolution LODs. See Automatic from mesh section.
     * **Inherit from parent component:** Invalid. Only valid in Add To Mesh Component nodes.
     
