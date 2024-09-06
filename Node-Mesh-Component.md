@@ -18,7 +18,7 @@ Define multiple components
 * **Num LODs:** How many LODs will the USkeletalMesh have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
     * **Only manually created LODs:** Only connected LOD will appear in the resulting USkeletalMesh.
-    * ** Automatic from mesh:** Automatically populates all LODs below this pin. See Automatic from mesh section.
+    * **Automatic from mesh:** Automatically populates all LODs below this pin. See Automatic from mesh section.
     * **Inherit from parent component:** Invalid. Only valid in Add To Mesh Component nodes.
     
 ### Automatic from mesh
