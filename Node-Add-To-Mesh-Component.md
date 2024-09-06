@@ -20,4 +20,4 @@ Adds additional Mesh Sections to an already existing Mesh Component node.
 * **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
 
 ## Output Pins
-* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Object nodes.
+* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Group nodes.
