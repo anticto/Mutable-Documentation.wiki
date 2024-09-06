@@ -1,4 +1,4 @@
-<span style="color:yellow">**EXPERIMENTAL NODE**</span>
+<span style="color:yellow">*EXPERIMENTAL NODE*</span>
 
 <img width="170" alt="image" src="https://github.com/user-attachments/assets/6a9141da-6dbb-40ab-84a6-af13b1371d67">
 <img width="257" alt="image" src="https://github.com/user-attachments/assets/a3a30c37-1040-4f57-b769-efbff1b02a6f">
