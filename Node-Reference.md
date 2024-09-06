@@ -7,7 +7,7 @@
 - [[ Object Group | Node-Object-Group ]]
 - [[ Mesh Component | Node-Mesh-Component ]]
 - [[ Add To Mesh Component | Node-Add-to-Mesh-Component ]]
-- [[ Passthrough Mesh Component | Node-PassthroughMesh-Component ]]
+- [[ Passthrough Mesh Component | Node-Passthrough-Mesh-Component ]]
 - [[ Mesh Section | Node-Mesh-Section ]]
 - [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 
