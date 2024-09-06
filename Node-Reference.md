@@ -60,7 +60,8 @@
 #### Floats
 - [[ Float Constant | Node-Float-Constant ]]
 - [[ Float Parameter | Node-Float-Parameter ]]
-- [[ Curve | Node-Curve ]]
+- [[ Float from Curve | Node-Curve ]]
+- [[ Float Arithmetic Operations | Node-Float-Arithmetic ]]
 
 #### Generic Nodes
 - [[ Enum Parameter | Node-Enum-Parameter ]]
