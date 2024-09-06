@@ -15,6 +15,7 @@ To use groom first you must to enable _Grooms Extensions For Mutable_ plugin in 
 * Mutable generated Skeletal Mesh must have the same number of LODs as the Source Skeletal Mesh in the Binding Asset.
 
 ## Usage
+Grooms can be added to any Skeletal Mesh Component tagged by Mutable. Simply create a new Groom Constant node and specify which component do you wan to attach it to. Additionally, grooms can be conditionally activated using Object nodes.
 
 <img width="890" alt="image" src="https://github.com/user-attachments/assets/b61dda94-24c6-496a-a3e9-c14c5162a440">
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/bb9b151e-fde2-4cba-9c54-28b23fb90a32">
