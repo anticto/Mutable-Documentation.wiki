@@ -4,7 +4,7 @@ Mutable data is packaged like any other asset when packaging projects.
 
 At runtime, Mutable does not use the source graph of the Customizable Objects. Instead, it converts this graph into a more efficient representation and removes it from the asset, like Blueprints or Materials.
 
-Most of the meshes and textures in the source graph are processed and stored in Mutable's internal format. These processed resources are packed in .pak/.ucas/.utoc containers. Source assets converted to Mutable will not be included in builds unless referenced externally. 
+Most of the meshes and textures in the source graph are processed and stored in Mutable's internal format. These processed resources are packed in .pak/.ucas containers. Source assets converted to Mutable will not be included in builds unless referenced externally. 
 
 Assets not processed will be included in the package as standard Unreal assets.
 Here is a list of the assets that may be included in builds.
