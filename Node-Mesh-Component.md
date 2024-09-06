@@ -11,7 +11,7 @@ Mutable vs UActor hierarchy:
         * **LOD**: Represented by a LOD pin.
             * **Section**: Represented by a Mesh Section node.
 
-Mutable will automatically populate existing USkeletalMeshComponent if they are tagged with a UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage. Example UActor Blueprint:
+Mutable will automatically populate existing USkeletalMeshComponent if they are tagged with a UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage. UActor Blueprint example:
 <img width="625" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a">
 
 ## Node Properties
