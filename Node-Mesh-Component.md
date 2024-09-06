@@ -31,7 +31,7 @@ Starting at the connected LOD, automatically generate lower resolution LODs usin
 
 
 ## Input Pins
-* **LOD _n_:** Adds all connected Mesh Sections to the component _n_ LOD.
+* **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
 
 ## Output Pins
 * **Component:** Output pin representing a Skeletal Mesh Component with a Mutable generated Skeletal Mesh.
