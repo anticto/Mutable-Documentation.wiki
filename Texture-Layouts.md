@@ -1,6 +1,4 @@
-As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of usage with the [[Mesh Layout | Node-Mesh-Layout]] node.
-
-(NOTE) The resulting Customizable Object of this example can be found in the [[ Legacy Village Sample | Legacy-Sample-Projects#village-demo ]] in //Content/HowTo/TextureLayout// named "TextureLayout_Object"
+As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of what it can do.
 
 # Texture and Mesh Section merge
 
@@ -20,17 +18,15 @@ All these skeletal meshes share the same material with only a texture parameter 
 
 ## Object Structure
 
-The node graph of this example consist of a Base Object with a Child Object. The Child Object uses Extend Mesh Section modifier to add a mesh fragment with its texture to the base mesh.
+The node graph of this example consist of a Base Object with a Child Object. The Child Object uses an Extend Mesh Section modifier to add a mesh fragment with its texture to the base mesh.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/22814442-ad57-4638-be03-f2a54d5c0df2)
 
 > This is how the Node Graph looks like.
 
-## The Mesh Layout blocks
+## The UV layout settings
 
-The [[ Mesh Layout | Node-Mesh-Layout ]] node must be connected to the left connections in a Skeletal Mesh node, in the material that is going to be separated or set in blocks.
-
-In its properties tab, the node allows to set a grid resolution in which to create the blocks. The resolution of the base mesh's Mesh Layout will establish the resolution of all the child meshes of the same Customizable Object hierarchy.
+In the properties tab of the the [[ Skeletal Mesh Node | Node-Skeletal-Mesh ]], it allows to set a grid resolution in which to create the blocks. The resolution of the base mesh's Mesh Layout will establish the resolution of all the child meshes of the same Customizable Object hierarchy.
 
 In this example, the base mesh has a resolution of 2x2 and is organized in two blocks. These two blocks were strategically set as the mesh inside one of them will be entirely removed in a future customization.
 
@@ -46,11 +42,11 @@ The following image shows the resulting UV layout if no Child Object is active.
 
 ## Texture Merge
 
-The Child Object only extends the material of its parent. This means that its mesh is added to the base mesh and its texture is added to the base texture. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
+The Extend Mesh modifier extends the mesh sections it is applied to, based on its tags (see [[ Tags and Modifiers || Tags-and-modifiers ]]). This means that its mesh is added to the modified mesh section and its textures are added to the modified section's textures. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c299570e-ac7d-4337-b99e-e8a9055e2598)
 
-> In this case, the original texture of this child mesh is 256x256, but as it is set in a 1x1 block, it will be resized to 128x128 when merged with the base object texture. If the texture was already 128x128 no resizing would be applied.
+> In this case, the original texture of this child mesh is 256x256, but as it is set in a 1x1 block, it will be resized to 128x128 when merged with the modified object texture. If the texture was already 128x128 no resizing would be applied.
 
 (IMPORTANT) Texture size and block resolution must be planned when creating asset's UV layouts in order to have the most optimized and desired quality and appearance.
 
@@ -59,8 +55,6 @@ The following image shows the resulting UV layout with this Child Object active.
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ea3a5f9b-f9cb-4195-9331-01ae7eb69ad5)
 
 > The 1x1 block has been added to the empty spot.
-
-(WARNING) When the number and size of blocks increases (as in the "Bandit_forRPG" character example) Mutable handles the distribution of the resulting merged blocks.
 
 ## Resulting Textures
 
