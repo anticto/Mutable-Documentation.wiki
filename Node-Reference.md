@@ -8,7 +8,6 @@
 - [[ Mesh Component | Node-Mesh-Component ]]
 - [[ Add to Mesh Component | Node-Add-to-Mesh-Component ]]
 - [[ Passthrough Mesh Component | Node-PassthroughMesh-Component ]]
-- [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 - [[ Mesh Section | Node-Mesh-Section ]]
 - [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 
