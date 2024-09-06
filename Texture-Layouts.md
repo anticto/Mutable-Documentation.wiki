@@ -22,7 +22,6 @@ The node graph of this example consist of a Base Object with a Child Object. The
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/22814442-ad57-4638-be03-f2a54d5c0df2)
 
-> This is how the Node Graph looks like.
 
 ## The UV layout settings
 
@@ -70,7 +69,7 @@ The following images show the resulting textures.
 
 # Use blocks for mesh removal
 
-Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]] node.
+Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [[ Remove Mesh Blocks | Remove-Mesh-Blocks ]] modifier node.
 
 In this extension of the previous example, a bigger and blue base is added to the yellow pillar. A part of the yellow pillar mesh will be overlapped by the new blue base, so this part will be removed.
 
@@ -86,17 +85,16 @@ A second Child Object has been added to the example. This child has the same str
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/d3bf4429-29a7-4796-802d-718d5fbc4e33)
 
-> This is how the Node Graph looks like.
 
 ## How it works
 
-In this case, the child mesh has a Mesh Layout with a resolution of 2x2 and only a 1x2 block.
+In this case, the child mesh has a UV layout grid with a resolution of 2x2 with only a 1x2 block.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6fe2a301-bb3c-4c94-84cf-a6da87e3751d)
 
 > One of the two blocks of this child will be placed in the empty space of the base layout and the other will replace the removed mesh of the base mesh.
 
-In addition to the Mesh Layout node, this Child Object has a Remove Mesh Blocks modifier node that refers to the Base Object mesh section. When this is set in the Node Properties tab, the blocks of the base mesh are displayed and they can be selected. The Remove Mesh Blocks node will remove any mesh that is inside a selected block.
+In addition to the Mesh Layout node, this Child Object has a Remove Mesh Blocks modifier node that affects the Base Object mesh section. When the right tags are set in the Node Properties tab, the UV layout of the modified mesh is displayed and UV layout blocks can be added. The Remove Mesh Blocks node will remove any mesh that is inside any of these blocks.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/1976b65b-4968-47cd-984d-8779aa111481)
 
