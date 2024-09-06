@@ -16,4 +16,4 @@ Similar to [Mesh Component node](Node-Mesh-Component), represents a Skeletal Mes
 * **LOD _n_ - Section _k_ - ... :** Replace Section Material with the connected Mesh Section node Material.
 
 ## Output Pins
-* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Object nodes.
+* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Group nodes.
