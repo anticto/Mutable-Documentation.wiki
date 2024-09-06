@@ -12,6 +12,7 @@ Mutable represents the following engine concepts with graph nodes:
             * **Section**: Represented by a Mesh Section node.
 
 Mutable will automatically populate Skeletal Meshes in existing Skeletal Mesh Components if they are tagged with a _UCustomizableSkeletalComponent_ or a _UCustomizableObjectInstanceUsage_. Here you can see an example UActor Blueprint configuration:
+
 <img width="625" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a">
 
 ## Node Properties
