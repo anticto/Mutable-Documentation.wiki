@@ -3,7 +3,7 @@
 </p align="left">
 
 ## Function
-This node creates a new parameter where each option is a row of the provided Data Table.
+Exposes a new option parameter where each option is a row of a Data Table.
 
 ## Use Cases
 Generate multiple variations of assets with a single node.
