@@ -6,7 +6,7 @@
 Exposes a new option parameter where each option is a row of a Data Table.
 
 ## Use Cases
-Generate multiple variations of assets with a single node.
+Generate multiple variations of a garment with a single node since this node allows to change meshes, textures and materials with a single parameter.
 
 ## Node Properties
 <br>
