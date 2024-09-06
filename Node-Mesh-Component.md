@@ -33,6 +33,7 @@ This Auto LOD Strategy automatically generates lower resolution LODs using those
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6197912e-3a0f-4870-9ddd-33e0dbe7a550">
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/2430b4e1-564a-40fb-8f0e-a2e6a5b48fd4">
 
+Notice that Skeletal Mesh LODs 0-3 are not used due to being higher res than the initially connected LOD. Also Mesh Component LOD 4 is not automatically connected since there are no more Skeletal Mesh LODs.
 
 ## Input Pins
 * **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
