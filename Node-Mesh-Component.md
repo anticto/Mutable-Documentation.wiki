@@ -1,4 +1,6 @@
-![image]()
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/85b32371-cc5d-4de6-8726-f1e273c9e5ce">
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/8298897e-81b8-410b-98fa-90b669b76e35">
+
 
 ## Function
 Represents an Unreal's Skeletal Mesh Component.
