@@ -1,6 +1,6 @@
-<p align="center">
-<img width = 450 src="https://github.com/anticto/Mutable-Documentation/assets/69459179/0b4cf2b1-5860-4917-9b34-56a6fb0626b3">
-</p align="center">
+<p align="left">
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1">
+</p align="left">
 
 ## Function
 Generates a pin for each column of the selected Data Table asset. Each row of the table represents a variation of the asset.
@@ -38,17 +38,39 @@ Generate multiple variations of assets with a single node.
 **Block Editor:** Click and drag the yellow squares to move a block around. Click and drag the small purple dot at the lower right corner to change the size of that block. The UV layout that is overlayed in the block editor comes from the skeletal mesh that this layout node is connected to.
 
 <br>
+<br>
+<br>
+<br>
+<br>
 
 ## Output Pins
 This node will generate an output pin for each column of the Data Table asset selected on the node properties. The name of the pin will be the name of the column ("column name" + "information" for meshes).
 
-### Supported variable types:
-* Skeletal & Static Meshes as Soft Object Pointers. The node generates one pin for each material slot in the mesh for each LOD in which it is active.
-* Material Instances as Soft Object Pointers.
-* Textures as Soft Object Pointers.
-* Anim Instances as Soft Class Pointers . The node won't generate a pin for this type of variable as it has to be managed from the node properties tab.
-* Integers. The node won't generate a pin for this type of variable as it has to be managed from the node properties tab.
-* Floats.
-* Linear Colors.
+## Supported variable types:
+<img align="right" height="600" alt="image" src="https://github.com/user-attachments/assets/389c0765-297d-4d70-ac99-7ad42f9dda29">
 
-> [[Tutorial|Use-Data-Tables-with-Table-Nodes]]
+### Assets that Generate Pins:
+* Soft Object References:
+  * Meshes: **USkeletalMesh** and **UStaticMesh**.
+  >The node will generate a pin for each LOD and for each material section
+  * Textures: **UTexture**, **UTexture2D** and **UTexture2DArray**
+  * Material: **UMaterialInstance**.
+  * Animation: **UPoseAsset**
+* Structures:
+  * Colours: **FLinearColor**
+* Numbers:
+  * Scalars: **Float**
+
+### Assets that do not Generate Pins:
+* Soft Class References:
+  * Animation: **UAnimInstance**
+* Structures:
+  * Tags: **FGameplayTagContainer**.
+* Mutable: **FMutableParamUIMetadata**.
+* Numbers:
+  * Integers: **Int**
+* Bool
+
+<br>
+
+## Table Node [["How to"|Use-Data-Tables-with-Table-Nodes]].
