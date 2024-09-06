@@ -11,7 +11,7 @@ To use groom first you must to enable _Grooms Extensions For Mutable_ plugin in 
 <img width="103" alt="image" src="https://github.com/user-attachments/assets/42974f3b-668e-4c43-8728-818c6b8413ff">
 
 ## Current Limitations
-* No real-time groom binding supported. This means that Modifiers nodes can be applied to meshes where grooms are bound.
+* Modifiers nodes can not be applied to Mesh Sections where grooms are bound to.
 * Mutable generated Skeletal Mesh must have the same number of LODs as the Source Skeletal Mesh in the Binding Asset.
 
 ## Usage
