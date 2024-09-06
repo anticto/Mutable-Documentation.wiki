@@ -96,7 +96,7 @@ A CustomizableObject can generate several Actor Components used to represent a c
 
 ### Reference Skeletal Mesh
 
-Each CustomizableObject component have a property called **Reference Skeletal Mesh**. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
+Most CustomizableObject components have a property called **Reference Skeletal Mesh**. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
 
 * All the SkeletalMeshes generated for this component in CustomizableObject instances will use the Reference Skeletal Mesh properties for everything that Mutable doesn't create or modify. This includes data like LOD distances, Physics properties, Bounding Volumes, Skeleton, etc.
 * While a CustomizableObject instance is being created for the first time, and in some situation with lots of objects this may require some seconds, the Reference Skeletal Mesh is used for each Actor Commponent. This works as a better solution than the alternative of not showing anything, although this can be disabled with the function "SetReplaceDiscardedWithReferenceMeshEnabled" from the class CustomizableObjectSystem ([[See the C++ section on how to call the CustomizableObjectSystem|Using-Mutable-From-Code]]).
@@ -121,11 +121,11 @@ This is useful for editor data, but it has nothing to do with data streaming in 
 
 Mutable has several features to handle object interactions. The most basic one is the Object Groups, which create instance parameters that select only one child object from a set, so it is not possible to add more than one of them. An example of this is a group for character hats, that will let you select one hat or none, but never two hats. 
 
-Additionally, Mutable has a system to create different variations of an object based on what other objects are added to an instance. For example, you may have a character with several hair styles, and optionally hats. You may want to create variations for some of the hairstyles to be used when a type of hat is also present in the character.  You can use the Mesh Section Variations for this.
+Additionally, Mutable has a system to create different variations of an object based on what other objects are added to an instance. For example, you may have a character with several hair styles, and optionally hats. You may want to create variations for some of the hairstyles to be used when a type of hat is also present in the character. You can use the Mesh Section Variations and other Variation nodes for this.
 
-Another example of object interaction is the selective removal of mesh fragments. This can be seen in the section [[ Remove unseen mesh parts | Remove-unseen-body-parts ]].
+Another example of object interaction is the selective removal of mesh fragments of one object using modifiers that exist in another object.
 
-These two types of object interactions use the Tag system. You can define your own Tags and they are enabled when an object is active in an instance. The Mesh Section Node is the place where you can add the tags which are just text labels. Then, there are several nodes that will act differently based on what tags are enabled in a particular instance, like the Mesh Section Variation Node, or the Clip Mesh With Mesh Node.
+These two types of object interactions use the Tag system. You can define your own Tags and they are enabled when an object is active in an instance. The Mesh Section Node is the place where you can add the tags which are just text labels. Then, there are several nodes that will act differently based on what tags are enabled in a particular instance, like the Mesh Section Variation node, or the Clip Mesh With Mesh Modifier node.
 
 
 # Texture Layouts
