@@ -11,7 +11,7 @@ Similar to [Mesh Component node](Node-Mesh-Component), represents a Skeletal Mes
 * **Mesh:** Mesh to populate the Skeletal Mesh Component.
 
 ## Input Pins
-* **LOD _n_ - Section _k_ - ...:** Replace Section's _k_ Material with the Material from connected Mesh Section.
+* **LOD _n_ - Section _k_ - ... :** Replace Section's _k_ Material with the Material from connected Mesh Section.
 
 ## Output Pins
 * **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Object nodes.
