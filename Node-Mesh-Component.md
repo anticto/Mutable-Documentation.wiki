@@ -5,7 +5,7 @@
 ## Function
 Represents a Skeletal Mesh Component with a Mutable generated Skeletal Mesh. 
 
-Mutable vs UActor hierarchy:
+Mutable graph vs gameplay hierarchy:
 * **USkeletalMeshComponent**: Represented by this node.
     * **USkeletalMesh**: Mutable generated Skeletal Mesh.
         * **LOD**: Represented by a LOD pin.
