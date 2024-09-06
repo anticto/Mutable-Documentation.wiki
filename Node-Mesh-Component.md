@@ -28,15 +28,15 @@ Mutable will automatically populate Skeletal Meshes in existing Skeletal Mesh Co
 * **Bones To Remove:** Per LOD, remove bones. It transfer the removed bones weights to their parent bone.
 
 ### Automatic from mesh
-Starting at the connected LOD, automatically generate lower resolution LODs using those found in the connected Skeletal Mesh nodes. Example:
+This Auto LOD Strategy automatically generates lower resolution LODs using those found in the connected Skeletal Mesh nodes. Here is an example of what would be equivalent to:
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/6197912e-3a0f-4870-9ddd-33e0dbe7a550">
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/2430b4e1-564a-40fb-8f0e-a2e6a5b48fd4">
 
 
 ## Input Pins
-* **LOD _n_:** Add all connected Mesh Sections to the component's _n_ LOD.
+* **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
 
 ## Output Pins
-* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Object nodes.
+* **Component:** If connected, activates this node. The activation can be conditionally using Switch, Variation, and Object nodes.
 
