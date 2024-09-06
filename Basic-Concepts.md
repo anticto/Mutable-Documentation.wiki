@@ -102,9 +102,6 @@ Mesh Component nodes have a property called **Reference Skeletal Mesh**. This is
 
 For this reason, projects usually use a simple or generic SkeletalMesh as ReferenceSkeletalMesh. One good option is to replace the Reference Skeletal Mesh with a Baked Skeletal Mesh generated in the editor, with the desired //generic// appearance. See [[ this section | Baking-Instances]] for more information.
 
-![image](https://user-images.githubusercontent.com/7405808/226858702-93039e7b-cd10-4b02-9f36-c0f5fb458598.png)
-
-
 ## Multiple Assets
 
 A big CustomizableObject can be split into several assets. This is very important when multiple users work in the same data and also for version control. There are 2 features to assist with this:
