@@ -50,4 +50,4 @@ The Embedded Data Limit setting in the compilation options sets the embedded dat
 # Customizable Object Instance Assets
 
 Instances are also packed into the build, but their size is usually negligible since they only contain parameter values.
-These values are stored in a portable way to support adding, removing, and changing parameters to the source graph of the Customizable Object. At runtime, the parameters and values will be validated and updated. See the section for [Storage and Replication](https://github.com/anticto/Mutable-Documentation/wiki/Storage-And-Replication) for details.
+These values are stored in a portable way to support adding, removing, and changing parameters in the source graph of the Customizable Object. At runtime, the parameters and values will be validated and updated. See the section for [Storage and Replication](https://github.com/anticto/Mutable-Documentation/wiki/Storage-And-Replication) for details.
