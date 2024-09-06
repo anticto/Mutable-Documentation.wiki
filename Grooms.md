@@ -5,7 +5,7 @@
 Unreal Engine Grooms are not directly supported in Mutable yet. In some workflows where instances are baked in the editor it is possible to apply grooms, the same way they are applied to normal skeletal meshes, but there is no in-game support yet.
 
 ## Requirements
-To use groom first you must to enable _Grooms Extensions For Mutable_ plugin in Project Settings. Keep in mind that this plugin is currently experimental, so expect bugs and future API breakage. Once enabled, you will see a new pin appearing in existing Object nodes.
+To use grooms first you must enable _Grooms Extensions For Mutable_ plugin in Project Settings. Keep in mind that this plugin is currently experimental, so expect bugs and future API breakage. Once enabled, you will see a new pin appearing in existing Object nodes.
 
 <img width="466" alt="image" src="https://github.com/user-attachments/assets/0ff3f933-930c-46bd-99eb-ef85202a4be5">
 <img width="103" alt="image" src="https://github.com/user-attachments/assets/42974f3b-668e-4c43-8728-818c6b8413ff">
