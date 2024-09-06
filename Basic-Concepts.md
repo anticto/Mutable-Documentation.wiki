@@ -20,7 +20,6 @@ A Customizable Object will define several parameters. The parameters are what th
 * Color parameters: they represent a color with alpha channel, in essence a vector of four numeric decimals, ranging between 0.0 and 1.0. These are created by the [[ Color Parameter | Node-Color-Parameter ]].
 * Projector parameters: they represent a projector with a position that will be modified at runtime. They are created with the [[ Projector Parameter | Node-Projector-Parameter ]].
 
-{anchor #customizable-object-instance}
 ## Customizable Object Instance
 This is a new type of asset added to Unreal Engine. It represents an instance of a CustomizableObject: a set of parameter values to apply to a CustomizableObject in order to obtain a "customized" object. For instance, if you have a CustomizableObject for Bandits, each unique bandit you want to create from it will be a CustomizableObjectInstance.
 
@@ -106,7 +105,6 @@ For this reason, projects usually use a simple or generic SkeletalMesh as Refere
 ![image](https://user-images.githubusercontent.com/7405808/226858702-93039e7b-cd10-4b02-9f36-c0f5fb458598.png)
 
 
-{anchor #multiple-assets}
 ## Multiple Assets
 
 A big CustomizableObject can be split into several assets. This is very important when multiple users work in the same data and also for version control. There are 2 features to assist with this:
