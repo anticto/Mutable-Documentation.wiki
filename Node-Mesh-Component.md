@@ -39,5 +39,5 @@ Notice that Skeletal Mesh LODs 0-3 are not used due to being higher resolution t
 * **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
 
 ## Output Pins
-* **Component:** If connected, activates this node. The activation can be conditionally using Switch, Variation, and Object nodes.
+* **Component:** If connected, activates this node. The activation can be conditionally using Switch, Variation, and Group nodes.
 
