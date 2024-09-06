@@ -3,7 +3,7 @@
 </p align="left">
 
 ## Function
-Generates a pin for each column of the selected Data Table asset. Each row of the table represents a variation of the asset.
+This node creates a new parameter where each option is a row of the provided Data Table.
 
 ## Use Cases
 Generate multiple variations of assets with a single node.
@@ -66,6 +66,7 @@ This node will generate an output pin for each column of the Data Table asset se
 <img align="right" height="600" alt="image" src="https://github.com/user-attachments/assets/389c0765-297d-4d70-ac99-7ad42f9dda29">
 
 ### Assets that Generate Pins:
+A pin will be generated for each column of the provided Data Table.
 * Soft Object References:
   * Meshes: **USkeletalMesh** and **UStaticMesh**.
   >The node will generate a pin for each LOD and for each material section
