@@ -110,12 +110,6 @@ The following image shows the resulting texture when the second Child Object is 
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/637a7ae9-84b9-450a-8350-354858e941be)
 
-# Use blocks as masks
-
-Several nodes in Mutable allow to select some parts of the mesh by selecting the needed blocks.
-
-[[ Edit Mesh Section| Node-Edit-Mesh-Section]] node and [[ Texture Project | Node-Texture-Project ]] node allows the selection of the parent's mesh section UV blocks. The selected blocks will be affected by the operation. Unselected blocks won't.
-
 # Example with a complex block structure
 
 The following images show the block structure of the Customizable Object example character "Bandit_forRPG".
