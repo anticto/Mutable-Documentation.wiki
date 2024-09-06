@@ -18,6 +18,7 @@
 - [[ Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition ]]
 - [[ Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application ]]
 - [[ Mesh Reshape | Node-Mesh-Reshape ]]
+- [[ Pose Mesh | Node-Pose-Mesh ]]
 
 #### Modifiers
 - [[ Edit Mesh Section | Node-Edit-Mesh-Section ]]
