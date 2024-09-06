@@ -129,15 +129,16 @@ These two types of object interactions use the Tag system. You can define your o
 
 
 # Texture Layouts
-{anchor #texture-layout-concept}
 
 Mutable can merge meshes and mesh sections from several objects into a single mesh. It can also remove mesh fragments from existing meshes. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ texture layout | Node-Mesh-Layout]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
 
 (WARNING) Several usage examples of this can be found in the [[ Texture Layout | Texture-Layouts ]] page in the [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference) section.
 
+
 # States
 
 States are a feature of Mutable which allow to optimize the instances updates. Object state optimization is optional, and means that you can have several "states" in your character, and each state is optimized for the changing of some customization parts and not others. Ex: One state can be optimized for face changes, another state for body changes, another state for tattoos and another for only the things that can change during gameplay. Using states means that the character update time can be much faster when only changing the parameters that are optimized in the state that is selected for the character. A State represents a specific use case in the game (like in-game, cloth customization, facial customization, etc.) and can be configured with a set of parameters that Mutable is going to have ready for modification. See the [[ States | States ]] page for more information.
+
 
 # Streaming
 
