@@ -13,10 +13,10 @@ Define multiple components
 
 
 ## Node Properties
-**Component Name:** Unique name of the component. Gameplay code will reference this name.
-**Reference Skeletal Mesh:**
-**Num LODs:** How many LODs will the USkeletalMesh have. See Auto LOD Strategy below.
-**Auto LOD Strategy:**
+* **Component Name:** Unique name of the component. Gameplay code will reference this name.
+* **Reference Skeletal Mesh:**
+* **Num LODs:** How many LODs will the USkeletalMesh have. See Auto LOD Strategy below.
+* **Auto LOD Strategy:**
     * **Only manually created LODs:** Only connected LOD will appear in the resulting USkeletalMesh.
     * ** Automatic from mesh:** Automatically populates all LODs below this pin. It will automatically use consecutive LODs from connected Skeletal Mesh Nodes. Example:
     
