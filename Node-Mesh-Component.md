@@ -9,7 +9,7 @@ Gameplay hierarchy:
 * **USkeletalMeshComponent**: Represented by this node.
     * **USkeletalMesh**: Mutable generated Skeletal Mesh.
         * **LOD**: Represented by a LOD pin.
-            * **Section**: Represented by Mesh Section node.
+            * **Section**: Represented by a Mesh Section node.
 
 ## Use Cases
 Define multiple components
@@ -17,23 +17,22 @@ Define multiple components
 
 ## Node Properties
 * **Component Name:** Unique name of the component. Gameplay code will reference this name.
-* **Reference Skeletal Mesh:** See [Reference Skeletal Mesh section](Basic-Concepts#reference-skeletal-mesh).
-* **Num LODs:** How many LODs will the USkeletalMesh have. See Auto LOD Strategy below.
+* **Reference Skeletal Mesh:** See [Reference Skeletal Mesh](Basic-Concepts#reference-skeletal-mesh) section.
+* **Num LODs:** How many LODs the USkeletalMesh will have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
-    * **Only manually created LODs:** Only connected LOD will appear in the resulting USkeletalMesh.
-    * **Automatic from mesh:** Automatically populates all LODs below this pin. See Automatic from mesh section.
+    * **Only manually created LODs:** Only LOD with connections will appear in the resulting USkeletalMesh.
+    * **Automatic from mesh:** Automatically populates lower resolution LODs. See Automatic from mesh section.
     * **Inherit from parent component:** Invalid. Only valid in Add To Mesh Component nodes.
     
 ### Automatic from mesh
-Example:
+Starting at the connected LOD, automatically generate lower resolution LODs using those found in the connected Skeletal Mesh nodes. Example:
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/63426f36-c22a-4149-a65d-828942ea31f1">
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/88a31dd4-5971-40e2-a454-5d81a3f33550">
+<img width="790" alt="image" src="https://github.com/user-attachments/assets/6197912e-3a0f-4870-9ddd-33e0dbe7a550">
+<img width="790" alt="image" src="https://github.com/user-attachments/assets/2430b4e1-564a-40fb-8f0e-a2e6a5b48fd4">
+
 
 ## Input Pins
-* **LOD N:** Adds a new Mesh Section to the specified LOD.
-
+* **LOD N:** Adds new Mesh Sections to the specified LOD.
 
 ## Output Pins
-* **Component:** Output pin representing a component.
-
+* **Component:** Output pin representing a Skeletal Mesh Component with a Mutable generated Skeletal Mesh.
