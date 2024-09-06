@@ -33,4 +33,4 @@ It can be used in Group Projector nodes to project textures in a specific pose. 
 
 ## Output Pins
 
-**Mesh:** Mesh with the pose applied.
+**Mesh:** Mesh with the applied pose.
