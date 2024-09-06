@@ -95,7 +95,7 @@ A CustomizableObject can generate several Actor Components used to represent a c
 
 ### Reference Skeletal Mesh
 
-Most Mesh Component nodes have a property called **Reference Skeletal Mesh**. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
+Mesh Component nodes have a property called **Reference Skeletal Mesh**. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
 
 * All the SkeletalMeshes generated for this component in CustomizableObject instances will use the Reference Skeletal Mesh properties for everything that Mutable doesn't create or modify. This includes data like LOD distances, Physics properties, Bounding Volumes, Skeleton, etc.
 * While a CustomizableObject instance is being created for the first time, and in some situation with lots of objects this may require some seconds, the Reference Skeletal Mesh is used for each Actor Commponent. This works as a better solution than the alternative of not showing anything, although this can be disabled with the function "SetReplaceDiscardedWithReferenceMeshEnabled" from the class CustomizableObjectSystem ([[See the C++ section on how to call the CustomizableObjectSystem|Using-Mutable-From-Code]]).
