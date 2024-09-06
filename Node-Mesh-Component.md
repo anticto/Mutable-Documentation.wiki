@@ -6,7 +6,7 @@
 Represents an Unreal's Skeletal Mesh Component.
 
 Gameplay hierarchy:
-* **USkeletalMeshComponent**: Represented by this node.
+* **USkeletalMeshComponent**: Represented by this node. Referenced using a UCustomizableSkeletlaComponent or UCustomizableObjectInstanceUsage and the ComponentName
     * **USkeletalMesh**: Mutable generated Skeletal Mesh.
         * **LOD**: Represented by a LOD pin.
             * **Section**: Represented by a Mesh Section node.
