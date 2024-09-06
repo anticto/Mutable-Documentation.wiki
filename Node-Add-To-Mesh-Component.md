@@ -7,6 +7,8 @@ Adds additional Mesh Sections to an already existing Mesh Component node.
 <img width="608" alt="image" src="https://github.com/user-attachments/assets/761f4fa3-6535-41b1-8b8a-a3a82d0a50d6">
 
 ## Node Properties
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/516bf6bd-a6a7-4c52-8ae3-310b7afbd8a9">
+
 * **Parent Component Name:** Name of the parent Mesh Component.
 * **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
