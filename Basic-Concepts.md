@@ -59,16 +59,6 @@ This is the editor used to view and modify CustomizableObjectInstances. It has o
 
 ![image](https://user-images.githubusercontent.com/7405808/226858658-c46c2dec-9431-493a-bef1-36483281820b.png)
 
-# Reference Skeletal Mesh
-
-All CustomizableObjects have a property called **Reference Skeletal Mesh**. This property is defined in the **Object Properties** panel of the root CustomizableObject asset. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
-
-* All the SkeletalMeshes generated for this CustomizableObject instances will use the Reference Skeletal Mesh properties for everything that Mutable doesn't create or modify. This includes data like LOD distances, Physics properties, Bounding Volumes, Skeleton, etc.
-* While a CustomizableObject instance is being created for the first time, and in some situation with lots of objects this may require some seconds, the Reference Skeletal Mesh is used for the actor. This works as a better solution than the alternative of not showing anything, although this can be disabled with the function "SetReplaceDiscardedWithReferenceMeshEnabled" from the class CustomizableObjectSystem ([[See the C++ section on how to call the CustomizableObjectSystem|Using-Mutable-From-Code]]).
-
-For this reason, projects usually use a simple or generic SkeletalMesh as ReferenceSkeletalMesh. One good option is to replace the Reference Skeletal Mesh with a Baked Skeletal Mesh generated in the editor, with the desired //generic// appearance. This can be done with the **Bake** button in the editor preview panels. See [[ this section | Baking-Instances]] for more information.
-
-![image](https://user-images.githubusercontent.com/7405808/226858702-93039e7b-cd10-4b02-9f36-c0f5fb458598.png)
 
 # Object Hierarchy
 
@@ -99,6 +89,22 @@ Each Group has a Group Type which can be one of the followings:
 - **At least one Option:** a single child object has to be selected.
 - **None or One:** a single child object can be selected.
 - **All options:** all the objects child objects are active all the time. Behaves as if the children where connected directly to the parent.
+
+## Components
+
+A CustomizableObject can generate several Actor Components used to represent a character. This is useful when a parameter may affect several components. These components are defined with Component Nodes.
+
+### Reference Skeletal Mesh
+
+Each CustomizableObject component have a property called **Reference Skeletal Mesh**. This is a standard Unreal Engine SkeletalMesh and it is used for several reasons:
+
+* All the SkeletalMeshes generated for this component in CustomizableObject instances will use the Reference Skeletal Mesh properties for everything that Mutable doesn't create or modify. This includes data like LOD distances, Physics properties, Bounding Volumes, Skeleton, etc.
+* While a CustomizableObject instance is being created for the first time, and in some situation with lots of objects this may require some seconds, the Reference Skeletal Mesh is used for each Actor Commponent. This works as a better solution than the alternative of not showing anything, although this can be disabled with the function "SetReplaceDiscardedWithReferenceMeshEnabled" from the class CustomizableObjectSystem ([[See the C++ section on how to call the CustomizableObjectSystem|Using-Mutable-From-Code]]).
+
+For this reason, projects usually use a simple or generic SkeletalMesh as ReferenceSkeletalMesh. One good option is to replace the Reference Skeletal Mesh with a Baked Skeletal Mesh generated in the editor, with the desired //generic// appearance. See [[ this section | Baking-Instances]] for more information.
+
+![image](https://user-images.githubusercontent.com/7405808/226858702-93039e7b-cd10-4b02-9f36-c0f5fb458598.png)
+
 
 {anchor #multiple-assets}
 ## Multiple Assets
