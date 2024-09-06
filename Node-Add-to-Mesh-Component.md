@@ -6,8 +6,11 @@ Adds additional Mesh Sections to an already existing Mesh Component node.
 
 ## Node Properties
 * **Parent Component Name:** Name of the parent Mesh Component.
-* **Num LODs:** How many LODs the USkeletalMesh will have. See Auto LOD Strategy below.
-* **Auto LOD Strategy:** See [Automatic from mesh](Node-Mesh-Componen##automatic-from-mesh) section.
+* **Num LODs:** How many LODs Mutables's generated Skeletal Mesh will have. See Auto LOD Strategy below.
+* **Auto LOD Strategy:**
+    * **Only manually created LODs:** Only LOD with connections will appear in the resulting USkeletalMesh.
+    * **Automatic from mesh:** See [Automatic from mesh](Node-Mesh-Componen##automatic-from-mesh) section.
+    * **Inherit from parent component:** Use parent Mesh Component node strategy.
 
 ## Input Pins
 * **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
