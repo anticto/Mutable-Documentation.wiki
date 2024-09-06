@@ -2,36 +2,52 @@
 
 Mutable data is packaged like any other asset when packaging projects.
 
-At runtime, Mutable does not use the source graph of the CustomizableObjects. This graph is converted into a more efficient representation, and removed from the asset, the same way Blueprints or Materials do. 
+At runtime, Mutable does not use the source graph of the Customizable Objects. Instead, it converts this graph into a more efficient representation and removes it from the asset, like Blueprints or Materials.
 
-Additionally, all mesh and texture data used by the CustomizableObjects is processed and stored in Mutable's internal format. It will still, however, be stored into .pak/.ucas/.toc files. This means that the source Unreal Engine textures, skeletal meshes or static meshes will not be packaged as normal Unreal Engine assets. 
+Most of the meshes and textures in the source graph are processed and stored in Mutable's internal format. These processed resources are packed in .pak/.ucas/.utoc containers. Source assets converted to Mutable will not be included in builds unless referenced externally. 
 
-There are exceptions. The following assets will also be packaged as standard Unreal assets:
-- assets that have other references outside the CustomizableObject graph.
-- assets marked as "pass-through" (Mutable doesn't really touch them).
-- Materials set as node properties.
+Assets not processed will be included in the package as standard Unreal assets.
+Here is a list of the assets that may be included in builds.
+- Pass-through meshes and textures (Mutable does not touch them)
+- Materials
 - Skeletons
-- Reference Meshes
-- Baked instances, which in fact are no longer Mutable assets.
+- Skeletal meshes of reference
+- Baked instances (They are no longer Mutable assets)
 
 # Packaging Options
 
-CustomizableObject assets are always recompiled during packaging. The compilation options are taken from the Base object asset, but with full optimization and texture compression always enabled.
+Base customizable objects are compiled during the cook stage. To improve runtime performance and texture quality, Mutable overrides some of the compile options specified in the base object. The optimization level is set to Maximum, and texture compression is set to High Quality.
 
 ## Bulk data files 
 
-In general CustomizableObjects have a lot more data that is required to build one instance. Most of the CustomizableObject data is streamed on demand during the generation of an instance, to save memory. This data is stored in NameOfObject-xxxxxxxx.mut files, where the xxxxxxxx is a hash of the content to ease patching and caching. These files will be stored next to the normal NameOfObject.uasset file. If your projects uses PAK files, the bulk data files will be compressed and included in the PAK files as usual. 
+Processed resources are stored in bulk data files and streamed on demand when generating an instance. These files can be stored in two different formats:
+- BulkData format (.ubulk and .uptnl)
+- Mutable format (.mut and .mut.high)
 
-The maximum size of the NameOfObject-xxxxxxxx.mut files can be set in the compilation options using the value in **Packaged Data File Max Limit**. This is only relevant when packaging a project. 
+### BulkData format
+
+BulkData (.ubulk) is the standard file format for binary blobs. It is the default and recommended format. It provides benefits like compatibility with content on demand, allows the use of optional data, has slightly faster load times, especially noticeable on big projects, and has better integration with other standard UE features.
+
+On the other hand, it can generate a limited number of .ubulk files, which in some cases might produce worse patching results.
+
+### Mutable format
+
+Mutable (.mut and .mut.high). Its main benefit is that there is more control over the output. It doesn’t have a restriction on the number of files to generate, so if appropriately configured, it can produce better patching results. Lowering the maximum size of the generated files will result in more files and granularity.
+
+The maximum size of Mutable files can be set per object in the compilation options by modifying the ‘Packaged Data File Max Limit’ value. This setting is only relevant when packaging a project.
+
+The downside is that it has worse integration with some UE features. Content on demand and optional bulk data files are not supported.
 
 ![packaging](https://github.com/anticto/Mutable-Documentation/assets/7405808/55c889f1-292e-46e7-93ab-2e0cfd4f9995)
 
-## Very small data
+## Embedded BulkData
 
-Some pieces of data are too small to store in separate files efficiently. To compensate that, it is possible to store this data embedded with the main asset data so that it doesn't need to be streamed. This uses some additional memory whenever the CustomizableObject asset is loaded, but it may save time. The **Embedded Data Limit** setting in the compilation options is used to set the threshold of data that will be embedded. Values of 256 or 128 bytes usually provide good tradeoffs.
+Some blobs of BulkData are so small that streaming them may be inefficient. It is possible to configure a size limit to decide which bulk data files will be streamed or embedded into the object. Embedded resources use additional memory but can improve performance.
 
-# Instance assets
+The Embedded Data Limit setting in the compilation options sets the embedded data threshold. A value of 256 bytes usually provides a reasonable tradeoff.
 
-CustomizableObjectInstances are also packaged, but their size is usually tiny, since they only contain parameter values. 
 
-The parameters for each CustomizableObjectInstance are stored in a portable way to try to survive any update applied to the CustomizableObject that could change them. This means that during packaging, no update of the instance parameters will happen in the case of a CustomizableObjet change that has added, removed or changed parameters. This will be adjusted at runtime if possible. See the section for [Storage and Replication](https://github.com/anticto/Mutable-Documentation/wiki/Storage-And-Replication) for details. 
+# Customizable Object Instance Assets
+
+Instances are also packed into the build, but their size is usually negligible since they only contain parameter values.
+These values are stored in a portable way to support adding, removing, and changing parameters to the source graph of the Customizable Object. At runtime, the parameters and values will be validated and updated. See the section for [Storage and Replication](https://github.com/anticto/Mutable-Documentation/wiki/Storage-And-Replication) for details.
