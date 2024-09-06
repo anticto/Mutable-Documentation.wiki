@@ -18,7 +18,7 @@ Grooms can be added to any Skeletal Mesh Component tagged by Mutable (see [Node 
 
 1. Create a new Groom Constant node and specify, with the _Component Name_, which component do you want it to bound.
 2. In the Node Properties panel, specify the Groom and Binding assets. The Binding asset must have, as Target Skeletal Mesh, the same Skeletal Mesh as the one in the bound Skeletal Mesh Component. Other properties will be automatically copied to the dynamically created Groom Component.
-3. Connect the newly created node to an Object node. Notice that Groom Constant nodes can be conditionally activated using Object nodes.
+3. Connect the newly created node to an Object node. Notice that Groom Constant nodes can be conditionally activated using Group nodes.
 
 <img width="719" alt="image" src="https://github.com/user-attachments/assets/ea4d94f5-8974-4ca5-991f-2026d1c2a0bb">
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/bb9b151e-fde2-4cba-9c54-28b23fb90a32">
