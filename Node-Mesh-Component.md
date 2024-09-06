@@ -31,7 +31,7 @@ Starting at the connected LOD, automatically generate lower resolution LODs usin
 
 
 ## Input Pins
-* **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
+* **LOD _n_:** Add all connected Mesh Sections to the component's _n_ LOD.
 
 ## Output Pins
 * **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Object nodes.
