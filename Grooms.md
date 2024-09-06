@@ -4,7 +4,7 @@
 This feature is currently experimental, so expect limitations, bugs, and future API breakage.
 
 ## Current Limitations
-* Modifiers nodes can not be applied to Mesh Components bound by grooms.
+* Modifier nodes can not be applied to Mesh Components bound by grooms.
 * Mutable generated Skeletal Mesh must have the same number of LODs as the Source Skeletal Mesh in the Binding Asset.
 
 ## Requirements
