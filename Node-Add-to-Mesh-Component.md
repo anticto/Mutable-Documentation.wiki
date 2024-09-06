@@ -1,6 +1,5 @@
-<img width="150" alt="image" src="https://github.com/user-attachments/assets/85b32371-cc5d-4de6-8726-f1e273c9e5ce">
-<img width="150" alt="image" src="https://github.com/user-attachments/assets/8298897e-81b8-410b-98fa-90b669b76e35">
-
+<img width="160" alt="image" src="https://github.com/user-attachments/assets/c56b9bed-5eb4-43f9-a78a-ab9a41274ea1">
+<img width="160" alt="image" src="https://github.com/user-attachments/assets/fd071aec-a946-4ea5-94f1-0a683b90550f">
 
 ## Function
 Adds additional Mesh Sections to an already existing Mesh Component node. 
