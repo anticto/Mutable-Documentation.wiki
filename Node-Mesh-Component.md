@@ -27,8 +27,8 @@ Define multiple components
 ### Automatic from mesh
 Starting at the connected LOD, automatically generate lower resolution LODs using those found in the connected Skeletal Mesh nodes. Example:
 
-<img width="790" alt="image" src="https://github.com/user-attachments/assets/6197912e-3a0f-4870-9ddd-33e0dbe7a550">
-<img width="790" alt="image" src="https://github.com/user-attachments/assets/2430b4e1-564a-40fb-8f0e-a2e6a5b48fd4">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6197912e-3a0f-4870-9ddd-33e0dbe7a550">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/2430b4e1-564a-40fb-8f0e-a2e6a5b48fd4">
 
 
 ## Input Pins
