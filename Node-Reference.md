@@ -25,6 +25,8 @@
 - [[ Remove Mesh Blocks | Node-Remove-Mesh-Blocks ]]
 - [[ Clip Mesh With Mesh | Node-Clip-Mesh-With-Mesh ]]
 - [[ Clip Morph Mesh | Node-Clip-Morph-Mesh ]]
+- [[ Clip Deform | Node-Clip-Deform ]]
+- [[ Clip With UV Mask | Node-Clip-With-UV-Mask ]]
 
 #### Textures
 - [[ Texture | Node-Texture ]]
