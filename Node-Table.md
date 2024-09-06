@@ -49,11 +49,11 @@ Generate multiple variations of a garment with a single node since this node all
 
 ### Layout Editor:
 
-**Mesh Section:** Mesh Section to edit in the layout editor.
+* **Mesh Section:** Mesh Section to edit in the layout editor.
 
-**UV Channel:** UV channel from the mesh section to edit in the layout editor.
+* **UV Channel:** UV channel from the mesh section to edit in the layout editor.
 
-**Layout Editor:** This widget allows to setup the layout of the mesh section selected. You can find more information of how the layout editor works in the Texture Layout section.
+* **Layout Editor:** This widget allows to setup the layout of the mesh section selected. You can find more information of how the layout editor works in the Texture Layout section.
 
 ---
 
