@@ -49,6 +49,10 @@ In order for the LOD0 facial animations to look completely right when zoomed-in,
 
 ![image](https://github.com/user-attachments/assets/13ebf505-fc30-4200-b6e7-d6572563978e)
 
+Also remember to make sure that real-time morphs are enabled in the CustomizableObject's Object properties tab.
+
+![image](https://github.com/user-attachments/assets/0fb2452e-511b-4d44-a0e9-22933716361e)
+
 
 # Hair grooms
 
