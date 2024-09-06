@@ -13,7 +13,6 @@
 
 #### Meshes
 - [[ Skeletal Mesh | Node-Skeletal-Mesh ]]
-- [[ Mesh Layout | Node-Mesh-Layout ]]
 - [[ Mesh Morph | Node-Mesh-Morph ]]
 - [[ Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition ]]
 - [[ Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application ]]
