@@ -14,4 +14,7 @@ These properties appear in the [[ Skeletal Mesh Node | Node-Skeletal-Mesh ]] and
 
 * **UV Channel** each mesh section may have several UV channels, and with this property you can select which one you are editing.
 
-* **UV Channel**
+* **Layout Strategy** is the main layout setting:
+  * **Overlay** will leave the UV coordinates untouched. When merging mesh sections they will overlap.
+  * **Resizable** will pack the layout blocks and extend the textures as much as necessary when blocks don't fit in the texture space.
+  * **Fixed** will also pack the layout blocks and extend the textures but only up to a grid size specified in **Max Grid Size** (see below). From there on, the texture blocks will be shrunk so that all of them can be packaged.
