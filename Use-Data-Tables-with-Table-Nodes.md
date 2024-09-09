@@ -4,24 +4,23 @@ This article explains how to create and use a [[Table Node | Node-Table]] to cre
 
 ### Required Assets
 There are two assets required to create a Table Node :
-* **UDataTable:** This asset will store all the asset of the different variations. Each column will represent a pin in our Table Node and each row a variation for our objects.
 
-![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
-
-* **UStruct:** This asset will determine the structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allow us to select the Default Asset which helps set similar properties between all the assets of the same column.
+* **UStruct:** This asset will determine the row structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allows us to select the Default Asset which helps to set similar properties between all the assets of the same column.
 
 ![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
+
+* **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
+>Check the node documentation to see which types of columns generate a pin.
+
+![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
 
 ### Before Start
 There are some assets that require some conditions to work in a Table Node:
 * All Skeletal Meshes of the same column should have:
   * Same number of LODs.
   * Same number of Materials.
-  * Same Mesh Section structure (All mesh sections should be in the same position).
-
-  ![image28](https://github.com/anticto/Mutable-Documentation/assets/69459179/0482c2f2-a21e-46ee-8a2e-876a4219c464)
-
-  * Same Layout Structure.
+  * Same Mesh Section structure (Mesh sections must be in the same position).
+  * Same Layout block Structure. Meshes of the same row share the same layout block structure.
 
   ![image20](https://github.com/anticto/Mutable-Documentation/assets/69459179/2c143a8a-2ab0-4c4a-9ab9-97b40dd89c16)
 
