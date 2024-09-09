@@ -88,6 +88,13 @@ A pin will be generated for each column of the provided Data Table.
 
 <br>
 
-## Example of [[how to use Table Nodes | Use-Data-Tables-with-Table-Nodes]].
+## Working with Table Nodes.
+There are some thing that users must know before start using Table Nodes:
 
+* **Struct Default Values**: If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is taken from the default values:
+  * Default Skeletal Mesh (or Static Mesh): This mesh determines which properties must be the same for all the Skeletal Meshes of the same column, which are:
+    * Number of LODs
+    * Number of Materials
+    * Mesh section structure (Mesh sections must be in the same position)
+    * Same Layout block Structure. The UVs of default mesh are the ones visible in the Layout Editor of the Table Node.
 
