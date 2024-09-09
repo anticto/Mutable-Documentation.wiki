@@ -17,11 +17,19 @@ Give the character a tattoo that can be placed anywhere, but no matter how the p
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/93072197-fa70-4c04-840c-14bd604bd833">
+![image](https://github.com/user-attachments/assets/12451169-4d8c-4fa9-a368-ed990382f8ab)
 
 **Layout:** Index of the mesh layout to use for the projection operation. Beginning at 0, and should be left as 0 for meshes with a single layout.
 
 **Textures:** Amount of textures that the node offers to modify using the same projection parameters. Among other uses, it's handy for modifying flat color projectors and the masks that define their shape in a single node. Having more channels performs better than having multiple texture projections.
+
+**EnableTextureSeamCorrection:** When this is enabled, additional operations will happen to correct projections that go over a texture UV seam to prevent interpolation artifacts. This is not necessary if the projection is guaranteed to not go over a seam.
+
+**TextureSizeX:** Set the width of the output Texture. If greater than zero, it overrides the Reference Texture width.
+
+**TextureSizeY:** Set the height of the output Texture. If greater than zero, it overrides the Reference Texture width.
+
+**ReferenceTexture:** Reference Texture used to decide the texture properties of the mutable-generated textures connected to this material (e.g. LODBias, Size X,...). If not connected, mutable default texture properties will be applied.
 
 ***
 
