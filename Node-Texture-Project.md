@@ -51,7 +51,7 @@ Give the character a tattoo that can be placed anywhere, but no matter how the p
 
 ## Output Pins
 
-**Texture (index):** Result texture from projecting the input texture on top of the mesh, according to the layout selected in the node properties, and limiting its printable area as defined by the mesh mask. This contains only . As many output texture pins as textures defined in the node properties, each output index corresponding to the same index in the input.
+**Texture (index):** Result texture from projecting the input texture on top of the mesh, according to the layout selected in the node properties, and limiting its printable area as defined by the mesh mask. This contains as many output texture pins as textures defined in the node properties, each output index corresponding to the same index in the input textures.
 
 ***
 
