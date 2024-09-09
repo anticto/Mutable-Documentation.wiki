@@ -6,7 +6,7 @@ This modifier defines a cutting plane on a skeleton bone to cut tagged Materials
 
 ## Use Cases
 
-Have the option to cut any of the geometry that passes a certain point with a graceful cutting line, like putting any long pants inside the boots, or putting any upper clothes inside the jeans waist.
+Cut any of the geometry that passes a certain point with a graceful cutting line, like putting any long pants inside the boots, or putting any upper clothes inside the jeans waist.
 
 ## Node Properties
 
@@ -15,8 +15,6 @@ This node is a modifier and has all the [[standard modifier properties|Node-Modi
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/03a4fbb1-c494-423b-9042-716a251de6bb">
 
 **Bone Name **(mesh bones dropdown)**:** Defines what bone the node works around. The mesh clip and morph will only modify mesh that receives influence from this bone.
-
-**Tags **(array)**:** Tags defined by this material modification. Any [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/|Material Node]] that defines any of these tags, also receives the material morph and removal when the Customizable Object this node is connected to is active.
 
 **Invert plane normal:** Toggle to define if what is cut is what is before or after the cutting ellipse. The default, toggled off, cuts what is past the plane coming from the bone root going towards the other end of the bone (if the plane rotation has not been modified via the gizmo to point backwards).
 
@@ -40,11 +38,9 @@ This node is a modifier and has all the [[standard modifier properties|Node-Modi
 
 **Morph Curve Control:** Controls the morph curve shape in it's path from the morph plane to the cutting ellipse. A value of 1.0 makes it linear, a value greater than 1.0 makes it convex (looks more full), and a value smaller than 1.0 makes it concave (looks more thin).
 
-(WARNING)If the volume between morphing plane and the cutting ellipse does not contain vertices, this effect is not noticeable, as it cannot act on anything. For it to show up, it may be necessary to increase the Morph Length node property and fine tune the morphing plane location or to increase the geometry detail around the morphed area.
+(WARNING) If the volume between morphing plane and the cutting ellipse does not contain vertices, this effect is not noticeable, as it cannot act on anything. For it to show up, it may be necessary to increase the Morph Length node property and fine tune the morphing plane location or to increase the geometry detail around the morphed area.
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9767ae74-db72-49c7-9f3b-36518038f814">
-
-(WARNING)The geometry to modify needs to have an influence from the chosen bone. If the need arises to move the plane too far, it is be better to choose a bone closer to the destination to avoid artifacts.
+(WARNING) The geometry to modify needs to have an influence from the chosen bone. If the need arises to move the plane too far, it is be better to choose a bone closer to the destination to avoid artifacts.
 
 ## Preview
 
