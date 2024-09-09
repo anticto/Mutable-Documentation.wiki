@@ -133,13 +133,16 @@ Now that we have our material instances, we have to select a default value (we w
 <img width="928" alt="image3" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/741c6543-9698-4616-b953-98b2e4ed7f7d">
 
 ### Animation Instances, Animation Slots and Animation Tags
-We can select which animation instance, an animation slot and animation tags we want to use for each Skeletal Mesh row. We can do the same from the Table Node but in a different way. We have to indicate somehow, which animation will use each of the skeletal meshes of a column (and which slot). But first, we have to create two new variables in our Structure. An Anim Instance variable, which has to be a Soft Class Reference, and an Integer variable.
+We can select which animation instance, an animation slot and animation tags we want to use for each Skeletal Mesh row. To indicate which animation properties will use each skeletal meshes of a column, we have to create three new variables in our Structure: an UAnimInstance, which has to be a Soft Class Reference, an Integer variable and a UGameplayTag.
 
 ![image4](https://github.com/anticto/Mutable-Documentation/assets/69459179/e2bd2892-c165-482f-b921-5a0f9c98c8ba)
 
-> NOTE: We won't see new pins in our Table Node if we refresh it, because these variables do not need a pin.
+> NOTE: We won't see new pins in our Table Node because these variables do not need a pin to work.
 
-Once we have added these new variables, we can fill the information in the Data Table. Then, to indicate which animation instance and slot index uses a skeletal mesh, we have to use the Table Node properties tab. In the "Layout Editor" section we will see that if we select a mesh column in the "Column" parameter, two new combobox will appear. In this combobox we will have to select the Animation Instance and the Animation Slot columns that the Skeletal Mesh Column will use. Each Skeletal Mesh of the column will use the Animation Instance and Animation Slot of its same row.
+Once we have added these new variables, we can fill the information in the Data Table. Then, to indicate which animation instance, slot index and tags uses a skeletal mesh, we have to use the Table Node properties tab. In the "Animation Properties" section we will see that if we select a mesh column in the "Mesh Column" parameter, three new comboboxes will appear. In this comboboxes we can select the columns that contains our information. These comboboxes are type specified so, for example, the option "Animation Blueprint Column" will only show columns of type UAnimInstance. Each Skeletal Mesh of the column will use the Animation Instance, Animation Slot and Animation Tags of its row.
+
+> [!Note]
+> We can have more than one column of each type in our Data Tables.
 
 ![image11](https://github.com/anticto/Mutable-Documentation/assets/69459179/01314a4d-5a5b-4072-9540-61b537024e08)
 
