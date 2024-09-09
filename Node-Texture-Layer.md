@@ -37,11 +37,11 @@ Create a shirt design with several independently modifiable patterns and colors.
 (WARNING)**This texture pin is special, it can also take Color input directly.** If the input of this pin is the result of a [Texture From Color node](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-From-Color), passing the color directly improves performance!
 This is okay:
 
-![image](https://github.com/user-attachments/assets/4d40f523-96b2-4d70-aa38-9ff3d4bc3db2)
+![image](https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896)
 
 But this is perfect, as it gives more performance:
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7fec2982-9d77-4d2f-bdcd-62cbb7680ac2)
+![image](https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71)
 
 **Mask (index):** This texture controls the zones that are affected by the layer with the same index. White means full effect, black means no effect, grayscale partially applies the layer. One appears for each element in the Layers array node property.
 
