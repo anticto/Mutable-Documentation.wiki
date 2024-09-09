@@ -4,7 +4,7 @@
 
 ## Function
 
-Get the red, green, blue and alpha channels of a texture as four separate grayscale textures.
+Get the red, green, blue and alpha channels of a Mutable texture as four separate grayscale textures.
 
 ***
 
