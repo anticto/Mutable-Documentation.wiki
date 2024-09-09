@@ -10,9 +10,9 @@ Add a Mutable texture to the graph. The texture will be converted to Mutable's o
 
 ## Use Cases
 
-Override one of the textures of a material.
+Override one of the textures of a mesh section's material.
+Connect it to texture operation nodes to generate a new customized texture.
 Define a mask to restrict other modifications.
-Perform texture operations to generate a new customized texture.
 
 ***
 
