@@ -99,6 +99,7 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
   * Number of Materials
   * Mesh section structure (Mesh sections must be in the same position)
   * Same Layout block Structure. The UVs of default mesh are the ones visible in the Layout Editor of the Table Node.
+
 * The Default Texture determines the final properties of the textures Generate by Mutable:
   * Texture Size
   * Texture Format
