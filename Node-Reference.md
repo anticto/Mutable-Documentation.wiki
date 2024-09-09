@@ -71,4 +71,4 @@
 - [[ Float Constant | Node-Float-Constant ]]
 - [[ Float Parameter | Node-Float-Parameter ]]
 - [[ Float from Curve | Node-Curve ]]
-- [[ Float Arithmetic Operations | Node-Float-Arithmetic ]]
+- [[ Float Arithmetic Operation | Node-Float-Arithmetic-Operation ]]
