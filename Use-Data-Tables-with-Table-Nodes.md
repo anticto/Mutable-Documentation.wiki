@@ -146,5 +146,9 @@ Once we have added these new variables, we can fill the information in the Data 
 
 ![image11](https://github.com/anticto/Mutable-Documentation/assets/69459179/01314a4d-5a5b-4072-9540-61b537024e08)
 
+## Shortcuts
+We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
+
+<img width="500" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
 
 
