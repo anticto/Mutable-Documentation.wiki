@@ -10,7 +10,7 @@ Vertices in the affected meshes are attached to the clip shape mesh surface usin
 ## Use Cases
 
 This node can be used to tuck clothing garments into others and clip the unseen parts when a more generic shape than the ellipses provided by the
-[[ClipMorphMesh | ]] Node is needed.
+[[ClipMorphMesh | Node-Clip-Mesh-With-Plane-and-Morph]] Node is needed.
 
 ## Node Properties
 
@@ -20,10 +20,9 @@ This node is a modifier and has all the [[standard modifier properties|Node-Modi
 
 **Binding Method**: There is three binding methods available. Closest Project, Closest to Surface and Normal Project. 
 * **Closest Project** : Attaches to the closes clip shape face but uses the normals of this face to project the point.
-* **Closest To Surface** : Attaches to closes point on the clip shape mesh surface.
-* **Normal Project** : Uses the direction of the normal from the affected mesh vertices to find the attachment position in the clip surface.
-
+* **Closest To Surface** : Attaches to the closes point on the clip shape mesh surface.
+* **Normal Project** : Uses the direction of the normal from the affected mesh vertices to find the attachment position on the clip surface.
 
 ## Output Pins
 
-**Modifier:** Modifier that will perform the clipping effect.
+**Modifier:** Modifier that will perform the deform and clipping effect.
