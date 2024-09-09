@@ -32,16 +32,17 @@ reuse it for all other body shapes.
 
 ![image](https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5)
 
-
 In the properties panel a selection of what the node will affect can be specified. Vertices,
 skeleton bones and physics bodies.  In addition, a selection of which bones and
 physics bodies to deform can be chosen. Here physics bodies are selected by the bone 
 name to which they are attached.  
 
+### Mesh post-process.
 Sometimes the generated meshes may loose some quality in the re-targeting
 process,  options to apply laplacian smoothing and recompute normals can be
 enabled to try to improve the results.
 
+### Vertex color usage
 The mesh vertex colors can be used to change some of the behavior of the node
 per vertex.  If a channel is set to Mask Weight its value will be used
 to weight the influence of the effect for a given vertex. Only one channel is 
