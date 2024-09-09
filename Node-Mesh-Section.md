@@ -48,16 +48,6 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 
 **(scalar parameter name):**. Optional, when disconnected leaves this material texture parameter unaltered. The pin is hidden by default, visibility can be individually toggled in the Pin Viewer.
 
-(WARNING)It's not efficient to connect the output of an unaltered [[/w/mutable/unreal-engine-4/user-documentation/nodes/skeletal-mesh/|Skeletal Mesh Node]] texture **directly into the same texture parameter input pin** in a **Material Node** when it's not altered in any way in any other edit or extend material node. It only forces the texture to go through Mutable without modifying anything, using unnecessary memory and slowing down the operations on the other parameters that do actually change.
-
-This is ok, but wasteful:
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6e091797-d1ef-4486-a4ba-7605062f3419)
-
-Doing it like this is more efficient:
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/36dd07b6-97d4-4938-9274-ab3dca090924)
-
 
 ## Output Pins
 
