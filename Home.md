@@ -59,7 +59,7 @@ Tools to generate static characters assets inside the editor.
 
 
 #### [[Populations and Crowds|Populations]]
-Tools to generate crowds of mutable objects with specific conditions and constraints.
+Advice and tools to generate crowds of mutable objects with specific conditions and constraints.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
