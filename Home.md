@@ -33,13 +33,12 @@ Description of how the different ways of using Mutable, and how to set them up.
 List of common inquires and requests.
 
 ## User Reference
-<!--
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232095919-d64c1db6-6579-471c-b743-cd82219c406d.png">
 
+<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232095919-d64c1db6-6579-471c-b743-cd82219c406d.png">
 
 #### [[How To...|How-To]]
 Step by step guides for common uses.
--->
+
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232082393-ba7ae0c7-8d73-4411-ae77-d8b3ba92f7df.png">
 
