@@ -19,8 +19,11 @@ Creates a flat color texture from the float channels provided.
 ## Input Pins
 
 **R:** The red channel of the texture.
+
 **G:** The green channel of the texture.
+
 **B:** The blue channel of the texture.
+
 **A:** The alpha channel of the texture.
 
 ***
