@@ -28,7 +28,7 @@ One of the use cases for the node is to fit the same garment mesh to multiple
 body constitutions. For example, a collection of clothing pieces (shirts,
 pants, jackets, etc...) that needs to fit a large variety of body shapes. The
 node allows to author the garments meshes for a single body constitution and
-reuse it for all other body shapes. 
+reuse it for all other body shapes.
 
 ## Options
 
