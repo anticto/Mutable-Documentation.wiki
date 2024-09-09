@@ -5,7 +5,7 @@ Remove the faces of a mesh section that are defined only by vertices with matchi
 
 ## Use Cases
 
-Fine-grained artist-controlled selection of geometry be clipped.
+Fine-grained artist-controlled selection of geometry to be clipped.
 
 WARNING: Each LOD is processed individually, so the input mesh LOD vertices need to match the modified mesh vertices at all LODs. This usually doesn't work with automatically generated LODs for the input remove mesh.
 
