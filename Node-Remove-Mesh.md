@@ -1,35 +1,21 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dbd49c50-42cf-4090-ad50-3df0db385c7d)
-
-***
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/3065d44b-75f6-4ce6-9199-47049aa25686">
 
 ## Function
-Remove the faces of a material that are defined only by vertexes shared by the material and the input mesh. It also removes any vertex and edge that only define deleted faces, they are not left dangling. If the mesh removed covers at least all the faces included in one or more layout blocs, those blocs are removed, freeing final texture layout space. Only faces that are completely enclosed in shared vertexes are removed, as well as only the vertexes and edges completely enclosed by deleted faces, so the remaining geometry is unaltered while there are no floating vertices or edges left.
-
-***
+Remove the faces of a mesh section that are defined only by vertices with matching position in the mesh section mesh and the input mesh. It also removes any vertices and edges that no longer form a face. If the mesh removed covers at least all the faces included in one or more layout blocks, those blocks are removed, freeing final texture layout space. Only faces with the 3 matching vertexes are removed.
 
 ## Use Cases
 
-Avoid clipping problems with close geometry like tight pants.
-Avoid clipping problems on morphs applied under existing features like a fatness morph under a shirt.
-Optimize resources excluding unseen geometry like the scalp of a head with abundant hair.
-Heavily optimize resources excluding geometry and whole blocs of textures that have been occluded by covering geometry like the torso and arms under a jacket.
-(WARNING)Each LOD has to be done individually, as this node removes matching vertices between the input mesh and the material it is connected to, and those vertices may change for each LOD. To remove vertices regardless of the LOD, other mesh removal nodes can be used, that don't offer individual vertex removal but can be faster to set up: [[/w/mutable/unreal-engine-4/user-documentation/nodes/remove-mesh-blocks/|remove by layout block]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/clip-mesh-mesh/|remove every vertex that falls inside another volume]], or [[/w/mutable/unreal-engine-4/user-documentation/nodes/clip-morph-mesh/|use a cutting plane]].
+Fine-grained artist-controlled selection of geometry be clipped.
 
-***
+WARNING: Each LOD is processed individually, so the input mesh LOD vertices need to match the modified mesh vertices at all LODs. This usually doesn't work with automatically generated LODs for the input remove mesh.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/553a1e5c-89db-4012-9804-8627cef4943a">
-
-**(combobox):** The ancestor's material that gets geometry removed: the faces that are present in the input mesh at the pin Remove Mesh will not be part of the final material.
-
-***
+This node is a modifier and has all the [[standard modifier properties|Node-Modifier-Properties]]. This node doesn't have any additional properties.
 
 ## Input Pins
 
-**Remove Mesh:** Mesh to be removed. A kind of "negative mesh" or a mesh "mask", the faces included in this mesh are to be deleted from the material chosen in the node properties. Only the faces that this mesh has in common with the ancestor mesh section chosen are removed, along with any dangling vertices and edges left. [[/w/mutable/unreal-engine-4/user-documentation/remove-unseen-parts/|Here is an example on how to create a remove mesh]].
-
-***
+**Remove Mesh:** Mesh to be removed. A kind of mesh "mask", the faces included in this mesh are to be deleted from the mesh section being modified.
 
 ## Output Pins
 
