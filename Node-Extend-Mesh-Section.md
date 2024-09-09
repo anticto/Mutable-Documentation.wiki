@@ -1,38 +1,31 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e2e07eaf-e4a0-44a9-a869-de5f336561e5)
-
-***
+<img width="175" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
 
 ## Function
 
 Extend an ancestor's material: add a new mesh section, and add its corresponding texture to the ancestor's material texture parameters.
 
-***
-
 ## Use Cases
 
-Put a jacket on top of other clothing.
-Grow hair on a bald character.
-Put on a hat to partially cover the messy hair.
-
-***
+Add a magazine to the base body of a weapon.
+Extend the outfit of a character with a shirt.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/0083eb45-61ad-4a26-a950-2eee2ed3c5ce">
+This node is a modifier and has all the [[standard modifier properties|Node-Modifier-Properties]]. In addition to that, this node has the following properties:
 
-**(combobox):** Ancestor material to which the input section and textures are added.
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/27f45dc2-8447-40af-b1c1-0e01a7b5cb04">
 
-***
+**Reference Material:** The reference material that determines the parameters that can be edited. One texture pin and one mask pin is exposed per texture parameter that the material has. It is usually the same material used by the Mesh Sections being edited.
+
+**Enable Tags** : Tags that will be enabled when this modifier is applied to any mesh section. This is also the tag list used to decide what other modifiers are applied to the extended mesh data (but not the originally modified data).
 
 ## Input Pins
 
-**Add Mesh:** The new mesh section that is added to the ancestor material. Clipping geometry is **NOT** automatically removed, there are [[/w/mutable/unreal-engine-4/user-documentation/remove-unseen-parts/|specific procedures to achieve that]].
+**Add Mesh:** The new mesh fragment that is merges into the modified mesh section.
 
-**(parent material texture name):** Texture added to the corresponding ancestor's texture parameter.
-The ancestor material layout partition size defines the relative sizes of the materials. Each of the ancestor material textures resolution defines what is the resolution of one block for that texture for the added material. An extend material with a mesh layout with more partitions will use more space at the end, resulting in more detail but also a larger final texture. [[/w/mutable/unreal-engine-4/user-documentation/texture-layouts/|Further details and examples.]]
-
-***
+**(reference material texture name):** Texture added to the modified mesh section's material texture parameter.
+The modified mesh section material layout partition size defines the relative sizes of the textures added with this node. Each of the modified material textures resolution defines what is the resolution of one block for that texture for the added mesh. It is *mandatory* to provide connections for all these pins, otherwise the merged mesh would lack texture data for some channels.
 
 ## Output Pins
 
-**Material:** Material extension. This output is not a substitute for the ancestor's material output, it does not mean that the material node can now be disconnected, it just contains the information to add the new mesh and texture to that material node, at the corresponding texture parameters.
+**Modifier:** Modifier that will extend mesh sections when applied.
