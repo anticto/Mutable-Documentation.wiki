@@ -10,7 +10,7 @@ Get the red, green, blue and alpha channels of a Mutable texture as four separat
 
 ## Use Cases
 
-Separate a texture into it's color components to modify each channel separately.
+Separate a texture into its color components to modify each channel separately.
 
 ***
 
