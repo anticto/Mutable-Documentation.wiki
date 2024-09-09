@@ -26,6 +26,3 @@
 * [Level of Detail](https://github.com/anticto/Mutable-Documentation/wiki/level-of-detail)
 * [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/Texture-Streaming)
 * [Storage and replication](https://github.com/anticto/Mutable-Documentation/wiki/storage-and-replication)
-
-[Sample projects](https://github.com/anticto/Mutable-Documentation/wiki#demo-project)
-* [Legacy Sample Projects](Legacy-Sample-Projects)
