@@ -125,9 +125,7 @@ These two types of object interactions use the Tag system. You can define your o
 
 # Texture Layouts
 
-Mutable can merge meshes and mesh sections from several objects into a single mesh. It can also remove mesh fragments from existing meshes. When doing this, it can modify the texture UV layouts to optimize memory usage, and minimize rendering commands. This is achieved with the [[ texture layout | Node-Mesh-Layout]] concept, which creates texture blocks. These blocks can later be referenced in several other nodes.
-
-(WARNING) Several usage examples of this can be found in the [[ Texture Layout | Texture-Layouts ]] page in the [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference) section.
+Mutable can merge meshes and mesh sections from several objects into a single mesh. It can also remove mesh fragments from existing meshes. When doing this, it will modify the texture UV layouts to optimize memory usage, and minimize rendering commands. Mutable will do this automatically by default, but manual finer-grained control of how it works is available through several properties in the [[ Skeletal Mesh Node || Node-Skeletal-Mesh ]] and the [[ Table Node || Node-Table ]]. Examples and more details can be found in the [[ Texture Layout | Texture-Layouts ]] page.
 
 
 # States
