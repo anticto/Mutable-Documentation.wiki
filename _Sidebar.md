@@ -5,7 +5,6 @@
 * [Frequently asked questions](https://github.com/anticto/Mutable-Documentation/wiki/faq)
 
 [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference)
-* [How To](https://github.com/anticto/Mutable-Documentation/wiki/How-To)
 * [Node Reference](https://github.com/anticto/Mutable-Documentation/wiki/node-reference)
 * [Texture Layouts](https://github.com/anticto/Mutable-Documentation/wiki/texture-layouts)
 * [Baking Instances](https://github.com/anticto/Mutable-Documentation/wiki/baking-instances)
