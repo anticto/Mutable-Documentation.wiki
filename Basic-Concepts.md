@@ -63,7 +63,7 @@ This is the editor used to view and modify CustomizableObjectInstances. It has o
 
 ## Objects
 
-Mutable organizes the data for each Customizable Object in a hierarchy of parts. Each object has a root object node that can define a base mesh and materials with some parameters. This object can have any number of child objects that can:
+Mutable organizes each Customizable Object in a hierarchy of objects. Each object has a root node which other nodes can be connected to. These nodes represent components, meshes, materials, textures, parameters... Any object can have any number of child objects. A children can: 
 
   - add new meshes and mesh sections to the final object
   - extend a mesh already present in another object
