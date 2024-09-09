@@ -4,7 +4,7 @@ Several nodes in the Mutable graph handle the management of texture UV layouts. 
 * **Manually optimize** the texture layout blocks. The user will define the texture blocks in the properties of each relevant node.
 * **Don't manage the layout** and leave the mesh data unmodified. This is necessary if the channel is used for special purposes in the material, or if none the textures sampled with this UVs is managed by Mutable (Pass-through textures).
 
-==Layout Properties==
+## Layout Properties
 
 These properties appear in the [[ Skeletal Mesh Node | Node-Skeletal-Mesh ]] and the [[ Table Node | Node-Table ]] for each available layout in each mesh section represented by the nodes.
 
@@ -24,4 +24,17 @@ When using **Resizable** or **Fixed** as a strategy, the layout (and so its text
 * All vertices must be assigned to a block. Otherwise, Mutable wouldn't know what to do with them and would end in random blocks.
 * In UV texture space, faces cannot cross the limits of a block. Otherwise some vertices of a face would move to different places stretching the face across the texture.
 
+## Creating layout blocks
 
+## Automatic blocks
+
+If not all the geometry is 
+
+## Advanced properties
+
+* **Ignore Unassigned Vertices Warning** : Ignore this error when compiling the asset.
+* **First LOD to ignore** : Ignore compilation warnings from the specified LOD on. Only relevant if the previous check is toggled. This may be necessary with automatically generated LODs that move the UVs and may place some vertices outside a block.
+
+Block priorities and reduction method.
+
+Block masks.
