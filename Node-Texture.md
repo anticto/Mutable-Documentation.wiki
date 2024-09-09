@@ -4,7 +4,7 @@
 
 ## Function
 
-Add a Mutable texture to the graph. The texture will be converted to Mutable's own storage format, the original texture asset won't be included in in the packaged game. It will be possible to modify the texture in-game.
+Add a Mutable texture to the graph, it can only be a 2D texture. The texture will be converted to Mutable's own storage format, the original texture asset won't be included in in the packaged game. It will be possible to modify the texture in-game.
 
 ***
 
