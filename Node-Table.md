@@ -45,7 +45,7 @@ Generate multiple variations of a garment with a single node since this node all
 * **Animation Slot Column:** Integer column that will be used to identify an Animation Slot for the Animation column selected previously.
 
 * **Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
-> The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if users do not select a Mesh in the **Mesh Column** option.
+> The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if the users do not select a Mesh in the **Mesh Column** option.
 
 ### Layout Editor:
 
@@ -88,4 +88,19 @@ A pin will be generated for each column of the provided Data Table.
 
 <br>
 
-## Table Node [["How to"|Use-Data-Tables-with-Table-Nodes]].
+## How to work with Table Nodes.
+### Required Assets
+There are two assets required to create a Table Node:
+
+* **UStruct:** This asset will determine the row structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allows us to select the Default Asset which helps to set similar properties between all the assets of the same column.
+
+![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
+
+* **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
+>Check the [[output pins | https://github.com/anticto/Mutable-Documentation/wiki/Node-Table/_edit#output-pins]] section to see which types of columns generate a pin.
+
+![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
+
+### Set up the data source:
+
+
