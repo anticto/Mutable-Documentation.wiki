@@ -32,13 +32,13 @@ reuse it for all other body shapes.
 
 ![image](https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5)
 
-In the properties panel a selection of what the node will affect can be specified. Vertices,
+In the node properties panel a selection of what will affect can be specified. Vertices,
 skeleton bones and physics bodies.  In addition, a selection of which bones and
 physics bodies to deform can be chosen. Here physics bodies are selected by the bone 
 name to which they are attached.  
 
 ### Mesh post-process.
-Sometimes the generated meshes may loose some quality in the re-targeting
+Sometimes the output meshes may loose some quality in the re-targeting
 process,  options to apply laplacian smoothing and recompute normals can be
 enabled to try to improve the results.
 
@@ -48,11 +48,13 @@ per vertex.  If a channel is set to Mask Weight its value will be used
 to weight the influence of the effect for a given vertex. Only one channel is 
 allowed to have this option enabled.
 
-Another use for vertex color is the definition of rigid vertex clusters.  Rigid
-clusters are deformed using its centroid, effectively applying the same
-re-targeting transformation, the one computed from the centroid, to all
-vertices in the cluster. In that case vertices that are not part of a rigid
-cluster must be set to the highest value possible, if all channels are
-used for this purpose then the color would be white. Notice that more than one
-channel can be specified for this purpose, and the combination of the selected
-channel values will determine the cluster id.
+Another use for vertex color is the definition of rigid vertex clusters ids.  
+Rigid clusters with the same id are deformed applying the same re-targeting 
+transformation, the one computed from the centroid, to all vertices in the cluster. 
+In that case vertices that are not part of a rigid cluster must be set to the highest 
+value possible, if all channels are used for this purpose then the color would be white. 
+Notice that more than one channel can be specified for this purpose, and the combination 
+of the selected channel values will determine the cluster id.
+
+## Output
+Mesh: Base mesh with the reshape defined by Base Shape and Target Shape applied. (Note) Only skeleton or physics may be modified if Reshape Vertices is not selected. 
