@@ -35,7 +35,6 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **Show Texture Pins on Node **(LODs array item)**:** Toggles the appearance of the material textures output pins. Requires a node refresh to update the pins.
 
-**
 
 ***
 
