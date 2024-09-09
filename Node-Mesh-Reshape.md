@@ -1,8 +1,6 @@
-# Node Mesh Reshape
+⚠️**EXPERIMENTAL**⚠️
 
-![image](https://github.com/user-attachments/assets/671783c9-466c-43b0-9ab1-f21dfe22afc6)
-
-Experimental node.
+<img width="154" alt="image" src="https://github.com/user-attachments/assets/fcd72cc1-0db4-4429-99f7-fe5ef4b70f9d">
 
 ## Function
 
