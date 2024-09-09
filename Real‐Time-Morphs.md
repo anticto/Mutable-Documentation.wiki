@@ -1,4 +1,4 @@
-# Transfer of real time Morph Targets
+# Transfer real time Morph Targets
 
 In addition to support baked morphs [See [[Morph Node | Node-Mesh-Morph]]] Mutable can also add
 regular morph targets to the generated meshes. 
