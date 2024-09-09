@@ -160,11 +160,3 @@ Interactions between Mutable and the Unreal Engine the texture streaming.
 How are customized objects stored and replicated on the network?
 
 
-## Sample projects
-
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232073732-b5e4fe48-944c-4c69-9b9e-5b870182c038.PNG">
-
-
-#### [[Legacy Sample Projects|Legacy-Sample-Projects]]
-Old Mutable sample projects used in some documentation.
