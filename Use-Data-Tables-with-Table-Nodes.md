@@ -14,24 +14,22 @@ There are two assets required to create a Table Node :
 
 ![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
 
-### Before Start
-There are some assets that require some conditions to work in a Table Node:
-* All Skeletal Meshes of the same column should have:
-  * Same number of LODs.
-  * Same number of Materials.
-  * Same Mesh Section structure (Mesh sections must be in the same position).
-  * Same Layout block Structure. Meshes of the same row share the same layout block structure.
-
-  ![image20](https://github.com/anticto/Mutable-Documentation/assets/69459179/2c143a8a-2ab0-4c4a-9ab9-97b40dd89c16)
-
-* Material Instances can modify parameters of a Material Asset. Mutable must know which parameters are going to be modified in a Material Instance Column. To do so, we have to select all the modifiable values that our material instances will modify in the Default Material Instance. For example, if the Material Instance of the Row 3 modifies the parameter A, and the Material Instance of the Row 6 modifies the parameter B, we should set as modifiable the parameters A and B in the Default Material Instance.
 
 ### Mesh Variation
+> [!IMPORTANT]
+> There are some conditions to work with Skeletal Meshes within Table Nodes:
+> * All Skeletal Meshes of the same column should have:
+>   * Same number of LODs.
+>   * Same number of Materials.
+>   * Same Mesh Section structure (Mesh sections must be in the same position).
+>   * Same Layout block Structure. Meshes of the same row share the same layout block structure.
+
 If we want to create a mesh variation with a Node Table first, as we said, we need to create first a UStruct and then a UDataTable. To create a UStruct we just right click on the content browser and then we type "struct" in the context menu that has appeared (Context Menu -> Blueprints -> Structure). We are going to name it "ExampleStruct". If we click on it to open the asset, we will see two tabs:
 
 * **Structure:** In this tab we are going to define the structure of our data table by pressing the "+ Add Variable" button.
 * **Default Values:** In this tab we are going to define the default values for each variable of the struct.
-> Important: All UObject variables of the struct must have a default value, otherwise the variable won't appear in the node.
+> [!Warning]
+> All UObject variables of the struct must have a default value, otherwise the variable won't appear in the node.
 
 ![image5](https://github.com/anticto/Mutable-Documentation/assets/69459179/8a5f4e62-30ea-4d35-820d-34971726fa0d)
 
@@ -113,17 +111,29 @@ However, before selecting a material instance, we have to create them. We will c
 
 Now that we have our material instances, we have to select a default value (we will use the "HairMaterialBackwards") for our Structure and then, fill the values of our Data Table rows. Once we have all set up, we will have to refresh our Table Node. All the texture pins will disappear and a Material Pin will appear. Link this material pin to the Table Material pin of the Material Node and compile.
 
-![image1](https://github.com/anticto/Mutable-Documentation/assets/69459179/5c3f310a-58c2-4df4-a786-ae0ff7b74963)
+<img width="928" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/5c3f310a-58c2-4df4-a786-ae0ff7b74963">
 
-> Important: All the instances of the row should be instances of the same material base as the Default Value instance.
+<br>
 
-> Important: The Default Value instance has to be an instance of the same material base than the material instance of the Material Node.
+<br>
+
+> [!Important]
+ All the instances of the row should be instances of the same material. If we need to use instances that have a different parent, we have to check the option **Disable Table Materials Parent Check** (Compile Options section). If we check that option we have to be sure that the material parameters that are going to be modified have the **exact** same name in all the parent materials.
+
+<img width="500" src="https://github.com/user-attachments/assets/4aad008d-ddad-4901-84d1-7cf03946943e">
+
+<br>
+
+<br>
+
+> [!Important]
+> The reference material of the Table Node must have the same parent than the material set in linked Material Node.
 
 #### Results
 <img width="928" alt="image3" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/741c6543-9698-4616-b953-98b2e4ed7f7d">
 
-### Anim Instances & Anim Slots
-Now, we can select which animation instance and an animation slot we want to use for a Skeletal Mesh from the Skeletal Mesh Node properties tab. We can do the same from the Table Node but in a different way. We have to indicate somehow, which animation will use each of the skeletal meshes of a column (and which slot). But first, we have to create two new variables in our Structure. An Anim Instance variable, which has to be a Soft Class Reference, and an Integer variable.
+### Animation Instances, Animation Slots and Animation Tags
+We can select which animation instance, an animation slot and animation tags we want to use for each Skeletal Mesh row. We can do the same from the Table Node but in a different way. We have to indicate somehow, which animation will use each of the skeletal meshes of a column (and which slot). But first, we have to create two new variables in our Structure. An Anim Instance variable, which has to be a Soft Class Reference, and an Integer variable.
 
 ![image4](https://github.com/anticto/Mutable-Documentation/assets/69459179/e2bd2892-c165-482f-b921-5a0f9c98c8ba)
 
