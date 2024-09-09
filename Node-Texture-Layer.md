@@ -26,7 +26,7 @@ Create a shirt design with several independently modifiable patterns and colors.
 
 (NOTE)To apply an effect to a single channel, use the [Texture To Channels](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-To-Channels) and [Texture From Channels](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-From-Channels) nodes as seen in the following example:
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/ef8b4af8-c101-48cf-8598-7f277ac52062)
+![image](https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c)
 
 ***
 
