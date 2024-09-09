@@ -1,4 +1,6 @@
-Several nodes in the Mutable graph handle the management of texture UV layouts. See the [[ Texture Layout | Texture-Layouts ]] examples for more information. Each Mesh Section may have several UV channels used in the materials, usually for texturing. In Mutable you can specify how each of this should be managed. 
+Several nodes in the Mutable graph handle the management of texture UV layouts. See the [[ Texture Layout | Texture-Layouts ]] examples for more information. Additionally, some nodes can also use UV layout blocks to control their operation like the [[ Remove Mesh Blocks | Node-Remove-Mesh-Blocks ]] modifier node.
+
+Each Mesh Section may have several UV channels used in the materials, usually for texturing. In Mutable you can specify how each of this should be managed. 
 
 * Try to **optimize the layout automatically**. This is the default.
 * **Manually optimize** the texture layout blocks. The user will define the texture blocks in the properties of each relevant node.
@@ -63,10 +65,10 @@ When using automatically generated LODs, some algorithms may move the UVs and ma
 * **Ignore Unassigned Vertices Warning** : Ignore this error when compiling the asset.
 * **First LOD to ignore** : Ignore compilation warnings from the specified LOD on. Only relevant if the previous check is toggled. 
 
-## Block Shrink Priorities
+### Block Shrink Priorities
 
 When using the **Fixed** packing strategy, some texture blocks may need to be shrunk to fit into the texture space. It is possible to specify which blocks to shrink first by setting blocks priorities. This can be done only for manually created blocks in the context menu that appears when they are selected and then right-clicked. The blocks with lower priority will be shrunk first.
 
-## Block Masks
+### Block Masks
 
 For some layout operations it is interesting to specify the faces that should belong to a block by using a texture mask. This texture mask can be specified with the **Block Mask** option of the context menu of the selected block.
