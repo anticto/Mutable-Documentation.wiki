@@ -1,19 +1,16 @@
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/667dbedf-086f-429e-9a14-041d5edba9a0)
 
-***
 
 ## Function
 Get access to the mesh sections (also known as material slots) of a skeletal mesh and to each of the sections material's parameters.
 
-***
 
 ## Use Cases
 Define a character body to use in further modifications, like the basic player character before any customization.
 Add a cloth piece, like a helmet.
 Define a remove or a clip mesh volume, like removing the scalp geometry when the character wears a helmet.
 
-***
 
 ## Node Properties
 
@@ -36,12 +33,9 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 **Show Texture Pins on Node **(LODs array item)**:** Toggles the appearance of the material textures output pins. Requires a node refresh to update the pins.
 
 
-***
-
 ## Input Pins
 **(material name) Layout:** Optional layout, that defines how the material is divided. It's used to optimize the resulting UV layout, to remove blocks, to select what blocks are affected by other modifiers and to define the relationship between block size and resolution for this material when the material is extended. If left disconnected, it's considered a single 1x1 block. One pin appears for each material slot in the skeletal mesh for each LOD.
 
-***
 
 ## Output Pins
 
