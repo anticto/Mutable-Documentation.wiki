@@ -4,7 +4,7 @@
 
 ## Function
 
-Combine multiple textures into one layer by layer using a merging function and a mask.
+Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
 
 ***
 
