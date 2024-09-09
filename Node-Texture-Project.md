@@ -1,10 +1,10 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/cc6ff109-3a33-44e6-95d3-0bc8857163fb)
+![image](https://github.com/user-attachments/assets/f28f1998-db51-45ad-a362-436e9f333426)
 
 ***
 
 ## Function
 
-Projects one or more textures on a mesh. Transforms a flat texture to a laid out version usable as texture for the input mesh. This node does not modify the mesh section or material.
+Projects one or more textures onto a mesh. Transforms a flat texture to a laid out version usable as texture for the input mesh. This node does not modify the mesh section or material.
 
 ***
 
