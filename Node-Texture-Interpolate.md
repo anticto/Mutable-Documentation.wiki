@@ -34,4 +34,4 @@ WARNING: The interpolation is always made between two consecutive texture indexe
 
 ## Output Pins
 
-**Texture:** Final texture. It is either a single texture from the input or the interpolation between any of two consecutive target indexes, depending on the chosen factor.
+**Texture:** Final interpolated texture.
