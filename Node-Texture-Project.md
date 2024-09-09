@@ -64,6 +64,6 @@ Illustration of fade angles, with texture results at the bottom. Left side has s
 
 ***
 
-Illustration of mask input pin, the texture used as mask on the right. The red projector is directly in front, covers the whole body, and has large fade angles that allow it to paint faces in all directions. but can only affect the hands and forearm, as defined in the mask.
+Illustration of the mask input pin, the texture used as mask is on the right screenshot. The red projector is directly in front, covers the whole body, and has large fade angles that allow it to paint faces in all directions. But can only affect the hands and forearm, as defined in the mask.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2f974ab1-2cab-4e19-8ab3-6ba0ddc44ee2)
