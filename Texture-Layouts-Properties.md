@@ -50,11 +50,23 @@ Blocks can be added and removed with the buttons in the toolbar. They can be sel
 
 The view can be zoomed with the mouse wheel, and panned by pressing the middle mouse button. A context menu that appears with right click contains an option to reset the view to the standard unit space 0,0 to 1,1 of the UV layout.
 
+The context button on the selected blocks has options to delete or duplicate them.
+
+<img width="616" alt="image" src="https://github.com/user-attachments/assets/aac72e5c-1aeb-482c-b7ab-91601178260f">
+
 ## Advanced properties
 
+### LOD Warning control
+
+When using automatically generated LODs, some algorithms may move the UVs and may place some vertices outside a block from LOD 0 that was correct. For those cases Mutable can automatically move that vertex back into the block, but by default it will generate a warning. This warnings can be supressed with the following options:
+
 * **Ignore Unassigned Vertices Warning** : Ignore this error when compiling the asset.
-* **First LOD to ignore** : Ignore compilation warnings from the specified LOD on. Only relevant if the previous check is toggled. This may be necessary with automatically generated LODs that move the UVs and may place some vertices outside a block.
+* **First LOD to ignore** : Ignore compilation warnings from the specified LOD on. Only relevant if the previous check is toggled. 
 
-Block priorities and reduction method.
+## Block Shrink Priorities
 
-Block masks.
+When using the **Fixed** packing strategy, some texture blocks may need to be shrunk to fit into the texture space. It is possible to specify which blocks to shrink first by setting blocks priorities. This can be done only for manually created blocks in the context menu that appears when they are selected and then right-clicked. The blocks with lower priority will be shrunk first.
+
+## Block Masks
+
+For some layout operations it is interesting to specify the faces that should belong to a block by using a texture mask. This texture mask can be specified with the **Block Mask** option of the context menu of the selected block.
