@@ -1,12 +1,10 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a8612499-d2d5-4a16-a8b3-6a391b24ef1e)
 
-***
 
 ## Function
 
 Defines a Mesh Section than can be part of instances of the Customizable Object. It contains a mesh, a material asset to render it and the runtime modifiable inputs to the material asset parameters.
 
-***
 
 ## Use Cases
 
@@ -14,7 +12,6 @@ Modify texture parameters of a material of the base object skeletal mesh, like m
 Modify texture parameters of a material of one of the child objects, like switching the albedo, normals, metallicity and roughness of a jacket to offer the option of leather or denim.
 Modify scalar or vector parameters of a material, like globally increasing the specular levels of a wet character.
 
-***
 
 ## Node Properties
 
@@ -38,7 +35,6 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 
 **Reference Texture **(Pin Viewer array texture asset)**:** Optional texture that defines the final texture configuration. If it's not set, it's considered to be the texture that is in the skeletal mesh of the same name and slot. The reference Texture is used as a source for some texture properties that Mutable doesn't modify, like LOD Bias, Texture Group, Mip Generation Settings, Max Texture Size, sRGB, Filter, Compression Settings, Dither Mip Map Alpha and others.
 
-***
 
 ## Input Pins
 
@@ -53,6 +49,7 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 **(scalar parameter name):**. Optional, when disconnected leaves this material texture parameter unaltered. The pin is hidden by default, visibility can be individually toggled in the Pin Viewer.
 
 (WARNING)It's not efficient to connect the output of an unaltered [[/w/mutable/unreal-engine-4/user-documentation/nodes/skeletal-mesh/|Skeletal Mesh Node]] texture **directly into the same texture parameter input pin** in a **Material Node** when it's not altered in any way in any other edit or extend material node. It only forces the texture to go through Mutable without modifying anything, using unnecessary memory and slowing down the operations on the other parameters that do actually change.
+
 This is ok, but wasteful:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/6e091797-d1ef-4486-a4ba-7605062f3419)
@@ -61,13 +58,11 @@ Doing it like this is more efficient:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/36dd07b6-97d4-4938-9274-ab3dca090924)
 
-***
 
 ## Output Pins
 
 **Material:** Result material, with all the provided input parameters modified when connected, at runtime if appliable. Disconnected input texture pins when the **Texture Parameters Mode** is **Passthrough** leave the parameters out of Mutable, with their values untouched.
 
-***
 
 ## Final texture properties taken from the reference texture
 
