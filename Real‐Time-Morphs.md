@@ -46,9 +46,8 @@ override is needed, a list of per skeletal mesh overrides can be specified.
 The skeletal mesh override value always has preference over the morph target
 override, so if a mesh does not need to override the morph target then the mesh
 name should not be in the list.
-![image](https://github.com/user-attachments/assets/a477fb8f-73a4-49a7-a492-839fd29b57ab)
 
-![Screenshot 2024-09-09 120705](https://github.com/user-attachments/assets/ab5b8ed9-85ff-447f-930f-0fd87199e164)
+![image](https://github.com/user-attachments/assets/a477fb8f-73a4-49a7-a492-839fd29b57ab)
 
 
 ## Additional considerations
