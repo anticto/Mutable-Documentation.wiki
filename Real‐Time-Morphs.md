@@ -14,7 +14,7 @@ the same name in multiple meshes composing the generated mesh, the morph
 targets will be merged so that all affected vertices will be driven by the same
 curve.
 
-## Morph tagret selection
+## Morph target selection
 
 ### SkeletalMesh Node
 The simples way to select which morphs targets need to be considered is in the
