@@ -1,6 +1,4 @@
 
-## Node Reference: List of Nodes
-
 #### Objects, Components and Mesh Sections
 - [[ Base Object | Node-Base-Object ]]
 - [[ Child Object | Node-Child-Object ]]
