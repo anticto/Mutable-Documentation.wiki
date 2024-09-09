@@ -4,13 +4,13 @@
 
 ## Function
 
-Combine multiple textures into one.
+Combine multiple textures into one layer by layer using a merging function and a mask.
 
 ***
 
 ## Use Cases
 
-[[/w/mutable/unreal-engine-4/user-documentation/create-color-patterns-masks/|Create a cloth pattern with independently modifiable colors mixed]]
+Create a shirt design with several independently modifiable patterns and colors.
 
 ***
 
