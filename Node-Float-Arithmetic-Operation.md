@@ -1,21 +1,37 @@
-![image](https://github.com/user-attachments/assets/9684c3ad-fc50-495b-b931-cff45f9dfc79)
+![image](https://github.com/user-attachments/assets/4dfcf119-54e5-44dc-a38c-a7c4f5c15ca0)
 
-Function
-Perform an arithmetic operation between two float.
+***
 
-Use Cases
-Combine two different masks into one, like adding a fraction of the roughness mask found under the sticker to add some surface detail.
+## Function
 
-Node Properties
+Perform an arithmetic operation between two floats.
 
-(dropdown)
+***
 
-Operation: Arithmetic operator that defines the process that will take place.
+## Use Cases
 
-Input Pins
-A: Color used as left operand.
+Transform input float parameters to values useful for customization.
 
-B: Color used as right operand.
+***
 
-Output Pins
-Result: Resulting color of applying the operator to the inputs A and B for each channel individually: R, G, B, and A.
+## Node Properties
+
+<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/e7bc6687-118b-487b-96bc-e1fe9152557a">
+
+(dropdown) 
+
+**Operation:** Arithmetic operator that defines the process that will take place.
+
+***
+
+## Input Pins
+
+**A:** Float used as left operand.
+
+**B:** Float used as right operand.
+
+***
+
+## Output Pins
+
+**Result:** Resulting float of applying the operator to the inputs A and B.
