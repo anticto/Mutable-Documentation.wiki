@@ -28,7 +28,17 @@ When using **Resizable** or **Fixed** as a strategy, the layout (and so its text
 
 ## Automatic blocks
 
-If not all the geometry is 
+When using **Resizable** or **Fixed** as a strategy, if not all the geometry is assigned to a block manually, the automatic block splitting will be used. This feature will create new blocks in addition to the ones created manually (if any). 
+
+* **Automatic Blocks Strategy** This is the strategy used to create new blocks.
+  * **Rectangles** : Create blocks using rectangles following the grid resolution. It will split the blocks as much as possible while triangles don't cross the grid boundaries. The result can be adjusting by adjusting the **Grid Size** property.
+  * **UV Islands** : Create blocks by analyzing the mesh topology and bounding triangle islands in UV space with rectangles following the grid. In addition it will generate texture masks for each island, since they may overlap in the grid. This strategy is more expensive on the CPU side. 
+
+* **Automatic Merge Blocks Strategy** This is relevant only if **UV Islands** is selected in the previous property. It controls how the initially generated blocks are merged into bigger blocks:
+  * **Merge child blocks** This option will make sure that if a UV island falls entirely inside the bounding rectangle of another one, it will be merged and will not have its own block.
+  * **Don't merge** No merging will happen once blocks are generated.
+
+* **Consolidate Blocks** This button in the layout editor can be used to turn the automatically generated blocks from the preview into manual blocks so further editing of their properties is possible.
 
 ## Advanced properties
 
