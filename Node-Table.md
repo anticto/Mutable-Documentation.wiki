@@ -113,7 +113,7 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
 > <img width="460" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
   
 * Default Material Instance:
-  * The default material instance must have the same parent than the instance set in the linked Material Node.
+  * The default material instance must have the same parent than the instance set in the linked Mesh Section Node.
   * All the materials instances of the same column must have the same material parent in common.
 
 > [!Note]   
