@@ -4,7 +4,7 @@
 ***
 
 ## Function
-Get access to the sections (also known as material slots) of a skeletal mesh and to each of the sections texture parameters.
+Get access to the mesh sections (also known as material slots) of a skeletal mesh and to each of the sections material's parameters.
 
 ***
 
@@ -19,17 +19,23 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/13fab766-32c6-4cfe-b162-8c34341a66f0">
 
-**Skeletal Mesh:** Skeletal mesh asset to import.
+**Skeletal Mesh:** Skeletal mesh asset to expose to the graph.
 
-**LODs **(array)**:** Shows all the LODs that the skeletal mesh has. It's informative, LODs added or removed here have no effect.
+**Anim Instance**
 
-**Materials **(LODs array item)(array)**:** Each material slot that exists for the current LOD will be listed here. It's informative, sections added or removed from here have no impact.
+**Anim Blueprint Slot Name**
 
-**Name **(Materials array item)**:** Name of the material slot. It's informative, sections cannot be renamed from here.
+**Animation Gameplay Tags**
+
+**Real Time Morph Targets**
+
+**Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [[ UV Layouts Properties | UV-Layouts-Properties ]] for details.
 
 **Show LODPins on Node **(LODs array item)**:** Toggles the appearance of the mesh output pins. Requires a node refresh to update the pins. When toggled off, for this LOD, material texture output pins are also hidden.
 
 **Show Texture Pins on Node **(LODs array item)**:** Toggles the appearance of the material textures output pins. Requires a node refresh to update the pins.
+
+**
 
 ***
 
@@ -38,7 +44,7 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 ***
 
-##Output Pins
+## Output Pins
 
 **(material name) Mesh:** The mesh section of the chosen skeletal mesh. One pin appears for each material slot in the mesh for each LOD in which it is active.
 
