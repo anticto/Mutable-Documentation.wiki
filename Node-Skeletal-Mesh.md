@@ -48,4 +48,4 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **(material name) Mesh:** The mesh section of the chosen skeletal mesh. One pin appears for each material slot in the mesh for each LOD in which it is active.
 
-**(material channel name):** The texture in this material channel of the chosen mesh. One pin appears under the corresponding mesh material slot for each filled channel if that LOD has Show Texture Pins on Node active. If it's a texture that will be connected directly to a [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/|Material Node]] and left unaltered, it's [[/w/mutable/unreal-engine-4/user-documentation/nodes/material/#rmniptwumc|more efficient to just leave it disconnected]].
+**(material channel name):** The texture in this material channel of the specified mesh. One pin appears under the corresponding mesh material slot for each channel if that LOD has Show Texture Pins on Node active.
