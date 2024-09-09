@@ -2,7 +2,7 @@
 
 ## Function
 
-Defines a cutting plane on a bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
+This modifier defines a cutting plane on a skeleton bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
 
 ## Use Cases
 
@@ -10,7 +10,9 @@ Have the option to cut any of the geometry that passes a certain point with a gr
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/08987cfb-006b-45f1-85cb-08ba09b1e3e5">
+This node is a modifier and has all the [[standard modifier properties|Node-Modifier-Properties]]. In addition to that, this node has the following properties:
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/03a4fbb1-c494-423b-9042-716a251de6bb">
 
 **Bone Name **(mesh bones dropdown)**:** Defines what bone the node works around. The mesh clip and morph will only modify mesh that receives influence from this bone.
 
