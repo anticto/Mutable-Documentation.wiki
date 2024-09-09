@@ -12,7 +12,7 @@ Change the weight of a mesh morph target.
 Change the shape of the nose.
 Change the shape of the moustache to adapt to the change of shape of the nose.
 
-Additionally the node can also deform physics bodies and skeletons similar to the to accommodate the new proportions of the resulting mesh.
+Additionally the node can also deform physics bodies and skeletons to accommodate the new proportions of the resulting mesh.
 This functionality, still experimental, is analogous to the [[Mesh Reshape Node | Node-Mesh-Reshape]]. In this case, the source mesh takes the 
 role of the base shape mesh and the target is the morphed mesh. A similar bone selection to the one in the Mesh Reshape Node can be found.
 
