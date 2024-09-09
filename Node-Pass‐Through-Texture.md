@@ -18,10 +18,10 @@ Override one of the textures of a mesh section's material.
 
 ![image](https://github.com/user-attachments/assets/43da951f-f5e5-47ea-a26e-a7373182b101)
 
-**Texture:** The original Texture asset that will be this node's source art.
+**Texture:** The original Texture asset that will be referenced in this node.
 
 ***
 
 ## Output Pins
 
-**Texture:** The Mutable Texture converted from the source art texture asset.
+**Texture:** The referenced texture.
