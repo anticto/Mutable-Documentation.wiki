@@ -4,11 +4,11 @@
 
 ## Function
 
-Allows the user to modify the texture's transform by changing its offset, scale and also rotation:
+Allows the user to modify the Mutable texture's transform by changing its offset, scale and also rotation:
 
   - **Offset (X and Y) :** Applies a delta over the texture's pixel positions. It displaces their position over the texture space.  Each unit means a full texture offset so -1 would produce the exact same output as 0 or 1 or 2. Then 0.5 would displace the texture half its size to X or/and Y, depending on the axis updated.
 
-  - **Scale (X and Y) :** Scales the whole texture linearly. A value of 0.5 produces an texture half the size of the original one filled with tiled data over it's periphery. A texture with scale 1 is visually identical to the provided texture. And an texture with scale -1 produces the mirrored original texture.
+  - **Scale (X and Y) :** Scales the whole texture linearly. A value of 0.5 produces a texture half the size of the original one filled with tiled data over it's periphery. A texture with scale 1 is visually identical to the provided texture. And an texture with scale -1 produces the mirrored original texture.
 
   - **Rotation :** Rotates the texture clockwise using the center as origin for the rotation. A value of 0 returns the same texture while a value of 0.5 rotates the texture half the way (180º). Each rotation unit represents a full texture rotation (360º).
 
@@ -21,13 +21,13 @@ Allows the user to modify the texture's transform by changing its offset, scale 
 
   - You want to provide the user the capacity of scaling down and rotating a pattern you have provided for your character creation system. You also want it to automatically tile over itself.
 
-Bellow is presented a simple example where all three types of values are changed on an example texture. It may help you to get a practical understanding about how the node works and how to interact with it: 
+Bellow a simple example is presented where all three types of values are changed on an example texture. It may help you to get a practical understanding about how the node works and how to interact with it: 
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/f287d6fd-7da9-4cbd-9c8f-c3d270951bd0)
 
 (NOTE) Missing pixel data due to scaling, offsetting or rotating the texture is **automatically filled with tiled data** from the texture being worked on. Shown on the texture above on point 2 and 3.
 
-(NOTE) Something to remark is that **the resolution of the texture does not get modified but the contents of it do**. So, the output texture will have the same resolution of the original texture if, for example, we scale it.
+(NOTE) Something to highlight is that **the resolution of the texture does not get modified but the contents of it do**. So, the output texture will have the same resolution of the original texture if, for example, we scale it.
 
 ***
 
