@@ -12,7 +12,7 @@ Creates a flat color texture from the color provided.
 
 ## Use Cases
 
-[[/w/mutable/unreal-engine-4/user-documentation/create-projected-tattos-stickers/#rcptstm|Get a flat color customizable at runtime to use as tatoo together with a mask for its shape]]
+Create a flat color texture with the color determined from user input, then blend with a mask texture to make a colored decal to project onto the character.
 
 ***
 
