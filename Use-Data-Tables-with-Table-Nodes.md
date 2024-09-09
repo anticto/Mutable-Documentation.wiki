@@ -97,6 +97,12 @@ We could also use a float variable to control some float parameters of the mater
 
 ![image26](https://github.com/anticto/Mutable-Documentation/assets/69459179/b7969d4f-1456-4bf6-a9dd-aa727e248e92)
 
+> [!Note]
+> We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
+
+<img width="500" src="https://github.com/user-attachments/assets/3c8e1160-8936-42c9-80dc-9d0f62fc966c">
+<img width="500" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
+
 #### Results
 <img width="928" alt="image3" src="https://github.com/anticto/Mutable-Documentation/assets/69459179/f474cbb2-024b-4483-811d-948634366b86">
 
@@ -145,10 +151,5 @@ Once we have added these new variables, we can fill the information in the Data 
 > We can have more than one column of each type in our Data Tables.
 
 ![image11](https://github.com/anticto/Mutable-Documentation/assets/69459179/01314a4d-5a5b-4072-9540-61b537024e08)
-
-## Shortcuts
-We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
-
-<img width="500" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
 
 
