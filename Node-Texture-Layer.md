@@ -34,7 +34,7 @@ Create a shirt design with several independently modifiable patterns and colors.
 
 **Layer (index):** Texture **or color** that is blended with the effect chosen at the node property with the same index. One appears for each element in the Layers array node property.
 
-(WARNING)**This texture pin is special, it can also take Color input directly.** If the input of this pin is the result of a [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-from-color/|texture from color node]], passing the color directly improves performance!
+(WARNING)**This texture pin is special, it can also take Color input directly.** If the input of this pin is the result of a [Texture From Color node](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-From-Color), passing the color directly improves performance!
 This is okay:
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7e227e5d-9a2c-43b1-b205-f30cac446a8a)
