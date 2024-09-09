@@ -53,7 +53,7 @@ Generate multiple variations of a garment with a single node since this node all
 
 * **UV Channel:** UV channel from the mesh section to edit in the layout editor.
 
-* **Layout Editor:** This widget allows the user to edit the layout of the selected Mesh Section. The UVs previsualized in the widget are the UV of the Default Mesh (the one set in the Structure Asset). You can find more information of how the layout editor works in the [[UV Layout Properties | UV-Layouts-Properties]] section.
+* **Layout Editor:** Widget that allows users to edit the UV layout of the previously selected Mesh Section. The UVs previsualized in the widget are the UV of the Default Mesh (the one set in the Structure Asset). You can find more information of how the layout editor works in the [[UV Layout Properties | UV-Layouts-Properties]] section.
 
 ---
 
