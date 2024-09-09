@@ -4,7 +4,7 @@
 
 ## Function
 
-Add a texture to the graph. 
+Add a Mutable texture to the graph. The texture will be converted to Mutable's own storage format, the original texture asset won't be included in in the packaged game. It will be possible to modify the texture in-game.
 
 ***
 
@@ -12,6 +12,7 @@ Add a texture to the graph.
 
 Override one of the textures of a material.
 Define a mask to restrict other modifications.
+Perform texture operations to generate a new customized texture.
 
 ***
 
