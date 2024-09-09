@@ -52,4 +52,4 @@ It represents the morphing plane location and rotation, and allows allows modifi
 
 ## Output Pins
 
-**Material:** Material modifier that activates with the Customizable Object it is connected to, but cuts any Material in any customizable object in the same hierarchy that has any of the same tags defined. This modifier morphs any affected mesh past the morphing plane to target the cutting ellipse, and deletes any face that is fully past the cutting ellipse, along with any dangling edges and vertices left after the face deletion.
+**Material:** A modifier that cuts modified mesh sections with a plane and then morphs nearby mesh according to the parameters.
