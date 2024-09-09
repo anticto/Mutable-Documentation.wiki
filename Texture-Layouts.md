@@ -1,4 +1,4 @@
-As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], in Mutable, UV layouts of every mesh can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of what it can do.
+As introduced in the [[ Basic Concepts page | Basic-Concepts#texture-layouts ]], UV layouts of every mesh can be managed by Mutable to optimize its use. They can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of what it can do.
 
 # Texture and Mesh Section merge
 
