@@ -1,27 +1,27 @@
-(![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/31be946b-b8fa-40d2-980b-b9c8672dce05)
+![image](https://github.com/user-attachments/assets/2337bf8f-d6ea-4621-a8fc-4716f0f6face)
 
 ***
 
 ## Function
 
-Turns a base texture into black and white using a threshold.
+Turns a Mutable base texture into a black and white one by using a threshold.
 
 ***
 
 ## Use Cases
 
-With a greyscale texture, mask part of a mesh by adjusting a float parameter. This could be used to increase or decrease the amount of dirt in a mesh.
+Using a grayscale texture as input, mask part of a mesh by adjusting a float parameter. This could be used to increase or decrease the amount of dirt in a mesh.
 
 ***
 
 ## Input Pins
 
-**Base Texture:** Base texture to multiply.
+**Base Texture:** Base texture to binarise.
 
-**Threshold:** Greyscale color, with 0 as white and 1 as black.
+**Threshold:** Grayscale value from 0 to 1 at which the base texture will be binarised.
 
 ***
 
 ## Output Pins
 
-**Texture:** Base texture with the colors multiplied, channel by channel, by a greyscale Color.
+**Texture:** The binarized texture.
