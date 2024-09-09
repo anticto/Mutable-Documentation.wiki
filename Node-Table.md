@@ -91,10 +91,30 @@ A pin will be generated for each column of the provided Data Table.
 ## Working with Table Nodes.
 There are some thing that users must know before start using Table Nodes:
 
-* **Struct Default Values**: If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is taken from the default values:
-  * Default Skeletal Mesh (or Static Mesh): This mesh determines which properties must be the same for all the Skeletal Meshes of the same column, which are:
-    * Number of LODs
-    * Number of Materials
-    * Mesh section structure (Mesh sections must be in the same position)
-    * Same Layout block Structure. The UVs of default mesh are the ones visible in the Layout Editor of the Table Node.
+### Struct Default Values**: 
+If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from this default values:
+
+* The Default Skeletal Mesh (or Static Mesh) determines which properties must be the same for all the Skeletal Meshes of the same column:
+  * Number of LODs
+  * Number of Materials
+  * Mesh section structure (Mesh sections must be in the same position)
+  * Same Layout block Structure. The UVs of default mesh are the ones visible in the Layout Editor of the Table Node.
+* The Default Texture determines the final properties of the textures Generate by Mutable:
+  * Texture Size
+  * Texture Format
+  * LODBias
+
+> [!Note]
+> We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
+>
+> <img width="500" src="https://github.com/user-attachments/assets/3c8e1160-8936-42c9-80dc-9d0f62fc966c">
+> <img width="460" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
+  
+* Default Material Instance:
+  * The default material instance must have the same parent than the instance set in the linked Material Node.
+  * All the materials instances of the same column must have the same material parent in common.
+
+> [!Note]   
+> If we need to use instances that have a different parent, we have to check the option **Disable Table Materials Parent Check** (Compile Options section). If we check that option we have to be sure that the material parameters that are going to be modified have the **exact** same name in all the parent materials.
+> <img width="500" src="https://github.com/user-attachments/assets/4aad008d-ddad-4901-84d1-7cf03946943e">
 
