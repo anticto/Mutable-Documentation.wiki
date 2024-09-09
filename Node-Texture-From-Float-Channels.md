@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9fd51682-c743-4d35-b22a-a28bb02118d6)
+![image](https://github.com/user-attachments/assets/10d30c15-d6cd-4d60-bce5-1bf72e6c54d5)
 
 ***
 
@@ -7,12 +7,6 @@
 Creates a flat color texture from the float channels provided.
 
 (NOTE) Mutable will automatically create a texture with a resolution or another depending on the operation the texture is being used for. 
-
-***
-
-## Use Cases
-
-[[/w/mutable/unreal-engine-4/user-documentation/create-projected-tattos-stickers/#rcptstm|Get a flat color customizable at runtime to use as tatoo together with a mask for its shape]]
 
 ***
 
