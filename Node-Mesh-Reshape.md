@@ -35,10 +35,10 @@ reuse it for all other body shapes.
 ![image](https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5)
 
 
-In the properties panel a selection of what is affected can be specified. Vertices,
+In the properties panel a selection of what the node will affect can be specified. Vertices,
 skeleton bones and physics bodies.  In addition, a selection of which bones and
-physics bodies are affected can be chosen. Here physics bodies are selected by the bone 
-name to withthey are attached.  
+physics bodies to deform can be chosen. Here physics bodies are selected by the bone 
+name to which they are attached.  
 
 Sometimes the generated meshes may loose some quality in the re-targeting
 process,  options to apply laplacian smoothing and recompute normals can be
