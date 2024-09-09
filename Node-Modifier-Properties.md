@@ -4,6 +4,7 @@ All modifiers have a common set of properties:
 
 <img width="393" alt="image" src="https://github.com/user-attachments/assets/3bd53257-3885-44ce-8f66-0a6429c9896d">
 
+
 * **Required Tags** : Is a list of tags that other nodes must have so that the effect of this modifier is applied to them. If a modifier has no tags, it will not affect anything.
 * **Multiple Tag Policy**: Decides what to do when more than one tag appears in the above list.
   * **Only One Required** : As long as the other node has any of the tags in Required Tags, the modifier will be applied to it.
