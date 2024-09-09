@@ -37,7 +37,7 @@ Create a shirt design with several independently modifiable patterns and colors.
 (WARNING)**This texture pin is special, it can also take Color input directly.** If the input of this pin is the result of a [Texture From Color node](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-From-Color), passing the color directly improves performance!
 This is okay:
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7e227e5d-9a2c-43b1-b205-f30cac446a8a)
+![image](https://github.com/user-attachments/assets/4d40f523-96b2-4d70-aa38-9ff3d4bc3db2)
 
 But this is perfect, as it gives more performance:
 
