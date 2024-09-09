@@ -15,6 +15,13 @@ These properties appear in the [[ Skeletal Mesh Node | Node-Skeletal-Mesh ]] and
 * **UV Channel** each mesh section may have several UV channels, and with this property you can select which one you are editing.
 
 * **Layout Strategy** is the main layout setting:
-  * **Overlay** will leave the UV coordinates untouched. When merging mesh sections they will overlap.
-  * **Resizable** will pack the layout blocks and extend the textures as much as necessary when blocks don't fit in the texture space.
-  * **Fixed** will also pack the layout blocks and extend the textures but only up to a grid size specified in **Max Grid Size** (see below). From there on, the texture blocks will be shrunk so that all of them can be packaged.
+  * **Overlay** will leave the UV coordinates untouched. When merging mesh sections they will overlap. This is useful if you have planned your assets so that they don't have texture layout conflicts, for instance reserving space for each mesh part that can be swapped. Mutable will not do any texture layout optimization and will not modify the textures that use this channel.
+  * **Resizable** will pack the layout blocks and extend the textures as much as necessary when blocks don't fit in the texture space. This is useful when the contents of the textures using this layout can change a lot. The final textures may be larger or smaller than the source assets.
+  * **Fixed** will also pack the layout blocks and extend the textures but only up to a grid size specified in **Max Grid Size** (see below). From there on, the texture blocks will be shrunk so that all of them can be packaged. This is useful to ensure a texture budget is not exceeded when assets have not been planned for it.
+
+When using **Resizable** or **Fixed** as a strategy, the layout (and so its textures) will be split in blocks. This can be done manually, by creating the blocks in the **Layout** block editor, automatically following various strategies, or a mix of the two (define some manual blocks and the rest will be split automatically). There are two restrictions:
+
+* All vertices must be assigned to a block. Otherwise, Mutable wouldn't know what to do with them and would end in random blocks.
+* In UV texture space, faces cannot cross the limits of a block. Otherwise some vertices of a face would move to different places stretching the face across the texture.
+
+
