@@ -7,8 +7,8 @@ This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
 
-Once enabled, any selected morph target present in any skeletal mesh participating on a
-generated mesh will be added to that mesh. If a morph target is present with
+Once enabled, any selected morph target present in a skeletal mesh participating of a
+generated mutable skeletal mesh will be added to that mesh. If a morph target is present with
 the same name in multiple meshes composing the generated mesh, the morph
 targets will be merged so that all affected vertices will be driven by the same
 curve.
