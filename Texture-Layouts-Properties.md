@@ -24,8 +24,6 @@ When using **Resizable** or **Fixed** as a strategy, the layout (and so its text
 * All vertices must be assigned to a block. Otherwise, Mutable wouldn't know what to do with them and would end in random blocks.
 * In UV texture space, faces cannot cross the limits of a block. Otherwise some vertices of a face would move to different places stretching the face across the texture.
 
-## Creating layout blocks
-
 ## Automatic blocks
 
 When using **Resizable** or **Fixed** as a strategy, if not all the geometry is assigned to a block manually, the automatic block splitting will be used. This feature will create new blocks in addition to the ones created manually (if any). 
@@ -39,6 +37,18 @@ When using **Resizable** or **Fixed** as a strategy, if not all the geometry is 
   * **Don't merge** No merging will happen once blocks are generated.
 
 * **Consolidate Blocks** This button in the layout editor can be used to turn the automatically generated blocks from the preview into manual blocks so further editing of their properties is possible.
+
+## Layout Blocks Editor
+
+The Layout Blocks editor widget shows a mesh section UV channel and has the tools necessary to create blocks manually and see previews of the automatically created blocks.
+
+* Manually created blocks will appear in yellow, and will contain a know to resize them. 
+* The currently selected manually created blocks are shown in blue. They also have a context menu with additional properties when right-clicked. See the Advanced Properties section below for more information.
+* Automatically created blocks will appear in grey, and cannot be edited. If they contain a texture mask, it will be shown in red over the masked UV faces.
+
+Blocks can be added and removed with the buttons in the toolbar. They can be selected by right clicking or dragging with the right button to do a rectangle selection.
+
+The view can be zoomed with the mouse wheel, and panned by pressing the middle mouse button. A context menu that appears with right click contains an option to reset the view to the standard unit space 0,0 to 1,1 of the UV layout.
 
 ## Advanced properties
 
