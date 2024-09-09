@@ -91,7 +91,7 @@ Each Group has a Group Type which can be one of the followings:
 
 ## Components
 
-A single CustomizableObject can generate multiple Actor Components. Parameters can affect multiple components at the same time but also can conditionally enable them. To create multiple components see existing [Node Components](Node-Reference#objects-components-and-mesh-sections).
+A single CustomizableObject can generate multiple Actor Components. Parameters can affect multiple components at the same time but also can conditionally enable them. To create multiple components see existing [components nodes](Node-Reference#objects-components-and-mesh-sections).
 
 ### Reference Skeletal Mesh
 
