@@ -4,7 +4,7 @@
 
 ## Function
 
-Creates a flat color texture from the color provided.
+Creates a flat color Mutable texture from the color provided.
 
 (NOTE) Mutable will automatically create a texture with a resolution or another depending on the operation the texture is being used for. 
 
