@@ -1,7 +1,7 @@
 # RealTime Morph targets
 
 ## Overview
-In addition to support baked morphs [See Morph Node], Mutable can also add
+In addition to support baked morphs [[Morph Node | Node-Mesh-Morph]] Mutable can also add
 regular morph targets to the generated meshes. 
 
 This feature needs to be enabled per CutomizableObject in its compilation
@@ -56,5 +56,5 @@ The realtime morphs targets that will end in the mutable generated meshes are
 regular SkeletalMesh morph targets and so the same workflows apply. For example, to
 check which morphs are being used for a particular CustomizableObjectInstance
 the best option would be to inspect the SkeletalMesh generated using the
-unreal SkeletalMesh viewer Morph Target Preview tab. 
+SkeletalMesh viewer Morph Target Preview tab. 
 
