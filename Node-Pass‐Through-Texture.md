@@ -16,7 +16,7 @@ Override one of the textures of a mesh section's material.
 
 ## Node Properties
 
-![image](https://github.com/user-attachments/assets/43da951f-f5e5-47ea-a26e-a7373182b101)
+![image](https://github.com/user-attachments/assets/9bc1f76b-504b-4b5b-acd5-944e1adf7d5b)
 
 **Texture:** The original Texture asset that will be referenced in this node.
 
