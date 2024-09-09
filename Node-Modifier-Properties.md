@@ -10,4 +10,8 @@ All modifiers have a common set of properties:
   * **Only One Required** : As long as the other node has any of the tags in Required Tags, the modifier will be applied to it.
   * **All Required** : The other node must have all the tags listed in this modifier in order to get its effect applied. It can have additional unrelated tags though.
 
+Tags can be added by pressing the "plus" button and typing its name. A list of existing tags related to the current asset will appear as filtered suggestions.
+
+Tags can be removed by pressing the "minus" button next to their name. 
+
 
