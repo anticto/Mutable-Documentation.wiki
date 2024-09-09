@@ -18,7 +18,7 @@ Define a mask to restrict other modifications.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bf407458-bd84-4d0d-908e-ce5c8bd0ec0e">
+![image](https://github.com/user-attachments/assets/43da951f-f5e5-47ea-a26e-a7373182b101)
 
 **Texture:** The original Texture asset that will be this node's source art.
 
