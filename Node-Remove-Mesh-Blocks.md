@@ -1,5 +1,5 @@
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/90fc4c3a-b76d-4e24-88ab-174068647d3c)
+<img width="143" alt="image" src="https://github.com/user-attachments/assets/38bcd5f5-4946-4681-b153-c1b56d65c65a">
 
 ## Function
 Remove all the geometry in the chosen UV layout blocks from a mesh section.
