@@ -4,8 +4,8 @@
 
 ## Function
   
-This modifier defines a deformation from a mesh to the clip shape mesh where the clip shape dictates the amount of deformation to apply to the vertices. 
-Vertices in the affected meshes are attached to the clip shape mesh surface using the selected bind method. Then the Uv Y coordinate value of the clip shape mesh at the point of attachment (interpolated) is used to vary the amount of deformation. Form 0, where the vertices will remind untouched to, 1 where the vertices will move to the position of the attachment point, interpolating linearly for values in-between. Additionally, all triangles from the original mesh attached to a part of the surface with a deform value of 1, an thus touching the clip shape surface, will be clipped. 
+This modifier defines a deformation from a mesh to the Clip Shape where the Clip Shape dictates the amount of deformation to apply to the vertices. 
+Vertices in the affected meshes are attached to the Clip Shape surface using the selected bind method. Then the Uv Y coordinate value of the Clip Shape at the point of attachment (interpolated) is used to vary the amount of deformation. Form 0, where the vertices will remind untouched to, 1 where the vertices will move to the position of the attachment point, interpolating linearly for values in-between. Additionally, all triangles from the affected mesh attached to a part of the Clip Shape surface where the deform value is 1, touching the Clip Shape, will be clipped. 
 
 ## Use Cases
 
