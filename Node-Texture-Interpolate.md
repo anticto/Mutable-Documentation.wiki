@@ -10,7 +10,7 @@ Change between textures gradually, allowing to fully apply one texture, the next
 
 ## Use Cases
 
-[[/w/mutable/unreal-engine-4/user-documentation/how-to/interpolate-between-textures/|Make a character get more sunburnt as they spend time under the scorching sun.]]
+Smoothly change between textures, for instance to let the user customize the character's skin tone.
 
 ***
 
