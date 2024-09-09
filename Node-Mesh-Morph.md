@@ -12,6 +12,10 @@ Change the weight of a mesh morph target.
 Change the shape of the nose.
 Change the shape of the moustache to adapt to the change of shape of the nose.
 
+Additionally the node can also deform physics bodies and skeletons similar to the to accommodate the new proportions of the resulting mesh.
+This functionality, still experimental, is analogous to the [[Mesh Reshape Node | Node-Mesh-Reshape]]. In this case, the source mesh takes the 
+role of the base shape mesh and the target is the morphed mesh. A similar bone selection to the one in the Mesh Reshape Node can be found.
+
 ***
 
 ## Node Properties
@@ -19,6 +23,14 @@ Change the shape of the moustache to adapt to the change of shape of the nose.
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/b8ccac50-788b-42c5-aba8-2b5e407baceb">
 
 **(Morph Targets dropdown):** Morph target from the input mesh that will be changed.
+
+**(Reshape Skeleton):** Experimental. Weather or not the skeleton should be morphed.
+
+**(Reshape Physics Volumes):** Experimental. Morph target from the input mesh that will be changed.
+
+**(Bones To Deform):** Experimental. Selection of bones that will be affected if ReshapeSkeleton is enabled.
+
+**(Physics Bodies To Deform):** Experimental. Selection of physics bodies that will be affected if Reshape Physics Volumes is enabled. 
 
 ***
 
