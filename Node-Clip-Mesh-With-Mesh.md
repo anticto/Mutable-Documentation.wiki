@@ -21,6 +21,8 @@ This node is a modifier and has all the [[standard modifier properties|Node-Modi
 
 The CO Preview widget in the UI will display the currently set input Clip Mesh together with a 3D transform widget that can be used fort adjustment.
 
+<img width="325" alt="image" src="https://github.com/user-attachments/assets/bcb3b14f-0b75-4cfc-94b4-e68873e6cfa5">
+
 ## Input Pins
 
 **Clip Mesh:** Skeletal or Static mesh defining the volume that encapsulates everything that needs to be deleted.
