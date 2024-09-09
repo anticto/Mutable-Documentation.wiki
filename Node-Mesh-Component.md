@@ -5,12 +5,6 @@
 ## Function
 Represents a Skeletal Mesh Component with a Mutable generated Skeletal Mesh. 
 
-Mutable represents the following engine concepts with graph nodes:
-* **Skeletal Mesh Component**: Represented by this a Mesh Component or Passthrough Mesh Component node.
-    * **Skeletal Mesh**: Mutable's dynamically generated Skeletal Mesh.
-        * **LOD**: Represented by a LOD pin.
-            * **Section**: Represented by a Mesh Section node.
-
 Mutable will automatically populate Skeletal Meshes in existing Skeletal Mesh Components if they are tagged with a _UCustomizableSkeletalComponent_ or a _UCustomizableObjectInstanceUsage_. Here you can see an example UActor Blueprint configuration:
 
 <img width="625" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a">
