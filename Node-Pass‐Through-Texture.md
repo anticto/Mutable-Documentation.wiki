@@ -4,7 +4,7 @@
 
 ## Function
 
-Add a pass-through texture to the graph. The texture asset will be referenced from Mutable, the original texture asset will be included in in the packaged game. It won't be possible to modify the texture in-game, just switch it with other pass-through textures in switch or variation nodes.
+Add a pass-through texture to the graph, it can be any type of texture. The texture asset will be just referenced from Mutable and its contents not accessed, the original texture asset will be included in in the packaged game. It won't be possible to modify the texture in-game, just switch it with other pass-through textures in switch or variation nodes.
 
 ***
 
