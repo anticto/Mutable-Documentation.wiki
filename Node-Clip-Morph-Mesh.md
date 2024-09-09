@@ -1,18 +1,12 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/7378e2e6-4624-467f-a9eb-c2a12a97f1ce)
-
-***
+<img width="131" alt="image" src="https://github.com/user-attachments/assets/95d366e3-ceb9-44b3-8a26-8b4039148a60">
 
 ## Function
 
 Defines a cutting plane on a bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
 
-***
-
 ## Use Cases
 
 Have the option to cut any of the geometry that passes a certain point with a graceful cutting line, like putting any long pants inside the boots, or putting any upper clothes inside the jeans waist.
-
-***
 
 ## Node Properties
 
@@ -46,15 +40,17 @@ Have the option to cut any of the geometry that passes a certain point with a gr
 
 (WARNING)If the volume between morphing plane and the cutting ellipse does not contain vertices, this effect is not noticeable, as it cannot act on anything. For it to show up, it may be necessary to increase the Morph Length node property and fine tune the morphing plane location or to increase the geometry detail around the morphed area.
 
-***
-
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9767ae74-db72-49c7-9f3b-36518038f814">
-
-**(3D gizmo):** Represents the morphing plane location and rotation, and allows allows modification of its location and rotation. The plane defined is limitless, so its scale can't be changed: the node influence ends only when the mesh is not bound to the chosen bone. It also shows a red circle representing the cutting ellipse that defines the morph destination and the cutting plane, but its shape and distance from the morphing plane are modified through the Node Properties, not here.
 
 (WARNING)The geometry to modify needs to have an influence from the chosen bone. If the need arises to move the plane too far, it is be better to choose a bone closer to the destination to avoid artifacts.
 
-***
+## Preview
+
+The editor Preview window will show the planes and ellipse defined in the parameters together with a 3D gizmo that can transform them. 
+
+It represents the morphing plane location and rotation, and allows allows modification of its location and rotation. The plane defined is limitless, so its scale can't be changed: the node influence ends only when the mesh is not bound to the chosen bone. It also shows a red circle representing the cutting ellipse that defines the morph destination and the cutting plane, but its shape and distance from the morphing plane are modified through the Node Properties, not here.
+
+<img width="299" alt="image" src="https://github.com/user-attachments/assets/f46e2e13-4436-481b-98c1-a6d9c82c23f9">
 
 ## Output Pins
 
