@@ -10,7 +10,7 @@ Expose a texture parameter from the Customizable Object. This allows to use any 
    
     UCustomizableSystemImageProvider
 
-IMPORTANT: This feature has a higher performance cost than compile time textures. See more [/w/mutable/image-parameters/](https://github.com/anticto/Mutable-Documentation/wiki/here).
+IMPORTANT: This feature has a higher performance cost than compile time textures. 
 
 ***
 
