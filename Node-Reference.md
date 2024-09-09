@@ -28,7 +28,7 @@
 - [[ Pose Mesh | Node-Pose-Mesh ]]
 
 #### Modifiers
-- [[ Common Modifier Properties | Node-Modifier ]]
+- [[ Node Modifier Properties | Node-Modifier-Properties ]]
 - [[ Edit Mesh Section | Node-Edit-Mesh-Section ]]
 - [[ Extend Mesh Section | Node-Extend-Mesh-Section ]]
 - [[ Morph Mesh Section | Node-Morph-Mesh-Section ]]
