@@ -10,6 +10,12 @@ Creates a flat color texture from the float channels provided.
 
 ***
 
+## Use Cases
+
+Create a flat color texture with the color determined from independent float sliders controlled by user input, then blend with a mask texture to make a colored decal to project onto the character.
+
+***
+
 ## Input Pins
 
 **R:** The red channel of the texture.
