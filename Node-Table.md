@@ -104,6 +104,7 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
   * Texture Size
   * Texture Format
   * LODBias
+  * UTexture2DArrays set automatically the texture pin to Passthrough and can't be changed.
 
 > [!Note]
 > We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
