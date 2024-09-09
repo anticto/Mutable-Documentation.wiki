@@ -20,10 +20,10 @@ Define a mask to restrict other modifications.
 
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bf407458-bd84-4d0d-908e-ce5c8bd0ec0e">
 
-**Texture:** Texture asset that will be this texture output.
+**Texture:** The original Texture asset that will be this node's source art.
 
 ***
 
 ## Output Pins
 
-**Texture:** Texture value defined by this node.
+**Texture:** The Mutable Texture converted from the source art texture asset.
