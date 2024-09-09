@@ -16,13 +16,13 @@ Create a shirt design with several independently modifiable patterns and colors.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/6325ddcc-b06a-416a-94d1-56c213d8b6b9">
+![image](https://github.com/user-attachments/assets/2c08fce0-64d4-446a-afdb-0a1eeec5402f)
 
 **Layers **(array)**:** Add one for each texture to blend to the base texture.
 
 **Effect **(array element blend mode dropdown)**:** Blend mode that is used to mix this layer with the rest. It's applied to the result of blending the previous layers with the base texture. Layers with smaller indexes are blended first.
 
-(WARNING)If the blend mode is "Modulate", and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
+(WARNING)If the blend mode is "Modulate" and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
 
 (NOTE)To apply an effect to a single channel, use the [[https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/nodes/texture-to-channels/ | Texture To Channels ]] and [[ https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/nodes/texture-from-channels/ | Texture From Channels ]] nodes as seen in the following example:
 
