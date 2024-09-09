@@ -53,7 +53,7 @@
 - [[ Texture Project | Node-Texture-Project ]]
 - [[ Texture Color Map | Node-Texture-Color-Map ]]
 - [[ Texture Transform | Node-Texture-Transform ]]
-- [[ Passthrough Texture | Node-Passthrough-Texture ]]
+- [[ Pass-Through Texture | Node-Pass-Through-Texture ]]
 
 #### Projectors
 - [[ Projector Constant | Node-Projector-Constant ]]
