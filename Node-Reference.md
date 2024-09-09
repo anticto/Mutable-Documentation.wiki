@@ -12,7 +12,7 @@
 - [[ Copy Mesh Section | Node-Copy-Mesh-Section ]]
 
 #### Meshes
-- [[ Texture UV Layout Properties | Texture-Layouts-Properties ]]
+- [[ UV Layout Properties | UV-Layouts-Properties ]]
 - [[ Skeletal Mesh | Node-Skeletal-Mesh ]]
 - [[ Static Mesh | Node-Static-Mesh ]]
 - [[ Mesh Morph | Node-Mesh-Morph ]]
