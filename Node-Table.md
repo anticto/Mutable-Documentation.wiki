@@ -91,7 +91,7 @@ A pin will be generated for each column of the provided Data Table.
 ## Working with Table Nodes.
 There are some thing that users must know before start using Table Nodes:
 
-### Struct Default Values**: 
+#### Struct Default Values: 
 If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from this default values:
 
 * The Default Skeletal Mesh (or Static Mesh) determines which properties must be the same for all the Skeletal Meshes of the same column:
