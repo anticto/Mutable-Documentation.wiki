@@ -4,17 +4,17 @@
 
 ## Function
 
-Inverts the colors of a texture.
+Inverts the colors of a Mutable texture.
 
 ***
 
 ## Use Cases
 
-Allows to invert the colors of a texture getting the opposite color. This node can invert a mask.
+Invert the colors of a texture getting the opposite color. For example this node can invert a mask.
 
-(NOTE) When this node's output is used on a constant and only used within a single Customizable Object, this node has the same performance than a manually inverted texture.
+(NOTE) When this node's output is used on a constant node (does not depend on input parameters) and only used within a single Customizable Object, this node has the same performance as manually inverting the source art in an external image editing application.
 
-(WARNING) When the node output is used in some non-constant operation, the node uses less memory and more CPU than a manually inverted texture.
+(WARNING) When the node output is used in a non-constant operation, the node uses less memory and more CPU than a manually inverted texture.
 
 ***
 
@@ -26,4 +26,4 @@ Allows to invert the colors of a texture getting the opposite color. This node c
 
 ## Output Pins
 
-**Texture:** Base texture with the colors inverted, channel by channel.
+**Texture:** Final texture with the colors inverted, channel by channel.
