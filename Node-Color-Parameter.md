@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b04133e4-48c7-409d-a8db-37052005f42a)
+![image](https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2)
 
 ***
 
@@ -9,7 +9,7 @@ Expose a runtime modifiable color parameter from the Customizable Object.
 ***
 
 ## Use Cases
-[[/w/mutable/unreal-engine-4/user-documentation/create-projected-tattos-stickers#rhttpcp|Allow complete freedom when choosing the tatoo color.]]
+Let the user freely choose the color of a shirt at runtime.
 
 ***
 
