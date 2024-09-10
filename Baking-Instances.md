@@ -1,11 +1,11 @@
-= Why
+# Why
 
 The main goal of Mutable is to build dynamic objects at game runtime. However, it is also useful to be able to build these objects in the editor, and convert them to standard Unreal Engine assets (SkeletalMeshes, Materials and Textures). Possible uses for this are:
 * Production of **marketing materials** in other tools. From Unreal you can export these assets and import them in other content creation tools for the creation of cinematic videos, offline renders, etc.
 * **Debugging** your object. You can examine a baked instance in standard Unreal Editor tools to better understand the effect of Mutable and try to pinpoint inefficiencies in your object. 
 * **Mutable as a production tool**. Some projects use Mutable purely offline at game content creation time, generating final characters for their games.
 
-= How
+# How
 
 Instances can be baked from the **Bake Instance** button in any Mutable Preview panel. These currently include the CustomizableObject Editor and the CustomizableInstance Editor.
 
