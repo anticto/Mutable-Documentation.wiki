@@ -38,6 +38,8 @@ To open it, just double-click on any CustomizableObject asset in the Content Bro
 
 The main UI of the editor looks like this:
 
+<img width="1548" alt="image" src="https://github.com/user-attachments/assets/d0cc2239-6f76-4a48-b98f-54d5309dbb93">
+
 ![image](https://user-images.githubusercontent.com/7405808/226858319-2455b637-9ab2-4f10-a696-3460db680d87.png)
 
 The main panels of this interface are:
