@@ -6,7 +6,7 @@ As an example lets imagine a character bracelet. In the top LOD used during clos
 
 ## Defining the levels of detail of an object
 
-The LODs can be defined in the different object nodes in a diagram. The most important location is the [Mesh Component](Node-Mesh-Component) node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in the [Mesh Component](Node-Mesh-Component) nodes: if a base object defines 2 LODs, there is no point on defining 3 on the child object, and the LODs beyond 2 will be ignored.
+The LODs can be defined in the different nodes in the graph. The most important location is the [Mesh Component](Node-Mesh-Component) node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in the [Mesh Component](Node-Mesh-Component) nodes: if a base object defines 2 LODs, there is no point on defining 3 on the child object, and the LODs beyond 2 will be ignored.
 
 The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. 
 
