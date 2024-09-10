@@ -16,9 +16,7 @@ Define constant color inputs to use on other operations, like defining the red a
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/1089f1fa-dbff-4ef0-86ce-dbca704d85d6">
-
-(color picker) 
+![image](https://github.com/user-attachments/assets/9c01ff67-60c7-441b-8c15-1ae16540fd24)
 
 **Value:** Visual representation of the currently defined color. It's a color picker that allows choosing a color directly on the RGB wheel.
 **R:** Value for the red channel from 0.0 to 1.0. Defaults to 1.0, full red.
