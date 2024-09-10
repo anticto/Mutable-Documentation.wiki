@@ -30,7 +30,7 @@ different meshes should collide. In that case, some interfacing between the two
 PhysicsAsset is needed. This can be achieved by adding setups that 
 use the same bone in different physics assets body setups. When merging
 setups the shapes of both setups are aggregated and properties are copied form the first 
-body encountered for a given bone so there is no guarantee from which body setup the 
+body encountered for a given bone and so there is no guarantee from which body setup the 
 properties will be copied. In general, the same properties should be set for possible 
 setups that could be merged.
 
