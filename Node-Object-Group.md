@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/7405808/234922921-f961c81a-9fc3-449b-a0bc-ecb53b356aec.png)
+<img width="154" alt="image" src="https://github.com/user-attachments/assets/465be31c-e474-45ac-aafc-ea8e5c244036">
 
 ## Function
 Define one or multiple parameters that are a collection of Customizable Objects that share a mutual relationship: they either are exclusive from each other, at most one of them can be active, or at least one of them has to be, or any combination of them can be enabled, or they define object parts that will always be shown together.
@@ -12,9 +12,10 @@ Group all objects that use the same clothing "slot", like all the jackets, to on
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/2fc22ced-d6f0-4f4e-bd6a-d1c2f7d8d81c">
 
-* **Group Name:** The name of this whole group of objects.
+* **Group Name**: The name of this whole group of objects.
 
-* **Group Type **: The type of parameter that this node defines and the policy that dictates when are the objects in this group active:
+* **Group Type**: The type of parameter that this node defines and the policy that dictates when are the objects in this group active:
+
   * **Toggle:** Every node in the group offers the option to be active, allowing any combination of them to be active at any time, including none or all of them. This group type defines one toggle parameter for each of the nodes that are in this group: the name of the parameter is the Object Name.
   * **All Options:** All the objects of this group are active all the time. This group type does not define a parameter, all the objects in the group are considered connected at the same time to what this node is connected to.
   * **At least one Option:** One object of this group must be active at any time, but only one. This group type defines an enumeration parameter named after the the property Group Name. This enumeration offers one option named after each of the objects in the group.
