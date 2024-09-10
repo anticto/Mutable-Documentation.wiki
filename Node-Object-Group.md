@@ -20,7 +20,7 @@ Group all objects that use the same clothing "slot", like all the jackets, to on
   * **At least one Option:** One object of this group must be active at any time, but only one. This group type defines an enumeration parameter named after the the property Group Name. This enumeration offers one option named after each of the objects in the group.
   * **One or None:** Only one object of this group can be active at the same time, or none. This group type defines an enumeration parameter named after the the property Group Name. This enumeration offers one option named after each of the objects in the group, and additionally a "None" option, that does not activate any of its objects.
 
-* **Parameter UI Metadata:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this group.
+* **Parameter UI Metadata:** [[Metadata|UI-Metadata]] associated to this group.
 
 ## Input Pins
 
