@@ -6,7 +6,7 @@ As an example lets imagine a character bracelet. In the top LOD used during clos
 
 ## Defining the levels of detail of a component
 
-The LODs can be defined in the different nodes in the graph. The most important location is the [Mesh Component](Node-Mesh-Component) node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in that component. [Add To Mesh Component](Node-Add-To-Mesh-Component) nodes will only generate as many LODs as the parent [Mesh Component](Node-Mesh-Component) node. Notice that if a LOD pin has nothing connected to it, that LOD will not have geometry (unless automatic LODs are used, see section below).
+The LODs can be defined in the different nodes in the graph. The most important location is the [Mesh Component](Node-Mesh-Component) node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in that component. This means that [Add To Mesh Component](Node-Add-To-Mesh-Component) nodes will only generate as many LODs as its parent [Mesh Component](Node-Mesh-Component) node. Finally, if a LOD pin has no connections, it means that that LOD will not have geometry (unless automatic LODs are used, see section below).
 
 The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. 
 
