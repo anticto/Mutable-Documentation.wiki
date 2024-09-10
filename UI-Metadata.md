@@ -31,7 +31,8 @@ All parameter nodes and states have a section in common, the UI section. In this
 The UI Metadata is stored inside the CO. Users can access it using the following methods:
 * _Get Parameter UI Metadata:_ This method returns the UI Metadata of the specified parameter.
 * _Get Int Parameter Option UI Metadata:_ This method returns the UI Metadata of the specified parameter option.
-* _Get State UI Metadata:_
+* _Get State UI Metadata:_ This method returns the UI Metadata of the specified state.
+
 ![image](https://github.com/user-attachments/assets/dab8f698-5180-4a30-b763-412340627cd6)
 
 ## UI Metadata with Table Nodes
