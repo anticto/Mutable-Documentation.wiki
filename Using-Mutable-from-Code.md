@@ -17,7 +17,7 @@ if (CustomizableObject)
 
 ### Connecting Instances with Actors
 
-The best way to link an instance to an actor is to use the CustomizableSkeletalComponent, which can be attached to the actor’s SkeletalMeshComponent in order to update and replace the mesh asset with a Mutable-generated mesh.
+The best way to link an instance to an actor is to use the CustomizableSkeletalComponent, which can be attached to the actor’s SkeletalMeshComponent in order to update and replace the mesh asset with a Mutable generated Skeletal Mesh (in case of [Mesh Component](Node-Mesh-Component) node), or a standard Unreal Engine Skeletal Mesh (in case of a [Passthrough Mesh Component](Node-Passthroug-Mesh-Component) node).
 
 Creating the component as shown below, when the actor is added to a level, it will automatically show the customized skeletal mesh.
 
