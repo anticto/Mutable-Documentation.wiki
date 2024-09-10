@@ -2,7 +2,7 @@
 
 ## Function
 
-Exposes and defines a parameter offering multiple choices to modify the Customizable Object. Also defines a default one among them. It's abstract, does not define what type those options refer to. What exactly choses among is defined in one or multiple linked [[https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/nodes/switch/|switch nodes]]. Switch nodes of any combination of types can have their options defined by the same enum parameter. This allows changing textures, meshes, colors and numbers at the same time when a single enum parameter changes.
+Exposes and defines a parameter offering multiple choices to modify the Customizable Object. Also defines a default one among them. It's abstract, does not define what type those options refer to. What exactly choses among is defined in one or multiple linked [[switch nodes|Node-Switch]]. Switch nodes of any combination of types can have their options defined by the same enum parameter. This allows changing textures, meshes, colors and numbers at the same time when a single enum parameter changes.
 
 ## Use Cases
 Change a mesh that can have at most one version active at any time, like offer the option to chose what glasses is a character wearing, if any.
