@@ -18,7 +18,7 @@ Override one of the textures of a mesh section's material.
 
 ![image](https://github.com/user-attachments/assets/9bc1f76b-504b-4b5b-acd5-944e1adf7d5b)
 
-**Texture:** The original Texture asset that will be referenced in this node.
+**Texture:** The original Texture asset that will be referenced in this node. It doesn't have to be a 2D texture, it can be any type of texture derived from UTexture.
 
 ***
 
