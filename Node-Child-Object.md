@@ -1,4 +1,4 @@
-<img width="163" alt="image" src="https://github.com/user-attachments/assets/8e85b19d-c24a-4384-bb3a-b383be8db500">
+<img width="158" alt="image" src="https://github.com/user-attachments/assets/2a158dda-8768-45a7-951d-adc58fd1431d">
 
 ## Function
 This node defines a customizable object children in the same asset as its parent. It is functionally equivalent to the [[Base Object Node|Node-Base-Object]] when it has a parent defined. It can be a children of the root object or of any children, allowing arbitrary nesting of objects. 
