@@ -10,7 +10,7 @@ The LODs can be defined in the different object nodes in a diagram. The most imp
 
 The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. 
 
-If the LOD pin of a node has nothing connected to it, the object will disappear for that LOD, unless automatic LODs are used (see below).
+If the LOD pin of a node has nothing connected to it, the object will disappear for that LOD, unless automatic LODs are used.
 
 ## Automatic level of detail
 
