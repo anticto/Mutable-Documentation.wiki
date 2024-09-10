@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/2101253e-de74-49a8-9cca-85aa3762620f)
+![image](https://github.com/user-attachments/assets/4842ba02-6db7-4e5d-912f-766589493d6b)
 
 ***
 
@@ -10,7 +10,7 @@ Define a constant color value.
 
 ## Use Cases
 
-Define constant inputs to use on other operations, like defining the red and blue used as input for a color switch node that will paint the armor details of the ally and enemy characters.
+Define constant color inputs to use on other operations, like defining the red and blue used as input for a color switch node that will paint the armor details of the ally and enemy characters.
 
 ***
 
