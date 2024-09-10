@@ -10,15 +10,13 @@ Mutable provides a completely flexible mesh customization system for Unreal Engi
 
 Customizable characters are developed with the Mutable graph editor, which is completely integrated into the UE editor and very comparable to UE's own material editor. Mutable has both a C++ and Blueprint API to control the character customization in-game.
 
-### What is the licensing cost and how can I try it?
-
 ### Does it include a character library we can use in our games?
 
 No. Mutable is not a character library and you will still need artists to create assets for your game. Mutable will let you decide how this assets are combined into the final optimised game characters, and create parameters to customize them.
 
 ### Does it provide an initial example project of a character customization system?
 
-Yes, in fact at least two of them. All our own customizable characters seen in the promotional videos and website, cyborg and bandit, are available to Mutable users for them to study and modify.
+Yes, a sample project will be available in the Unreal Marketplace soon.
 
 ### What is the idea behind the node system? Is it like an array of different parts to include as _body_ and then add the modifiers on top? 
 
@@ -44,7 +42,7 @@ No. Mutable only builds meshes and textures for your static or skeletal objects,
 
 ### Does Mutable provide a crowd system?
 
-Yes, Mutable provide a built-in out-of-the-box system to generate crowds.  its customization features combined with LOD support is used to easily create populations. Check [[ this page | Populations ]] for more information.
+Yes, Mutable provide a built-in out-of-the-box example system to generate crowds. Its customization features combined with LOD support is used to easily create populations. These kind of systems are very tailored to each project, so you can use this one as an example to create your own. Check [[ this page | Populations ]] for more information. 
 
 ### Is it possible to connect the solution to any Navigation System, IK solver, and Crowd System?
 
@@ -72,10 +70,7 @@ Mutable does not provide any additional dynamic system on top of what UE provide
 
 ### Does Mutable support the hair grooms and hair rendering system released in UE?
 
-No, it does not. Since it uses extra data/assets for hair grooming external to the skeletal mesh, they will not be collected by Mutable and carried over to the final generated skeletal mesh. Artists could add the grooms to meshes baked by Mutable in production with no problems, but meshes generated in-game by Mutable would not get the grooms.
-
-It is possible that a programmer could make a function to manually copy the desired groom and attach it to a Mutable-generated mesh in-game. The binding would have to be computed by the UE system in realtime and might hitch as explained by the UE documentation which may or may not matter in your project depending on when you actually create the characters. We have not tested it ourselves so we cannot say whether this approach has any issues.</p>
-<p>There is the possibility that in the future this feature could be integrated and be supported by Mutable for a more streamlined and transparent pipeline, just as we have done in the past with the cloth simulation and GPU morph systems that also had extra data. If our users are particularly interested in this feature we may decide to give it a higher priority.
+There is experimental support for Unreal Engine's [[Grooms|Grooms]].
 
 ### Does Mutable support morphs?
 
@@ -95,6 +90,7 @@ There are several cloth animation systems in Unreal Engine, as far as we know:
 - There is a new cloth system in Unreal Engine since 4.19 (Clothing Tool) which is supported from Mutable 1.3 and above.
 - nVidia Apex cloth: Mutable does not support it, and it will not support it. This is a method that we believe it is being phased out, and it uses opaque data in binary blobs that we cannot interact with.
 - Anim Dynamics: This is the method used by Epic in Paragon. It relies on bones to deform the meshes, so it is supported without any special requirement. See <a class="remarkup-link" href="https://www.youtube.com/watch?v=5h5CvZEBBWo" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=5h5CvZEBBWo</a> for an overview of anim dynamics by Epic.
+- Panel Clothing is not currently supported, but some support for it is in our roadmap.
 
 ### Does it support Anim dynamics?
 
