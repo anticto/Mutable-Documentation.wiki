@@ -32,11 +32,10 @@ This may not always be possible, e.g, when some customizable parts from
 different meshes should collide. In that case, some interfacing between the two
 PhysicsAsset is needed. This can be achieved by adding setups that 
 use the same bone in different physics assets body setups. When merging
-setups the shapes of both setups are aggregated and properties are copied form the first 
-body encountered for a given bone and so there is no guarantee from which body setup the 
+setups the shapes of both setups are aggregated and properties are copied from the first 
+body encountered for a given bone. There is no guarantee from which body setup the 
 properties will be copied. In general, the same properties should be set for possible 
 setups that could be merged.
-
 
 # Skeletal Mesh Clothing Assets
 
@@ -45,6 +44,7 @@ Mutable supports transfer of clothing simulation data to the generated skeletal 
 This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
+
 ![image](https://github.com/user-attachments/assets/d47f7ed4-9708-4f5c-b999-2dfc6e31c969)
 
 Once enabled, if a skeletal mesh section has clothing assets attached and
