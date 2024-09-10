@@ -15,9 +15,9 @@ Let the user freely choose the color of a shirt at runtime.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/60144393-d0d5-4c35-aba7-005241030f54">
+![image](https://github.com/user-attachments/assets/90d59052-8054-4a30-bce2-832169caba4b)
 
-(color picker) **Default Value:** Visual representation of the currently defined default color. It's a color picker that allows choosing a color directly on the RGB wheel. Defaults to opaque white. This will be the default, used only when the parameter has yet to be modified.
+**Default Value:** Visual representation of the currently defined default color. It's a color picker that allows choosing a color directly on the RGB wheel. Defaults to opaque white. This will be the default, used only when the parameter has yet to be modified.
 
 **R:** Default value for the red channel, ranging from 0.0 to 1.0. Defaults to 1.0, full red.
 
@@ -35,4 +35,4 @@ Let the user freely choose the color of a shirt at runtime.
 
 ## Output Pins
 
-**Value:** Current color of the parameter. Runtime modifiable.
+**Value:** A reference to the parameter to be connected to other nodes. Runtime modifiable.
