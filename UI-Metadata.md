@@ -1,29 +1,37 @@
 # UI Metadata
-All parameter nodes and states have a section in common, the UI section. In this section users can specify extra information for each parameter and parameter option. This information is available In-Game using the Mutable API.
+All parameter nodes and states have a section in common, the UI section. In this section users can specify extra information for each parameter and parameter option that is available in-game. This metadata is commonly used to help to generate the in-game UI.
 
 ![image](https://github.com/user-attachments/assets/27ea3f04-75de-409b-aa2d-02fe33d1f830)
 
-**Minimum & Maximum Values:** This two numerical options allow to set a minimum and a maximum value to, for example, a scalar parameter.
+**Minimum & Maximum Values:** This two numerical options can store scalar values.
 
 **Editor Gameplay Tags:** This is an **Editor Only** variable, which means that it is no available in-game. It allows to add tags to parameters and parameter options. Then, from the **Preview Instance** tab, we can filter parameter options that contains any or all the specified tags.
 
 <img width="571" alt="image" src="https://github.com/user-attachments/assets/3c327ead-a1e2-4f4e-9279-2dba16713e15">
 
-**Object Friendly Name:**
+**Object Friendly & UI Section Names:** These two options can store string values.
 
-**UI Section Name:**
+**UI Order:** This option can store an integer value.
 
-**UI Order:**
+**UI Thumbnail:** This option can store a UTexture2D
 
-**UI Thumbnail:**
+**Editor UIThumbnail Object:** This is also an **Editor Only** variable. It is used to set a thumbnail to a parameter option in the **Instance Properties** tab when **UI Thumbnails* option is checked. This can be any type of asset that has a UE thumbnail. 
 
-**Editor UIThumbnail Object:**
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/22b6cf59-ba41-4445-b19e-a4b63e4bdb7e">
 
-**Extra Information:**
+**Extra Information:** This option is a Map that allows to add extra String information with a specifier.
 
-**Extra Assets:**
+![image](https://github.com/user-attachments/assets/d0a54f1e-d579-485e-ad22-e0fd8b937337)
+
+**Extra Assets:** This option is similar to the previous one but, it allows to add extra asset information with a specifier.
+
+![image](https://github.com/user-attachments/assets/6f49f86f-334b-4b4a-870e-77df9282e23d)
 
 ## UI Metadata API
+The UI Metadata is stored inside the CO. Users can access it using the following methods:
+* _Get Parameter UI Metadata:_ This method returns the UI Metadata of the specified parameter.
+* _Get Int Parameter Option UI Metadata:_ This method returns the UI Metadata of the specified parameter option.
+* _Get State UI Metadata:_
 ![image](https://github.com/user-attachments/assets/dab8f698-5180-4a30-b763-412340627cd6)
 
 ## UI Metadata with Table Nodes
