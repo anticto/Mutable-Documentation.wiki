@@ -102,7 +102,7 @@ There are two assets required to create a Table Node :
 
 ![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
 
-### Struct Default Values: 
+### Structure Default Values: 
 If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from this default values:
 
 * The Default Skeletal Mesh (or Static Mesh) determines which properties must be the same for all the Skeletal Meshes of the same column:
@@ -130,4 +130,15 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
 > [!Note]   
 > If we need to use instances that have a different parent, we have to check the option **Disable Table Materials Parent Check** (Compile Options section). If we check that option we have to be sure that the material parameters that are going to be modified have the **exact** same name in all the parent materials.
 > <img width="500" src="https://github.com/user-attachments/assets/4aad008d-ddad-4901-84d1-7cf03946943e">
+
+### Mesh Section
+Mesh section material can be changed using Table Nodes. To do so, users have to link a material pin from the Table Node to the **Table Material** pin of the Mesh Section.
+
+![image](https://github.com/user-attachments/assets/b6d21500-6d3d-42d8-a7b1-5ccced0bff7e)
+
+User can override material parameters using Table Nodes.
+
+![image](https://github.com/user-attachments/assets/a1f5a8e0-b759-4676-9565-7cb9a96f91e8)
+
+
 
