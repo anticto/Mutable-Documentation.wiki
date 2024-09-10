@@ -35,7 +35,7 @@ properties will be copied. In general, the same properties should be set for pos
 setups that could be merged.
 
 
-# Skeletal mesh Clothing Assets
+# Skeletal Mesh Clothing Assets
 
 Mutable can transfer clothing simulation data to the generated skeletal meshes. 
 
