@@ -14,4 +14,4 @@ Apply a morph allowing only for predefined set values.
 
 ## Output Pins
 
-**Value:** Real numeric value defined by this node. It cannot change at runtime.
+**Value:** The floating point value in this node that can be connected to other nodes with a floating point input.
