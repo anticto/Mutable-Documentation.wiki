@@ -21,8 +21,6 @@ role of the base shape mesh and the target is the morphed mesh. A similar bone s
 ## Node Properties
 ![image](https://github.com/user-attachments/assets/5b1ae4e6-89b7-412d-8c39-bbb7d5eac12e)
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/b8ccac50-788b-42c5-aba8-2b5e407baceb">
-
 **(Morph Targets dropdown):** Morph target from the input mesh that will be changed.
 
 **(Reshape Skeleton):** Experimental. Weather or not the skeleton should be morphed.
