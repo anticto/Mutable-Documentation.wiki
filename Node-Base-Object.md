@@ -29,9 +29,9 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
   * **Build Only First LOD**: Build only LOD0 for this state. Optimization for states used only in a lobby and never in-game.
 
-  * **State UI Metadata**: Optional metadata associated to this state. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|User-Interface]] .
+  * **State UI Metadata**: Optional metadata associated to this state. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|UI-Metadata]] .
 
-  * **Parameter UI Metadata**: Optional metadata associated to this base object. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|User-Interface]] .
+  * **Parameter UI Metadata**: Optional metadata associated to this base object. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|UI-Metadata]] .
 
  * **Real Time Morph Targets**: Control what morph targets in source meshes are kept in the generated instances for real-time use. See [[this section|Real‐Time-Morphs]] for details. This property is only available in the root object node.
 
