@@ -1,36 +1,32 @@
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/667dbedf-086f-429e-9a14-041d5edba9a0)
+<img width="281" alt="image" src="https://github.com/user-attachments/assets/24a8d8d0-b627-4dd3-886b-dff4458283e8">
 
 
 ## Function
-Get access to the mesh sections (also known as material slots) of a skeletal mesh and to each of the sections material's parameters.
-
+Get access to the mesh sections (also known as material slots) of a skeletal mesh asset and to each of the sections material's parameters.
 
 ## Use Cases
 Define a character body to use in further modifications, like the basic player character before any customization.
 Add a cloth piece, like a helmet.
 Define a remove or a clip mesh volume, like removing the scalp geometry when the character wears a helmet.
 
-
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/13fab766-32c6-4cfe-b162-8c34341a66f0">
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/b6f686c6-7a84-471d-b6c7-fbda43b65d37">
 
 **Skeletal Mesh:** Skeletal mesh asset to expose to the graph.
 
-**Anim Instance**
+**Anim Instance** :
 
-**Anim Blueprint Slot Name**
+**Anim Blueprint Slot Name** :
 
-**Animation Gameplay Tags**
+**Animation Gameplay Tags** : 
 
-**Real Time Morph Targets**
+**Real Time Morph Targets** : Data relevant for the use of real-time morph targets in the generated instances. See [[this section|real-time-morphs]] for details.
 
 **Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [[ UV Layouts Properties | UV-Layouts-Properties ]] for details.
 
-**Show LODPins on Node **(LODs array item)**:** Toggles the appearance of the mesh output pins. Requires a node refresh to update the pins. When toggled off, for this LOD, material texture output pins are also hidden.
-
-**Show Texture Pins on Node **(LODs array item)**:** Toggles the appearance of the material textures output pins. Requires a node refresh to update the pins.
+**Pins**: Control what output pins are shown in the graph node. This is necessary to prevent big assets with lots of sections and LODs from creating unmanageable nodes.
 
 ## Output Pins
 
