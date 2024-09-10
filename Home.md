@@ -103,12 +103,6 @@ Explain the different ways Mutable can be used from C++.
 #### [[Using Mutable from Blueprint|Using-Mutable-from-Blueprint]]
 Explain the different ways Mutable can be used from Blueprint.
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235165307-e0b07951-cc57-4f56-b2f4-2c548c6b1256.png">
-
-
-#### [[Procedural User Interfaces|User-Interface]]
-How to use Mutable with data-driven procedurally generated user interfaces.
-
 
 ## Performance
 
