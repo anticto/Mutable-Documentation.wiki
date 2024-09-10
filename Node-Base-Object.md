@@ -16,9 +16,9 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
 * **Attached to External Object**: Parent object this object is linked to, if any. This consists of an Customizable Object asset reference, and an Object Node inside that asset. This can be used to create object hierarchies across Customizable Object assets.
 
-* **States**(array)**: Array of [[states|States]] properties. Only available if the object is root (not attached to another object).
+* **States (array)**: Array of [[states|States]] properties. Only available if the object is root (not attached to another object).
 
-  * **Name**(States array item)**: Name of this state. Used to refer to a state when changing states and when retrieving UI metadata.
+  * **Name (States array item)**: Name of this state. Used to refer to a state when changing states and when retrieving UI metadata.
 
   * **Runtime Parameters**: Array of customizable object [[parameter|Basic-Concepts#parameters]] names that are prepared for modification when this state is active. When this state is active, Mutable makes sure all resources are ready to modify the parameters listed in this array, so their modification is as fast as possible.
 
