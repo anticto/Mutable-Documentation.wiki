@@ -10,6 +10,9 @@ support for PhysicsAsset merging.  This is an opt-in option that can be enabled
 in the CutsomizableObject compilation options.  Go to the Object Properties
 tab, Compile Options section and check Enable Physics Asset Merging.
 
+![image](https://github.com/user-attachments/assets/e2a3d118-60c6-47b0-9cb6-fc55f1edaa56)
+
+
 When enabled, different PhysicsAsset coming form the meshes
 participating in the generation of an instance skeletal mesh component will be merged into
 a single PhysicsAsset.  If only one PhysicsAsset to merge is found, and no
