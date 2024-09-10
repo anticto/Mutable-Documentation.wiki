@@ -89,7 +89,20 @@ A pin will be generated for each column of the provided Data Table.
 <br>
 
 ## Working with Table Nodes.
-#### Struct Default Values: 
+
+### Required Assets
+There are two assets required to create a Table Node :
+
+* **UStruct:** This asset will determine the row structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allows us to select the Default Asset which helps to set similar properties between all the assets of the same column.
+
+![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
+
+* **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
+>Check the node documentation to see which types of columns generate a pin.
+
+![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
+
+### Struct Default Values: 
 If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from this default values:
 
 * The Default Skeletal Mesh (or Static Mesh) determines which properties must be the same for all the Skeletal Meshes of the same column:
