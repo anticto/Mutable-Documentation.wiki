@@ -40,11 +40,12 @@ setups that could be merged.
 
 # Skeletal Mesh Clothing Assets
 
-Mutable can transfer clothing simulation data to the generated skeletal meshes. 
+Mutable supports transfer of clothing simulation data to the generated skeletal meshes. 
 
 This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
+![image](https://github.com/user-attachments/assets/d47f7ed4-9708-4f5c-b999-2dfc6e31c969)
 
 Once enabled, if a skeletal mesh section has clothing assets attached and
 participates of the final generated mutable mesh, the simulation data will be
@@ -59,9 +60,8 @@ such iterations or subdivisions shared for all mesh sections with clothing in a 
 These are assumed to be the same for all skeletal meshes involved in a CustomizableObject.
 If multiple shared configurations are found, the first one will be used. 
 
-Clothing simulation meshes can be visualized using the Customizable Object preview, in the Character menu, selecting the Physical Mesh visualization option. If a more detailed visualization of the generated mesh is needed using the regular skeletal mesh viewer is recommended. 
+Clothing simulation meshes can be visualized using the Customizable Object preview, in the Character menu, selecting the Physical Mesh visualization option. If a more detailed visualization is needed using the regular skeletal mesh viewer is recommended. 
 ![image](https://github.com/user-attachments/assets/4f05e5ea-4cb6-4215-95a9-439516dd7e19)
-
 
 ## Current limitations
 
