@@ -26,7 +26,13 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 * **Default Value:** Texture that is used while there's none explicitly set.
 
+* **Reference Texture:** Texture which properties are obtained from during compilation time (e.g: size, LODBias...).
+
 * **Parameter Name:** Name of the texture parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
+
+* **Texture Size X:** If no Reference Texture is provided, the size X of the texture.
+
+* **Texture Size Y:** If no Reference Texture is provided, the size Y of the texture.
 
 * **Parameter UI Metadata:** See [UI Metadata](UI-Metadata) section.
 
