@@ -86,6 +86,12 @@ Explain how to use Unreal Engine's grooms with Mutable.
 #### [[Mutable and MetaHumans|Mutable-and-MetaHumans]]
 Can mutable work with MetaHuman data?
 
+<img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/23b8c7dc-937a-4853-896c-73e847894dfd">
+
+
+#### [[UI Metadata|UI-Metadata]]
+How to store extra information for UI generation
+
 
 ## Integration
 
