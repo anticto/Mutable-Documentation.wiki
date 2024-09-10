@@ -6,6 +6,10 @@ In the Editor Preview Instance, you can choose which state to use by using the S
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/eed69682-4811-4080-8643-e02ce3b4cc98">
 
+In order to take advantage of states in-game, you must set the state if the CustomizableObject Instance before the update is issued with the following call:
+
+`void SetCurrentState(const FString& StateName);`
+
 
 ## Runtime Parameters
 The Runtime Parameters array defines the set of parameters that Mutable will use to optimize a given State. Each of these parameters can be of the following types:
