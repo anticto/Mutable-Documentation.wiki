@@ -13,7 +13,7 @@ Modify the current object by a value that is defined at one of its ancestors, li
 
 **(source Customizable Object dropdown):** The Customizable Object that has the export variable that this node imports.
 
-**(export value name dropdown):** Name of the [[/w/mutable/unreal-engine-4/user-documentation/nodes/export-pin/|Export Pin Node]] that this **Import Pin Node** imports.
+**(export value name dropdown):** Name of the [Export Pin](https://github.com/anticto/Mutable-Documentation/wiki/Node-Export-Pin) that this **Import Pin Node** imports.
 
 ## Output Pins
 
