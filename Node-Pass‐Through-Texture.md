@@ -24,4 +24,4 @@ Override one of the textures of a mesh section's material.
 
 ## Output Pins
 
-**Texture:** The referenced texture.
+**Texture:** The referenced texture, to be connected to a Mesh section's material channel or to a switch or variation node.
