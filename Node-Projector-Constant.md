@@ -4,7 +4,7 @@
 
 ## Function
 
-Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-project/|texture project node]] that is connected to the projector constant.
+Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [texture project node](https://github.com/anticto/Mutable-Documentation/wiki/Node-Texture-Project) that is connected to the projector constant.
 
 ***
 
