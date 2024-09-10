@@ -42,7 +42,7 @@ node will be required for each of the channels to modify.
 
 The "UV Layout" property in the node properties can be used to select the UV channel to remove blocks from. The mesh fragment within the layout blocks will be removed from all textures and UV channels.
 
-[Remove Mesh Blocks node reference page](Remove-Mesh-Blocks).
+[Remove Mesh Blocks node reference page](Node-Remove-Mesh-Blocks).
 
 ## Texture Project node
 
