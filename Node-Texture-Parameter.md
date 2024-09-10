@@ -28,7 +28,7 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 **Parameter Name:** Name of the texture parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Parameter UI Metadata:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this texture parameter.
+**Parameter UI Metadata:** See [UI Metadata](UI-Metadata) section.
 
 ***
 
