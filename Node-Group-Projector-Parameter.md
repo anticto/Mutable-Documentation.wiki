@@ -80,13 +80,13 @@ For cylindrical projectors: The red cylinder defines the volume that will be aff
 ## Reference Texture
 
 These are the texture properties copied from the Reference Texture to the final projected texture:
-* LOD Bias
-* Texture Group
-* MIP Generation Settings
+* Compression Settings
 * Max Texture Size
 * sRGB
-* Filter 
-* Compression Settings
 * Dither MIP Map Alpha
+* Filter 
+* MIP Generation Settings
+* LOD Bias
+* Texture Group
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/03b95fd6-c048-4cec-98fe-517870ca5729)
