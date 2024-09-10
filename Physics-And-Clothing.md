@@ -63,18 +63,18 @@ Clothing simulation meshes can be visualized using the Customizable Object previ
 ![image](https://github.com/user-attachments/assets/4f05e5ea-4cb6-4215-95a9-439516dd7e19)
 
 
-# Current limitations
+## Current limitations
 
-## Supported operations
+### Supported operations
 One of the main limitations of this feature is that mesh section extensions are not
 supported. Each mesh part with clothing needs its own mesh section and merging
 of clothing assets is not supported.
 
-## Simulation mesh face removal edge cases.
+### Simulation mesh face removal edge cases.
 As we've seen the removal of the simulation mesh parts is done using the association between the render mesh and the simulation mesh. If parts of the
 original simulation are not associated with any part of the render mesh, these will be removed even with no remove operations is performed. 
 
-## Multiple influences
+### Multiple influences
 Clothing with multiple influences is not supported. In case the asset uses
 them, the resulting asset will only use the influences with higher weight.
 
