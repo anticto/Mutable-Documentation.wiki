@@ -29,4 +29,4 @@ This node does not have any property.
 
 ## Output Pins
 
-**Mesh Section:** The resulting duplicated Mesh Section with the new Mesh.
+**Mesh Section:** The resulting duplicated Mesh Section with the new mesh.
