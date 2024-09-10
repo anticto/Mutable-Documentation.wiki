@@ -10,7 +10,7 @@ Define a value useful for multiple customizable object children, like the team c
 ## Node Properties
 <img align=left src="https://user-images.githubusercontent.com/7405808/234925723-2df2260a-6ffd-43bf-acf7-20954be315a8.png">
 
-**Name:** Name of the exported value, to find it in an [[/w/mutable/unreal-engine-4/user-documentation/nodes/import-pin/|Import Pin Node]] of the same type.
+**Name:** Name of the exported value, to find it in an [Import Pin](https://github.com/anticto/Mutable-Documentation/wiki/Node-Import-Pin) of the same type.
 
 ## Input Pins
-**Object:** Runtime value that will be exported to every Customizable Object [[/w/mutable/unreal-engine-4/user-documentation/nodes/import-pin/|Import Pin Node]] that selects this name on this Customizable Object. Each Export Pin Node kind only accepts a value of its same Type.
+**Object:** Runtime value that will be exported to every Customizable Object [Import Pin](https://github.com/anticto/Mutable-Documentation/wiki/Node-Import-Pin) that selects this name on this Customizable Object. Each Export Pin Node kind only accepts a value of its same Type.
