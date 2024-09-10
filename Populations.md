@@ -76,7 +76,7 @@ With the Inspect Skeletal Mesh (11) button you can check the resulting skeletal 
 
 Finally, the "Generate Instances" button (9) can be used to generate random Customizable Object Instance assets. These are normal Customizable Object Instances, to use as game assets from the editor, and they will have nothing else randomly generated after being created.
 
-To generate random Customizable Object Instances at runtime, you can use the functions "Generate Population" and "Regenerate Population" found in the "Population" asset. It is illustrated at [[the step by step tutorial based on the village demo | Create-and-use-a-population-with-Mutable-Populations ]].
+To generate random Customizable Object Instances at runtime, you can use the functions "Generate Population" and "Regenerate Population" found in the "Population" asset.
 
 ---
 
@@ -116,5 +116,3 @@ Truth table for allowlists and denylists:
 | **yes** | no | **yes** | **YES**
 | no | **yes** | **yes** | **NO**
 | **yes** | **yes** | **yes** | **NO**
-
-(NOTE) There's [a step by step tutorial based on the Village Demo](https://github.com/anticto/Mutable-Documentation/wiki/Create-and-use-a-population-with-Mutable-Populations) where the basics are put into practice. It's recommendable to go trough it.
