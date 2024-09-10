@@ -16,7 +16,7 @@ Define a projector with a fixed transform but with modifiable contents, like the
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/c5d25581-89a3-4eb2-a9eb-fb4b1c36552f">
+<img src="https://github.com/anticto/Mutable-Documentation/assets/7405808/c5d25581-89a3-4eb2-a9eb-fb4b1c36552f">
 
 **Copy **(button)**:** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -35,7 +35,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 ***
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bdb31b1b-1083-4b95-b2b7-db9e50ef633b">
+<img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 
 **(red 3D gizmo):** Used to define the projector transformation: location, rotation and scale.
 
