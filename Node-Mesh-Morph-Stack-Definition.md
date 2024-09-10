@@ -4,13 +4,13 @@
 
 ## Function
 
-Define which morph targets will change their weights.
+Define which morph targets from a collection of morphs targets will change their weights.
 
 ***
 
 ## Use Cases
 
-If the amount of morph targets is big, it is recommended to use this node (with a [[Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application]] node)  instead of using several [[Mesh Morph | Node-Mesh-Morph]] nodes.
+If the amount of morph targets to apply to a mesh is large, it is recommended to use a Morph Stack Definition Node (with a [[Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application]] node) instead of using several [[Mesh Morph | Node-Mesh-Morph]] nodes.
 
 ***
 
