@@ -34,7 +34,7 @@ PhysicsAsset is needed. This can be achieved by adding setups that
 use the same bone in different physics assets body setups. When merging
 setups the shapes of both setups are aggregated and properties are copied from the first 
 body encountered for a given bone. There is no guarantee from which body setup the 
-properties will be copied. In general, the same properties should be set for possible 
+properties will be copied and, in general, the same properties should be set for possible 
 setups that could be merged.
 
 # Skeletal Mesh Clothing Assets
