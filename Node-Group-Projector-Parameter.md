@@ -57,7 +57,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 * **Projection Angle (degrees):** When a cylindrical projector is chosen, defines the angle around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back. This parameter has no effect if other type of projector is chosen.
 
-* **Parameter UI Metadata:** See [UI Metadata](UI-Metadata) page.
+* **Parameter UI Metadata:** [Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to this group projector parameter.
 
 ***
 
