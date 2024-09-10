@@ -10,7 +10,7 @@ Apply a [[Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition]] node 
 
 ## Use Cases
 
-If the amount of morph targets is big, it is recommended to use this node (with a [[Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition]] node)  instead of using several [[Mesh Morph | Node-Mesh-Morph]] nodes. 
+If the amount of morph targets is large, it is recommended to use a Morph Stack Application (with a [[Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition]] node) instead of using several [[Mesh Morph | Node-Mesh-Morph]] nodes. 
 
 ***
 
