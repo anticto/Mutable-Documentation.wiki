@@ -73,7 +73,7 @@ For cylindrical projectors: The red cylinder defines the volume that will be aff
 
 ## Output Pins
 
-**Value:** Group projector to connect to any [[/w/mutable/unreal-engine-4/user-documentation/nodes/object-group/|Object Group Node]] to give projectors to all its children.
+**Value:** This node will only be activated only if is connected to a [Object Group](Node-Object-Group) node.
 
 ***
 
