@@ -8,11 +8,13 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
 ## Node Properties
 
-<img src="https://user-images.githubusercontent.com/7405808/234919377-44194796-687b-4cb3-ba04-6604738907b5.png">
+<img width="392" alt="image" src="https://github.com/user-attachments/assets/5bd54134-bcce-4688-b65f-7c998aa1c0e2">
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/f26dbcb5-3c65-4fe0-a7eb-0d1dd92d0d50">
 
 * **Object Name:** Name of this Customizable Object root.
 
-* **States**(array)**:** Array of [[states|States]] properties.
+* **States**(array)**:** Array of [[states|States]] properties. Only available if the object is root (not attached to another object).
 
   * **Name**(States array item)**:** Name of this state. Used to refer to a state when changing states and when retrieving UI metadata.
 
