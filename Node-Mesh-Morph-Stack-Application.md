@@ -4,13 +4,13 @@
 
 ## Function
 
-Apply a [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph-stack-definition/ | Mesh Morph Stack Definition]] node to a mesh.
+Apply a [[Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition]] node to a mesh.
 
 ***
 
 ## Use Cases
 
-If the amount of morph targets is big, it is recommended to use this node (with a [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph-stack-definition/ | Mesh Morph Stack Definition]] node)  instead of using several [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph/ | Mesh Morph nodes]]. You can find more information in this [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph-stack-definition/|"How to"]]. 
+If the amount of morph targets is big, it is recommended to use this node (with a [[Mesh Morph Stack Definition | Node-Mesh-Morph-Stack-Definition]] node)  instead of using several [[Mesh Morph nodes | Node-Mesh-Morph]] nodes. 
 
 ***
 
