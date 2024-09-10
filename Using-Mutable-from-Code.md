@@ -28,7 +28,7 @@ CSkeletalComponent =
 // Set the instance that will be used by the actor
 CSkeletalComponent->CustomizableObjectInstance = CustomizableObjectInstance;
 
-// Set the Mesh Component declared in the graph
+// Select the Mesh Component or Passthrough Mesh Component declared in the Customizable Object graph
 CSkeletalComponent->SetComponentName(TEXT("Body"));
 
 // Attach the CustomizableSkeletalComponent to the Actor's SkeletalMeshComponent
