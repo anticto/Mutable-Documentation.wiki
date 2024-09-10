@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/08c0634e-f67f-4b46-8c24-7edc10382fa7)
+![image](https://github.com/user-attachments/assets/798ecfa7-40ed-4157-878c-ac7ffaa762bc)
 
 ## Function
 Expose a floating point parameter that can be modified at runtime.
@@ -9,7 +9,7 @@ Let the user modify a morph allowing for arbitrary intermediate values.
 
 ## Node Properties
 
-<image align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/03b90b6f-59a6-4d46-87e6-d503096af06a">
+![image](https://github.com/user-attachments/assets/62166d61-e4ab-476b-866b-d415879c4ac8)
 
 **Default Value:** Default value that the parameter takes before being modified.
 
