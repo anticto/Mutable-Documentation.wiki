@@ -46,14 +46,6 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 ## Additional Notes
 
-In the editor, there is no way for the final game to plug in its custom textures. For this reason the preview window will provide an additional User Interface to let you specify Unreal Engine textures to simulate the ones that your game would generate.
-
-For an example like this:
-
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/614d9cbc-b461-4cfa-8cce-352956eabf4d)
-
-The Texture Parameter will show in the Preview Instance parameters like this:
+In the editor, you can specify texture options values by using the Texture Parameter Declaration. Once declared you will see them in the usual Instance Parameters.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5b7cd856-8ed8-492a-aa7e-60d66d59315f)
-
-For the preview, the bottom part textures (`Preview Texture Parameter Options`) will be selectable for all the Texture Parameters in the object. In this case only `ColourMap Param`. 
