@@ -10,7 +10,7 @@ Define which morph targets will change their weights.
 
 ## Use Cases
 
-If the amount of morph targets is big, it is recommended to use this node (with a [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph-stack-application/ | Mesh Morph Stack Application]] node)  instead of using several [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph/ | Mesh Morph]] nodes. You can find more information in this [[/w/mutable/unreal-engine-4/user-documentation/nodes/mesh-morph-stack-definition/|"How to"]]. 
+If the amount of morph targets is big, it is recommended to use this node (with a [[Mesh Morph Stack Application | Node-Mesh-Morph-Stack-Application]] node)  instead of using several [[Mesh Morph | Node-Mesh-Morph]] nodes.
 
 ***
 
