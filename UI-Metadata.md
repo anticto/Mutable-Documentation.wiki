@@ -1,5 +1,5 @@
 # UI Metadata
-All parameter nodes and states have a section in common, the UI section. In this section users can specify extra information for each parameter and parameter option that is available in-game. This metadata is commonly used to help to generate the in-game UI.
+All parameter nodes and states have a section in common, the UI section. In this section, users can specify extra information for each parameter and parameter option. This information is available in-game. UI metadata is commonly used to help generate the in-game UI.
 
 ![image](https://github.com/user-attachments/assets/27ea3f04-75de-409b-aa2d-02fe33d1f830)
 
