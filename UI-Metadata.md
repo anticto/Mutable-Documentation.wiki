@@ -8,6 +8,9 @@ All parameter nodes and states have a section in common, the UI section. In this
 
 ## UI Metadata with Table Nodes
 Parameters generated through a Table Node can have metadata too. This can be done by adding a new variable to the Data Table Structure of type **Mutable Param UI Metadata**.
+
+Then, from the Table Node Properties tab, we can specify which column of the Data Table will be used as UI Metadata for each parameter option.
+
 <img width="473" alt="image" src="https://github.com/user-attachments/assets/7cd6e40a-ba43-4d44-94fd-6f9cca9aaff3">
 
 ## Example of Usage
