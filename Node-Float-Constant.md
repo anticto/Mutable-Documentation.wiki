@@ -1,16 +1,16 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dc8817ac-aa80-4c54-8e0e-f5b63a0edfc1)
+![image](https://github.com/user-attachments/assets/510e5ff8-0ef5-45e9-8a11-0d93a7a441d1)
 
 ## Function
-Define a rational number that does not change at runtime.
+Define a constant floating point value that cannot be changed at runtime.
 
 ## Use Cases
-Apply a morph allowing only for predefined values.
+Apply a morph allowing only for predefined set values.
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/3f7d94fc-085d-4e3d-b877-a201ef7f1f97">
+![image](https://github.com/user-attachments/assets/8edb9b1e-0c21-4212-a9e4-78066b18d9db)
 
-**Value:** Constant real numeric value that this node gives.
+**Value:** Constant floating point numeric value stored in this node.
 
 ## Output Pins
 
