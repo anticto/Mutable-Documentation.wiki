@@ -124,4 +124,4 @@ During a Mutable editor session, apart from being able to see the results in rea
 
 ### How can you implement transparent skin-tight clothing with Mutable?
 
-With a combination of texture blending plus a morph. Look at the bandit sample project, the arm bandages are an example of skin-tight clothing parts.
+With a combination of texture blending plus a morph.
