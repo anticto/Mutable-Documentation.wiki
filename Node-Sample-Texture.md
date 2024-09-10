@@ -4,13 +4,13 @@
 
 ## Function
 
-Gives the color in a texture under the chosen coordinates at runtime.
+Samples a texture at the chosen coordinates at runtime and returns the sampled color.
 
 ***
 
 ## Use Cases
 
-[[/w/mutable/unreal-engine-4/user-documentation/change-skin-tone/|Sample a color bar, like when you offer many skin tone options with a gradient between values.]]
+Sample a color bar, to offer many skin tone options with a gradient between values.
 
 ***
 
