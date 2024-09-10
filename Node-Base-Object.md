@@ -8,7 +8,7 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
 ## Node Properties
 
-<img align="left" src="https://user-images.githubusercontent.com/7405808/234919377-44194796-687b-4cb3-ba04-6604738907b5.png">
+<img src="https://user-images.githubusercontent.com/7405808/234919377-44194796-687b-4cb3-ba04-6604738907b5.png">
 
 * **Object Name:** Name of this Customizable Object root.
 
