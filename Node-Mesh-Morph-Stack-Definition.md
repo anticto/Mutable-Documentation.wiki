@@ -4,7 +4,7 @@
 
 ## Function
 
-Define which morph targets from a collection of morphs targets will change their weights.
+Define which morph targets will change their weights.
 
 ***
 
