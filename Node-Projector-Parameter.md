@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/0638412f-d06d-4f97-9ae0-6458f13cf4f2)
+<img width="129" alt="image" src="https://github.com/user-attachments/assets/7aa0ff20-89a0-4125-ae04-37f5a444bde0">
 
 ***
 
