@@ -8,7 +8,7 @@ As an example lets imagine a character bracelet. In the top LOD used during clos
 
 The LODs can be defined in the different nodes in the graph. The most important location is the [Mesh Component](Node-Mesh-Component) node. The number of LODs specified in this node, will limit the maximum LODs that can be defined in that component. [Add To Mesh Component](Node-Add-To-Mesh-Component) nodes will only generate as many LODs as the parent [Mesh Component](Node-Mesh-Component) node.
 
-The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. 
+The engine-side LOD properties that control how the LOD is selected, are just the standard Unreal Engine properties. They are copied from the Reference SkeletalMesh object, so you can easily set them up there. Please note that this means that the Reference SkeletalMesh object must have LODs. If needed, you can override these settings in the Object Properties tab.
 
 If the LOD pin of a node has nothing connected to it, the object will disappear for that LOD, unless automatic LODs are used.
 
