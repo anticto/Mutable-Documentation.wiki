@@ -4,7 +4,7 @@ A State represents a specific use case of a Customizable Object in your game. Fo
 
 In the Editor Preview Instance, you can choose which state to use by using the State combobox located at the top:
 
-![image](https://user-images.githubusercontent.com/7405808/227280760-a0ea56b9-4932-4778-8362-d94c1085ff3d.png)
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/eed69682-4811-4080-8643-e02ce3b4cc98">
 
 
 ## Runtime Parameters
@@ -19,7 +19,7 @@ The Runtime Parameters array defines the set of parameters that Mutable will use
 
 The Runtime Parameters array can be found on the bottom of the Base Object and Child Object properties details:
 
-![image](https://user-images.githubusercontent.com/7405808/227280812-9e42dc4d-f2a6-46f2-bf56-2dfc87432c49.png)
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/374f1129-3271-41b9-a834-b9b5294530e8">
 
 ## Optimization Options
 States also give you more options in order to optimize the Customizable Object Instance construction time. In the example, the game may have more graphic resources available because, instead of being inside a level, you are in a smaller lobby scene. This means that you can afford to temporarily use more memory for your character. For each individual State, Mutable gives you these three optimization options, in addition of the Runtime Parameters:
@@ -28,7 +28,7 @@ States also give you more options in order to optimize the Customizable Object I
 - **Build Only First LOD:** Only generate the LOD 0 of the object.
 - **Forced Parameter Values:** List of Enumeration Parameters that will be modified when the state is selected. For example, allows to hide the jackets when editing the underneath shirts. The first filed represents the Enumeration Parameter name, while the second field is the forced value.
 
-![image](https://user-images.githubusercontent.com/7405808/227280852-6cb199f9-53d3-4311-85a3-2f297b62f7cb.png)
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/9475c7a3-a258-4964-9326-e42f207da225">
 
 States are created at any Base Object Node. If no state is created, a default State with no optimized parameters and optimization options will be automatically created. Also a Child Object can can contain its own States. A State defined at a Child Object functions identically to a states defined at the Base Object.
 
