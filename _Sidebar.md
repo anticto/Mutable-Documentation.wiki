@@ -12,7 +12,7 @@
 * [Real-time morphs](https://github.com/anticto/Mutable-Documentation/wiki/Real‐Time-Morphs)
 * [Physics and clothing](https://github.com/anticto/Mutable-Documentation/wiki/physics-and-clothing)
 * [Grooms](https://github.com/anticto/Mutable-Documentation/wiki/grooms)
-* [MetaHuman](https://github.com/anticto/Mutable-Documentation/wiki/Mutable-and-MetaHumans)
+* [Mutable and MetaHumans](https://github.com/anticto/Mutable-Documentation/wiki/Mutable-and-MetaHumans)
 
 [Integration](https://github.com/anticto/Mutable-Documentation/wiki#integration)
 * [Using Mutable from C++](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-code)
