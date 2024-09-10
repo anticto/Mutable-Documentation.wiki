@@ -3,6 +3,17 @@ All parameter nodes and states have a section in common, the UI section. In this
 
 ![image](https://github.com/user-attachments/assets/27ea3f04-75de-409b-aa2d-02fe33d1f830)
 
+**Minimum Value:**
+**Maximum Value:**
+**Editor Gameplay Tags:**
+**Object Friendly Name:**
+**UI Section Name:**
+**UI Order:**
+**UI Thumbnail:**
+**Editor UIThumbnail Object:**
+**Extra Information:**
+**Extra Assets:**
+
 ## UI Metadata API
 ![image](https://github.com/user-attachments/assets/dab8f698-5180-4a30-b763-412340627cd6)
 
