@@ -27,4 +27,4 @@ Allow to change certain parts of a customizable object depending on some externa
 
 ## Output Pins
 
-**Material**: All the materials connected on the currently chosen variation input pin, or to the default input when none apply. If multiple tags are defined at the same time, only what is connected to the lowest index among the current valid ones will be in the output. Runtime modifiable.
+**(pin type name)**: The selected value according to the variation conditions (tags or states).
