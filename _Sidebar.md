@@ -20,7 +20,7 @@
 
 [Performance](https://github.com/anticto/Mutable-Documentation/wiki#performance)
 * [Resource usage](https://github.com/anticto/Mutable-Documentation/wiki/resource-usage)
-* [Packaging projects](https://github.com/anticto/Mutable-Documentation/wiki/packaging-projects)
+* [Packaging projects](https://github.com/anticto/Mutable-Documentation/wiki/Packaging)
 * [Customizable Object States](https://github.com/anticto/Mutable-Documentation/wiki/States)
 * [Level of Detail](https://github.com/anticto/Mutable-Documentation/wiki/level-of-detail)
 * [Texture Streaming](https://github.com/anticto/Mutable-Documentation/wiki/Texture-Streaming)
