@@ -12,7 +12,7 @@ Allow to change certain parts of a customizable object depending on some externa
 
 ## Node Properties
 
-<img aling=left src="https://user-images.githubusercontent.com/7405808/234926942-3b9331be-ca5f-4d1c-8d8c-f14adc269372.png">
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/ceef363c-122a-4d27-a8b6-b43080571951">
 
 **Type **(type dropdown)**:** Allows to change the source of the selector, either a state from the customizable object or a tag.
 
