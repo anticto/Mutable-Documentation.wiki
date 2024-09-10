@@ -40,13 +40,11 @@ The main UI of the editor looks like this:
 
 <img width="1548" alt="image" src="https://github.com/user-attachments/assets/d0cc2239-6f76-4a48-b98f-54d5309dbb93">
 
-![image](https://user-images.githubusercontent.com/7405808/226858319-2455b637-9ab2-4f10-a696-3460db680d87.png)
-
 The main panels of this interface are:
 * **Source Graph** : It contains the diagram of nodes that define this CustomizableObject structure, including its LODs, mesh sections, meshes, textures, parameters and effects that connect them all.
 * **Object Properties** : This panel has the general properties of the object.
 * **Node Properties** : When a node is selected in the //Source Graph// its properties are displayed here.
-* **Preview Instance Viewport** : When an objects is open and compiled, this panel will show the 3D preview. See the article [[ Tuning the Preview Of An Object | Preview-Options ]] for details.
+* **Preview Instance Viewport** : When an objects is open and compiled, this panel will show the 3D preview.
 * **Preview Instance Parameters** : This panel shows the current parameters for the preview object. They can be directly modified here. It can also "Bake" the current instance into a set of standard Unreal Engine assets. See this article for details on [[ baking objects | baking-instances ]].
 
 The editor contains its own tool bar with the following elements:
@@ -54,6 +52,8 @@ The editor contains its own tool bar with the following elements:
 * **Save** Saves the current object.
 * **Compile** Compile the current object with all of its children and update the preview. This is necessary to reflect changes in the graph. Find out more about the compilation options in the [Performance Tuning](https://github.com/anticto/Mutable-Documentation/wiki#performance) documentation.
 * **Compile Only Selected** Compile the current object, and only the children that are currently in use in the preview. This is useful for faster iteration when the customizable object is very big.
+* **Texture Memory Analyzer**: Opens a tool panel that will show the resulting textures of the preview object and details like final size, format and memory usage.
+* **Performance Analyzer**: This button will open a tool that let's you benchmark the current object by generating many random instances and showing many relevant metrics like triangle count or generation time.
 
 ## Customizable Object Instance Editor
 
