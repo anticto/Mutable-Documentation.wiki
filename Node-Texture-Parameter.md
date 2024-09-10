@@ -24,11 +24,11 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 <img src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9c245093-18df-4f4e-ac6b-c0c8acae0757">
 
-**Default Value:** Texture that is used while there's none explicitly set.
+* **Default Value:** Texture that is used while there's none explicitly set.
 
-**Parameter Name:** Name of the texture parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
+* **Parameter Name:** Name of the texture parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Parameter UI Metadata:** See [UI Metadata](UI-Metadata) section.
+* **Parameter UI Metadata:** See [UI Metadata](UI-Metadata) section.
 
 ***
 
