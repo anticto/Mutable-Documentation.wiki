@@ -16,7 +16,7 @@ tab, Compile Options section and check Enable Physics Asset Merging.
 When enabled, different PhysicsAsset coming form the meshes
 participating in the generation of an instance skeletal mesh component will be merged into
 a single PhysicsAsset.  If only one PhysicsAsset to merge is found, and no
-modification to the body shapes is detected, then nothing is merged, and original
+modification to the body shapes is detected, then nothing is merged, and the original
 asset is assigned to the generated mesh.
 
 When merging does happen, the generated PhysicsAsset will use the PhysicsAsset
