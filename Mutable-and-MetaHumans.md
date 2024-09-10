@@ -56,7 +56,7 @@ Also remember to make sure that real-time morphs are enabled in the Customizable
 
 # Hair grooms
 
-To use hair grooms, make sure the Groom Extensions for Mutable plugin is enabled:
+To [use hair grooms](https://github.com/anticto/Mutable-Documentation/wiki/grooms), make sure the Groom Extensions for Mutable plugin is enabled:
 
 ![image](https://github.com/user-attachments/assets/094ee20d-c876-4f43-af08-9f7dc6f321a5)
 
