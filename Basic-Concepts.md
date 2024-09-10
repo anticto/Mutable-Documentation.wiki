@@ -9,7 +9,8 @@ This is a new type of asset added to Unreal Engine. It represents an object that
 
 You can create CustomizableObjects from the Content Browser **Add New** menu:
 
-![image](https://user-images.githubusercontent.com/7405808/226857923-e5e4f0a6-2558-4cfa-9a4c-354921d9b4b4.png)
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/4f5d803a-e480-477c-a803-e54ae998e3cf">
+
 
 ## Parameters
 A Customizable Object will define several parameters. The parameters are what the game or application (so probably the player) will be able to modify at runtime. There are several types of parameters, and they can be created by several nodes:
