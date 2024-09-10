@@ -7,11 +7,11 @@ When working with mesh components, the generated mesh will likely have multiple 
 Mutable allows participating meshes to have different skeletons as long as they are compatible. This means that the main skeleton of the reference mesh does not need to have all the bones that will be in use.
 At runtime, Mutable will merge the skeletons of the meshes involved in the generation, only the active ones, and return a Skeletal Mesh with the merged skeleton.
 
-This feature allows for a more modular approach than adding extra bones to an existing skeleton. Still, it also has its downsides, including the added cost of merging the skeleton at runtime and the possibility of additional work to adapt the animation to the new skeleton.
+This feature allows for a more modular approach than adding extra bones to an existing skeleton. Still, it has its downsides, including the added cost of merging the skeleton at runtime and the possibility of additional work to adapt the animation to the new skeleton.
 
 ### Using Linked Anim Graphs to animate the generated meshes.
 
-Linked Anim Graph nodes can run multiple Anim BPs on a single component. This may be useful if you want one of the accessories to play a specific animation. Mutable can establish a correlation between animation instances and merged meshes to be linked to the component's Anim BP. See the animation related properties of [Skeletal Mesh](Node-Skeletal-Mesh) and [Table](Node-Table) nodes.
+Linked Anim Graph nodes can run multiple Anim BPs on a single component. This may be useful if you want one of the accessories to play a specific animation. Mutable can establish a correlation between animation instances and merged meshes to be linked to the component's Anim BP. See the animation-related properties of [Skeletal Mesh](Node-Skeletal-Mesh) and [Table](Node-Table) nodes.
 
 ***
 
