@@ -41,7 +41,7 @@ The following image shows the resulting UV layout if no Child Object is active.
 
 ## Texture Merge
 
-The Extend Mesh modifier extends the mesh sections it is applied to, based on its tags (see [[ Tags and Modifiers || Tags-and-modifiers ]]). This means that its mesh is added to the modified mesh section and its textures are added to the modified section's textures. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
+The Extend Mesh modifier extends the mesh sections it is applied to, based on its tags (see [Tags and Modifiers](https://github.com/anticto/Mutable-Documentation/wiki/Node-Modifier-Properties)). This means that its mesh is added to the modified mesh section and its textures are added to the modified section's textures. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c299570e-ac7d-4337-b99e-e8a9055e2598)
 
