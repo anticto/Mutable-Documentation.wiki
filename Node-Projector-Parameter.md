@@ -37,7 +37,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 ***
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/6f276744-ba2e-42c8-b486-953a6b251cf0">
+<img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 
 **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
 
