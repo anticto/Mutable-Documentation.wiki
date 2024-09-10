@@ -45,8 +45,18 @@ The perfect example to see how the UI Metadata works is the "Preview Instance" t
 
 In the editor, users can set the **Maximum Value** and **Minimum Value** options to determine the boundaries of the float parameters. In the following example, the value of the middle point changes depending on the Maximum and Minimum values.
 
-<img width="1000" alt="FloatValue" src="https://github.com/user-attachments/assets/8ea9c5a8-3bed-42c9-8682-a6e2216e3232">
+<img width="1000" alt="FloatValue" src="https://github.com/user-attachments/assets/8ea9c5a8-3bed-42c9-8682-a6e2216e3232"> 
 
-If users specify a _UI Section_ for each parameter, by checking the **UI Sections** option of the **Preview Instance** all the parameters will be organized in their corresponding sections. All the parameters that do not have a section specified will go to a section called "Miscellaneous".
+Users can organize the parameters of the **Preview Instance** tab specify a _UI Section_ for each parameter. After recompile the Customizable Object and  checking the **UI Sections** option of the **Preview Instance** all the parameters will be organized in their corresponding sections. Parameters that do not have a section specified will go to a section called "Miscellaneous".
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/47523efd-6737-4451-82bb-a22b1876f19c">
+
+Another way to organize the parameter of the **Preview Instance** is setting a value to the _UI Order_ option. This setting organizes parameters by this value from low to high. 
+As we have seen, if users specify a Texture to the _UI Thumbnail_ option or an UAsset to the _UI Thumbnail Editor_ option, each parameter option will have a thumbnail next to the option name.
+
+Finally, the Editor UI also have an example of how to use the _Extra Assets_ map. If users add a new map entrance to a float parameter with the **Key** _SliderImage_ and a UTexture2D asset, the slider of the float parameter will set that texture as the widget's background.
+
+![image](https://github.com/user-attachments/assets/e7d760e9-3bf4-49ce-8028-46fa7bd4979e) 
+![image](https://github.com/user-attachments/assets/7454cdc9-65e9-45e4-aa05-712ca35a2526)
+
+  
