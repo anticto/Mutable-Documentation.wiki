@@ -2,38 +2,30 @@
 
 ## Function
 
-This node defines a customizable object root, its basic properties and its relationship with descendant Customizable Objects. Gathers some of the [[components|Node-Component]] that will form this object (together with the ones in child objects). It also defines [[states|States]], allowing to prepare parameter modification and LOD related settings for different situations.
+This node defines the root of the customizable object asset. It contains its basic properties and its relationship with descendant Customizable Objects. It also gathers some of the [[components|Basic-Concepts#components]] that will form this object (together with the ones in child objects). It also defines [[states|States]], allowing to prepare parameter modification and LOD related settings for different situations.
 
-## Node Properties as root object
+The root of the asset can be the root of the entire object, or it can be linked to another asset through the **Attached to External Object** property.
+
+## Node Properties
 
 <img align="left" src="https://user-images.githubusercontent.com/7405808/234919377-44194796-687b-4cb3-ba04-6604738907b5.png">
 
-**Object Name:** Name of this Customizable Object root.
+* **Object Name:** Name of this Customizable Object root.
 
-**Num LODs:** When the Manual LOD strategy is chosen, this defines how many LOD input pins are offered, as well as the maximum amount of LOD inputs that will be taken into account from child Customizable Objects. What LOD pin is used at every moment is chosen by the same system that Unreal Engine itself uses for LODs.
+* **States**(array)**:** Array of [[states|States]] properties.
 
-**Auto LOD Stratetegy:** Defines how are the LODs used from the Mutable side. For maximum control, the manual mode allows defining what is used exactly on each LOD, and the automatic mode uses everything from the LOD0 together with the LOD specific information in the static and skeletal mesh nodes. Inherit from parent mode is invalid when the Base Object is an object root, so it will be considered Manual. More details can be found [[/w/mutable/unreal-engine-4/user-documentation/level-of-detail/|here]].
+  * **Name**(States array item)**:** Name of this state. Used to refer to a state when changing states and when retrieving UI metadata.
 
-**States**(array)**:** Array of states.
+  * **Runtime Parameters**:** Array of customizable object [[parameter|Basic-Concepts#parameters]] names that are prepared for modification when this state is active. When this state is active, Mutable makes sure all resources are ready to modify the parameters listed in this array, so their modification is as fast as possible.
 
-**Name**(States array item)**:** Name of this state. Used to refer to a state when changing states and when retrieving UI metadata.
-
-**Runtime Parameters**(States array item)**:** Array of parameter names that are prepared for modification when this state is active. These can be names of: [[/w/mutable/unreal-engine-4/user-documentation/nodes/object-group/|Object Groups]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/float-parameter/|Float Parameters]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/enum/|Enum Parameters]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/color-parameter/|Color Parameters]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/projector-parameter/|Projector Parameters]], [[/w/mutable/unreal-engine-4/user-documentation/nodes/group-projector-parameter/|Group Projector Parameters]] and/or [[/w/mutable/unreal-engine-4/user-documentation/nodes/texture-parameter/|Texture Parameters]]. This is not a hard limit, any parameter can be modified at any time. But when this state is active, Mutable makes sure all resources are ready to modify the parameters listed in this array, so their modification is as close to real time as possible. The performance of the parameter modification and memory usage is inversely proportional to the amount of parameters in the current state.
-
-(IMPORTANT) How to include to a state the parameters defined by an [[/w/mutable/unreal-engine-4/user-documentation/nodes/object-group/|Object Group Node]] is done differently depending on what **Group Type** it is: The group type **All Options** defines no parameter, as all their children are active at all times. The group types **At least one Option** and **One or None** define a parameter with the name set as **Group Name**, and the group type **Toggle** defines one parameter for each of its children, with their Object Name property as parameter name. When it's a Toggle type, each children is an independent parameter, so all of them have to be individually added to their respective states, if any.
-
-(WARNING)When the maximum performance and least memory usage is needed, like when playing outside of a character editor or character customization lobby, it's recommended to let the character in a state with no parameters, or only those parameters that can change in the current game situation.
-
-**Don't Compress Runtime Textures**(States array item)**:**Toggle to enable or disable runtime compression of mutable generated textures. This only impacts mutable generated textures, and only those textures modified by one of the parameters active in the current state. Compressed textures use less memory, but Mutable will take longer to modify parameters that modify those textures.
+  * **Texture Compression Strategy**:Toggle to enable or disable runtime compression of mutable generated textures. This only impacts mutable generated textures, and only those textures modified by one of the parameters active in the current state. Compressed textures use less memory, but Mutable will take longer to modify parameters that modify those textures.
 (WARNING)It's recommended to have this option active for all states designed for use from a character edition lobby, to ensure the fastest update time possible. It's also recommended to leave this option off for any state used during active gameplay and for NPCs, to minimize memory usage.
 
-**Build Only First LOD**(States array item)**:** Build only LOD0 for this state. Optimization for states used only in a lobby and never in-game.
+  * **Build Only First LOD**: Build only LOD0 for this state. Optimization for states used only in a lobby and never in-game.
 
-**State UI Metadata**(States array item)**:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this state.
+  * **State UI Metadata**: [[Metadata|User-Interface]] associated to this state.
 
-*(Customizable Object searchbox):** In root objects, this property must be empty, as it's what defines an object as root.
-
-**Parameter UI Metadata:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this base object.
+  * **Parameter UI Metadata**: [[Metadata|User-Interface]] associated to this base object.
 
 ## Node Properties as child object
 
