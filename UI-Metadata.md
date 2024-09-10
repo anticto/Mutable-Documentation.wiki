@@ -3,9 +3,12 @@ All parameter nodes and states have a section in common, the UI section. In this
 
 ![image](https://github.com/user-attachments/assets/27ea3f04-75de-409b-aa2d-02fe33d1f830)
 
-**Minimum Value:**
-**Maximum Value:**
-**Editor Gameplay Tags:**
+**Minimum & Maximum Values:** This two numerical options which allow to set a minimum and a maximum value to, for example, a scalar parameter.
+
+**Editor Gameplay Tags:** This is an Editor Only variable, which means that can't be reached in-game. It allows to add tags to parameters and parameter options. Then, from the **Preview Instance** tab, we can filter parameter options that contains any or all the specified tags.
+
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/3c327ead-a1e2-4f4e-9279-2dba16713e15">
+
 **Object Friendly Name:**
 **UI Section Name:**
 **UI Order:**
