@@ -33,6 +33,8 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
   * **Parameter UI Metadata**: Optional metadata associated to this base object. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|User-Interface]] .
 
+ * **Real Time Morph Targets**: Control what morph targets in source meshes are kept in the generated instances for real-time use. See [[this section|Real‐Time-Morphs]] for details.
+
 ## Input Pins
 **LOD (LOD number):** The materials and material modifications that are active for an instance of this Customizable Object when Unreal Engine sets that instance to the corresponding LOD.
 
