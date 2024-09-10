@@ -6,6 +6,7 @@ regular morph targets to the generated meshes.
 This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
+![image](https://github.com/user-attachments/assets/2d520025-e0c1-4588-b07d-c0a2c3052928)
 
 Once enabled, any selected morph target present in a skeletal mesh participating of a
 generated mutable skeletal mesh will be added to that mesh. If a morph target is present with
