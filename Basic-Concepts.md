@@ -80,9 +80,6 @@ At the same time, child objects can have their own child objects in an unlimited
 
 The children of an object can be organized in Groups. The Groups define the logic between the object and its parent in regard of how are the children activated. For instance, all t-shirt children can be grouped with an object parameter that only lets the users select one of them at a time or none.
 
-Two child objects directly connected to the parent (they are not a selectable option in the Preview Instance Viewport):
-![image](https://user-images.githubusercontent.com/7405808/226859005-710ecf35-dafc-45dd-b122-17d8fb2b25d3.png)
-
 Two child objects connected through a Group:
 ![image](https://user-images.githubusercontent.com/7405808/226859033-fda402ee-6631-4e98-917d-ad7907032b11.png)
 
