@@ -17,7 +17,8 @@ A window will popup to select the target content folder for the generated resour
 
 There are two additional checkboxes in this window:
 * **Export all used resources:** If checked, all the materials and textures used by the object will be baked in the target folder. Otherwise, only the assets that Mutable modifies will be baked, and the original references to non-Mutable assets will be used instead (i.e. textures used by object materials, but have no nodes connected to them). In other words, checking this box will generate a fully self-contained object that doesn't use any shared resources from your project.
-* **Generate Constant Material Instances: If checked, all the material instances in the baked skeletal meshes will be constant instead of dynamic. They cannot be changed at runtime but they are lighter and required for UEFN.
+
+* **Generate Constant Material Instances**: If checked, all the material instances in the baked skeletal meshes will be constant instead of dynamic. They cannot be changed at runtime but they are lighter and required for UEFN.
 
 The result is a set of Unreal assets in the target folder, including all levels of detail.
 
