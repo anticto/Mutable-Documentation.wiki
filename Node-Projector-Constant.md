@@ -24,7 +24,7 @@ Define a projector with a fixed transform but with modifiable contents, like the
 
 **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
 
-**Parameter UI Metadata:** [[/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this constant projector.
+**Parameter UI Metadata:** [Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to this constant projector.
 
 **Projector Type **(dropdown)**:** Allows choosing between planar, wrapping and cylindrical projectors.
 Planar projectors are best on more or less flat surfaces.
