@@ -47,18 +47,21 @@ options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
 
 Once enabled, if a skeletal mesh section has clothing assets attached and
-participates of the final generated mesh, the simulation data will be
+participates of the final generated mutable mesh, the simulation data will be
 transferred to it. 
 
-If parts of the render mesh have been removed the simulation mesh triangles
-associated with those parts will be removed as well. In general, this method
-behaves as expected but in some cases, when a simulation mesh shape is very
-different from the render mesh, missing parts in the simulation may appear. 
+Once clothing is enabled, after compiling, any skeletalmesh with active clothing assets that takes part in the Customizable Object will transfer a copy of its clothing assets to the mutable generated counterpart, this copy includes configurations used by the clothing asset.
 
-Clothing assets may have shared configurations that control some simulation properties
-such iterations, or sub-steps, for all mesh sections with clothing in a skeletal mesh.
+If parts of a mesh with clothing simulation attached have been removed, the simulation mesh triangles
+associated with those parts will be removed as well. To do this operation the association between the simulation mesh and the render mesh 
+is used. The parts of the simulation mesh that don't have this association after the render mesh has been processed by mutable will be removed.
+In general, this method behaves as expected but in some cases, when a simulation mesh is very different from the render mesh, this association
+may not exist for some simulation vertices and will be removed. 
+
+Clothing assets may have configurations that control some simulation properties
+such iterations or subdivisions, shared for all mesh sections with clothing in a skeletal mesh.
 These are assumed to be the same for all skeletal meshes involved in a CustomizableObject.
-If multiple shared configurations are found, the first is used. 
+If multiple shared configurations are found, the first one will be used. 
 
 
 This is an opt in feature per Customizable Object and needs to be enabled in the Customizable Object Properties tab checking the checkbox Enable Clothing.
