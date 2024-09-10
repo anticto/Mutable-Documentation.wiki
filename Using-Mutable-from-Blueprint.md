@@ -1,20 +1,37 @@
 ## Creating a Customizable Character
 
-Create a new blueprint with "character" as parent class and open it. Alternatively, you can use a class/BP that has a skeletal mesh component.
+Create a new blueprint with "actor" as parent class and open it. Alternatively, you can use a class/BP that has a skeletal mesh component.
 
-![image](https://user-images.githubusercontent.com/7405808/226898621-f1670d71-6090-4d30-adcc-a3db6d93f84e.png)
+<img width="450" src="https://github.com/user-attachments/assets/836f67bd-1493-429b-84f4-f35ea3e1dbc3">
 
-In the blueprint editor, select the Mesh component and add a CustomizableSkeletal component as a child.
+In the blueprint editor, select the Skeletal Mesh component and add a Customizable Skeletal component as a child. Name the Skeletal Mesh and the Customizable Skeletal components "Body" and "Body_CO" respectively.
 
-![image](https://user-images.githubusercontent.com/7405808/226898663-a41f5e86-70ea-438c-85b0-f19a1812b01f.png)
+<img width="450" src="https://github.com/user-attachments/assets/b82c90ba-fb52-4b61-81e9-2acd240f9db9">
+<img width="475" src="https://github.com/user-attachments/assets/6b898ecb-e9c7-416c-a30d-01364e684782">
 
 Having selected the newly created component, go to the details panel and chose the instance to be used.
 
-![image](https://user-images.githubusercontent.com/7405808/226898712-ad07442f-ecb7-4b3f-a1a0-65350ac80daa.png)
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/bbb8842d-35ad-407a-aff7-f2802f88cae7">
 
-The reference mesh or the custom mesh, if generated, will show up in the viewport.
+Set the component name of the Body. By doing this you will already see the body of the character in the BP's viewport.
 
-![image](https://user-images.githubusercontent.com/7405808/226898768-0cce45be-83b5-4979-8895-a2e82f96857c.png)
+![image](https://github.com/user-attachments/assets/e80c212a-99bb-4217-b78f-e1ba27cdd9b7)
+
+To add another component for the head, add a new Skeletal Mesh component. It should be a child of the Body Skeletal Mesh component. Name it "Head".
+
+![image](https://github.com/user-attachments/assets/c9a06592-40e2-4c5b-8c8c-102f666f6c82)
+
+Create a new Customizable Skeletal component as child of the "Head" Skeletal Mesh component. Name it "Head_CO"
+
+![image](https://github.com/user-attachments/assets/22a1107a-3079-40f2-90b5-206272b28147)
+
+Select the "Head_CO" component and add the same instance that we added to the body component. Select the component name "Head".
+
+<img width="650" src="https://github.com/user-attachments/assets/6d1d6ce8-8467-445a-b1bb-62f64290af69">
+
+Now, you should be able to see your character completed:
+
+![image](https://github.com/user-attachments/assets/6c5a2065-1cc6-4982-bb58-f04302d02e4d)
 
 ## Changing Parameters
 
@@ -59,6 +76,7 @@ Sometimes, additional information like the amount of parameters within an instan
 
 * Get Parameter Count 
 <br>
+
 ![image](https://user-images.githubusercontent.com/7405808/227266681-94d93812-856f-4c38-9242-8a80ca0b1d77.png)
 
 * Get Parameter Name
