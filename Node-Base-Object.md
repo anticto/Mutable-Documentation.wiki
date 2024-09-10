@@ -14,7 +14,7 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
 * **Object Name**: Name of this Customizable Object root.
 
-* **Attached to External Object**: Parent object this object is linked to, if any. This can be used to create object hierarchies across Customizable Object assets.
+* **Attached to External Object**: Parent object this object is linked to, if any. This consists of an Customizable Object asset reference, and an Object Node inside that asset. This can be used to create object hierarchies across Customizable Object assets.
 
 * **States**(array)**: Array of [[states|States]] properties. Only available if the object is root (not attached to another object).
 
