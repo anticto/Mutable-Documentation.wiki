@@ -17,7 +17,6 @@
 [Integration](https://github.com/anticto/Mutable-Documentation/wiki#integration)
 * [Using Mutable from C++](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-code)
 * [Using Mutable from Blueprint](https://github.com/anticto/Mutable-Documentation/wiki/using-mutable-from-blueprint)
-* [Procedural User Interfaces](https://github.com/anticto/Mutable-Documentation/wiki/User-Interface)
 
 [Performance](https://github.com/anticto/Mutable-Documentation/wiki#performance)
 * [Resource usage](https://github.com/anticto/Mutable-Documentation/wiki/resource-usage)
