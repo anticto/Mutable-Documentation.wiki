@@ -2,11 +2,11 @@
 
 ## Function
 
-Get the values from curve asset channels at a sample point.
+Sample a curve asset's channels at the input value.
 
 ## Use Cases
 
-[[/w/mutable/unreal-engine-4/user-documentation/add-shape-variations-mesh-morphs/|Combine the different morphs that define the thin to fat spectrum.]]
+Control several morphs from a single float parameter at the same time with an arbitrary non-linear dependency between them. Ex: when increasing the float parameter by 0.5, the head morph increases by 0.1, but the body morph increases by 4.9 because of its much steeper curve.
 
 ## Node Properties
 
@@ -16,7 +16,7 @@ Get the values from curve asset channels at a sample point.
 
 ## Input Pins
 
-**Input:** Number that marks the point from where the curve values are read.
+**Input:** Value that defines the point where the curve values are sampled.
 
 ## Output Pins
 
