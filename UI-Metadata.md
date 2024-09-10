@@ -52,7 +52,9 @@ Users can organize the parameters of the **Preview Instance** tab specify a _UI 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/47523efd-6737-4451-82bb-a22b1876f19c">
 
 Another way to organize the parameter of the **Preview Instance** is setting a value to the _UI Order_ option. This setting organizes parameters by this value from low to high. 
+
 As we have seen, if users specify a Texture to the _UI Thumbnail_ option or an UAsset to the _UI Thumbnail Editor_ option, each parameter option will have a thumbnail next to the option name.
+> If there is a value in both options, the thumbnail that is shown is the Texture2D set to the _UI Thumbnail_ option.
 
 Finally, the Editor UI also have an example of how to use the _Extra Assets_ map. If users add a new map entrance to a float parameter with the **Key** _"SliderImage"_ and a UTexture2D asset, the slider of the float parameter will set that texture as the widget's background.
 
