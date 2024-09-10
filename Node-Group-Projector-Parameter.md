@@ -8,14 +8,6 @@ Projects one or many textures to all children in the group it's connected to. It
 
 ***
 
-## Use Cases
-
-[[/w/mutable/unreal-engine-4/user-documentation/create-projected-tattos-stickers/multilayer-projection/|Define a projector that can be used on any of a group of switchable items, like a sticker for any shirt that a character could wear.]]
-
-[[/w/mutable/unreal-engine-4/user-documentation/create-projected-tattos-stickers/multilayer-projection/|Define a set of textures that the player can choose where to put in an item and how many of each to project, like allowing for multiple stickers different emblems on a clothing piece.]]
-
-***
-
 ## Node Properties
 
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/f834a939-fc54-4241-973b-9eb60f39f016">
