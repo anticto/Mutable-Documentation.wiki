@@ -4,7 +4,7 @@
 
 ## Function
 
-Define which morph targets will change their weights.
+Provide a simple workflow to select and assign weights to a large number of morphs targets in a mesh.
 
 ***
 
@@ -24,7 +24,7 @@ This node has no properties.
 
 **Mesh**: The skeletal mesh which contains the morph targets to modify.
 
-**(Morph target name) Target**: Optional, when this pin is not connected to a float or curve node, the morph target will remain unaltered.
+**(Morph target name) Target**: Optional, when this pin is not connected to a float or curve node, the morph target will not be applied.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dd32de67-e3a9-4e46-9e24-06d1498f9706)
 
