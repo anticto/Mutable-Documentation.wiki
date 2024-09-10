@@ -59,7 +59,7 @@ The editor contains its own tool bar with the following elements:
 
 This is the editor used to view and modify CustomizableObjectInstances. It has only two panels that mimic the Preview panels in the Customizable Object Editor above.
 
-![image](https://user-images.githubusercontent.com/7405808/226858658-c46c2dec-9431-493a-bef1-36483281820b.png)
+<img width="1178" alt="image" src="https://github.com/user-attachments/assets/23c3378a-b50a-4fc6-929c-28bdf8fb5daf">
 
 
 # Object Hierarchy
