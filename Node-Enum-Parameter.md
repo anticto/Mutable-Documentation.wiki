@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/21186a36-f3df-45cc-b48f-9555d2e40775)
+<img width="148" alt="image" src="https://github.com/user-attachments/assets/ceba0d46-6c52-4fcd-a92b-63ef9d8c241d">
 
 ## Function
 
@@ -11,21 +11,15 @@ Offer many different cybernetic implants to the ear area of a character, changin
 
 ## Node Properties
 
-<image align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/2e22363e-3441-4463-9c0f-39fed4f4d026">
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/dab3d7c0-9b94-490c-89d6-b00d7eafd75a">
 
 **Default Index:** Option selected by default, when none has been explicitly chosen. It refers to an index in the Values array below.
 
 **Parameter Name:** Name of the enum parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-(array) **Values:** Options offered by this enum.
-(array item) **Name:** Name of the option
-(array item) **Parameter UI Metadata:** [[https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to this single enumeration option.
-
-## UI Parameter Metadata
-
-<image align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/98fd375d-8774-428a-a052-4a5ea64f57ec">
-
-[[https://work.anticto.com/w/mutable/unreal-engine-4/user-documentation/nodes/parameter-ui-metadata/|Metadata]] associated to the whole enumeration parameter.
+**Values**: Options offered by this enum.
+* **Name:** Name of the option
+* **Parameter UI Metadata:** [[Metadata|UI-Metadata]] associated to this single enumeration option.
 
 ## Output Pins
 
