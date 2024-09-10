@@ -16,11 +16,11 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **Skeletal Mesh:** Skeletal mesh asset to expose to the graph.
 
-**Anim Instance** :
+**Anim Instance** : This is metadata that will be attached to this skeletal mesh node. If a generated CustomizableObjectInstance/skeletal mesh ends up using this skeletal mesh, it will also have this anim instance metadata. It will be possible to be query the present anim instances in the CO Instance via the Mutable API (grouped by component and AnimBlueprintSlot (the next UProperty). The anim instance will not be automatically applied to the generated CustomizableObjectInstance/skeletal mesh, it will have to be done manually by the programmer.
 
-**Anim Blueprint Slot Name** :
+**Anim Blueprint Slot Name** : This is metadata that will be attached to this skeletal mesh node and associated with the Anim Instance property above to be able to tag it for different animation uses. For example, it could be used to indicate that the Anim Instance above is to be used as a Head Anim BP.
 
-**Animation Gameplay Tags** : 
+**Animation Gameplay Tags** : This is metadata that will be attached to this skeletal mesh node in the form of tags. If a generated CustomizableObjectInstance/skeletal mesh ends up using this skeletal mesh, it will also have these tags. It will be possible to query them via the Mutable API (NOT grouped by component and AnimBlueprintSlot). They can be used to indicate that certain variables or features should be enabled/disabled in the anim instances. For example, if the generated character equips a physically-simulated cape, it can be used to indicate that physical simulation should be enabled in the character's anim instance. If the cape is not equipped, the tag won't be present and the physical simulation should be disabled for performance reasons.
 
 **Real Time Morph Targets** : Data relevant for the use of real-time morph targets in the generated instances. See [[this section|Real‐Time-Morphs]] for details.
 
