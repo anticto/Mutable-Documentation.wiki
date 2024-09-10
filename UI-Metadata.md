@@ -41,3 +41,12 @@ Parameters generated through a Table Node can have metadata too. This can be don
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/7cd6e40a-ba43-4d44-94fd-6f9cca9aaff3">
 
 ## Example of Usage
+The perfect example to see how the UI Metadata works is the "Preview Instance" tab of the Customizable Object and Customizable Object Instance Editors.
+
+In the editor, users can set the **Maximum Value** and **Minimum Value** options to determine the boundaries of the float parameters. In the following example, the value of the middle point changes depending on the Maximum and Minimum values.
+
+<img width="1000" alt="FloatValue" src="https://github.com/user-attachments/assets/8ea9c5a8-3bed-42c9-8682-a6e2216e3232">
+
+If users specify a _UI Section_ for each parameter, by checking the **UI Sections** option of the **Preview Instance** all the parameters will be organized in their corresponding sections. All the parameters that do not have a section specified will go to a section called "Miscellaneous".
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/47523efd-6737-4451-82bb-a22b1876f19c">
