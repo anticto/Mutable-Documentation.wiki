@@ -1,4 +1,3 @@
-## More questions? Contact Us!
 
 ### It is right for my project?
 
