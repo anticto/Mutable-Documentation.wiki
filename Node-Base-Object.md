@@ -33,9 +33,14 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
   * **Parameter UI Metadata**: Optional metadata associated to this base object. It is available at gameplay and it can be used for any gameplay purpose like building [[procedural user interfaces|User-Interface]] .
 
- * **Real Time Morph Targets**: Control what morph targets in source meshes are kept in the generated instances for real-time use. See [[this section|Real‐Time-Morphs]] for details.
+ * **Real Time Morph Targets**: Control what morph targets in source meshes are kept in the generated instances for real-time use. See [[this section|Real‐Time-Morphs]] for details. This property is only available in the root object node.
 
 ## Input Pins
-**LOD (LOD number):** The materials and material modifications that are active for an instance of this Customizable Object when Unreal Engine sets that instance to the corresponding LOD.
 
-**Children:** Connection to one or many child objects, directly as [[/w/mutable/unreal-engine-4/user-documentation/nodes/child-object/|Child Object Nodes]] and/or trough a [[/w/mutable/unreal-engine-4/user-documentation/nodes/object-group/|Object Group Nodes]].
+**Components**: The components that form the object defined at this node. More components may be added in child object nodes.
+
+**Modifiers**: Modifiers that are enabled when this object becomes part of the instance. Modifiers can change the meshes and textures of other objects from the instance. See [[this section|node-reference#modifiers]] for details.
+
+**Children**: Connection to any number of child objects, directly as [[Child Object Nodes|Node-Child-Object]] and/or trough a [[Object Group Node|Node-Object-Group]].
+
+**Groom**: Experimental [[groom support|Grooms]].
