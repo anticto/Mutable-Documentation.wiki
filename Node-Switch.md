@@ -11,7 +11,6 @@ Change between different patterns on a piece of clothing.
 
 **Switch Parameter:** Enumaration defining how many options there are, what they are called and which is currently chosen.
 
-(WARNING) If the Switch Parameter Pin is connected to an Import Pin Node, the Switch Node requires a manual refresh to visualize the pin changes (Right Click → Refresh Nodes).
 
 ## Output Pins
 **(type name):** Value currently chosen.
