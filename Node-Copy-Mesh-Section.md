@@ -23,7 +23,7 @@ This node does not have any property.
 
 **Base Mesh Section:** Mesh Section node to duplicate.
 
-**Mesh:** New Mesh that this Mesh Section will have.
+**Mesh:** New mesh that this Mesh Section will instead use.
 
 ***
 
