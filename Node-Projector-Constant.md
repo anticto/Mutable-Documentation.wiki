@@ -16,22 +16,22 @@ Define a projector with a fixed transform but with modifiable contents, like the
 
 ## Node Properties
 
-<img src="https://github.com/anticto/Mutable-Documentation/assets/7405808/c5d25581-89a3-4eb2-a9eb-fb4b1c36552f">
+<img width="341" alt="image" src="https://github.com/user-attachments/assets/eaec5e1a-8996-4f37-a2c8-5aa3c5032bb6">
 
-**Copy **(button)**:** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
+* **Copy **(button)**:** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
-**Paste **(button)**:** Utility for pasting the output of a projector copy button. It allows to set this projector transform the same as the one copied from.
-
-**Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
-
-**Parameter UI Metadata:** [Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to this constant projector.
-
-**Projector Type **(dropdown)**:** Allows choosing between planar, wrapping and cylindrical projectors.
+* **Projector Type **(dropdown)**:** Allows choosing between planar, wrapping and cylindrical projectors.
 Planar projectors are best on more or less flat surfaces.
 Wrapping projectors are intended to use on top of more complex geometry.
 Cylindrical projectors are intended to use as wrap around elongated sections of mesh smaller than the projector radius.
 
-**Projecion Angle (degrees):** When a cylindrical projector is chosen, defines the angle around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back. This parameter is ignored if the projector type is not cylindrical.
+* **Projecion Angle (degrees):** When a cylindrical projector is chosen, defines the angle around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back. This parameter is ignored if the projector type is not cylindrical.
+
+* **Paste **(button)**:** Utility for pasting the output of a projector copy button. It allows to set this projector transform the same as the one copied from.
+
+* **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
+
+* **Parameter UI Metadata:** [Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to this constant projector.
 
 ***
 
