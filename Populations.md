@@ -4,6 +4,7 @@
 
 Within Populations Editor you can control randomness to create endless variations and content in realtime or in the production pipeline. Also use the editor to define generation rules for different populations to create cohesive groups that communicate a common origin, culture or guild. After release, new assets can be easily tagged to automatically enrich the variability of existing populations.
 
+This plugin is offered as an example on how to generate population with Mutable. This is something very specific for each project, and this can be used as a template to create your own system.
 # Customizable Objects, Classes and Populations
 
 ![image](https://user-images.githubusercontent.com/7405808/227283506-cb8cd7f9-3646-4be5-bc3b-88ce3ccc16ef.png)
