@@ -24,9 +24,9 @@ A Customizable Object will define several parameters. The parameters are what th
 ## Customizable Object Instance
 This is a new type of asset added to Unreal Engine. It represents an instance of a CustomizableObject: a set of parameter values to apply to a CustomizableObject in order to obtain a "customized" object. For instance, if you have a CustomizableObject for Bandits, each unique bandit you want to create from it will be a CustomizableObjectInstance.
 
-To create an instance from a Customizable Object, you can right-click the Customizable Object in the Content Browser and select 'Create New Instance'.
+To create an instance asset from a Customizable Object, you can right-click the Customizable Object in the Content Browser and select 'Create New Instance'.
 
-![image](https://user-images.githubusercontent.com/7405808/226858018-e1505c8e-7561-40a8-b6a9-45679da12343.png)
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/af4df69a-abd7-4c3e-8d97-62e451c6be4d">
 
 # Editors
 
