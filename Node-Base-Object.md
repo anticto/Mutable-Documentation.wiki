@@ -1,8 +1,8 @@
-![image](https://user-images.githubusercontent.com/7405808/234919104-bb4aa3d8-db05-4b22-b168-1b182116cde5.png)
+<img width="105" alt="image" src="https://github.com/user-attachments/assets/1205f4ba-e2ce-4297-9bec-f91dae507520">
 
 ## Function
-**As root object:** Defines a customizable object root, its basic properties and its relationship with descendant Customizable Objects. Sets the materials that define the most basic form of the object. Also defines states, allowing to prepare parameter modification and LOD related settings for different situations.
-**As a child object:** Defines a Customizable Object children outside of the parent asset, to ease organization of medium and large Customizable Objects. Functionally equivalent to the [[/w/mutable/unreal-engine-4/user-documentation/nodes/child-object/|Child Object Node]]. It can be a children of the root object or of any children, allowing arbitrary nesting of objects. Defines materials that can be added to its parent, modify it, remove parts of it or change any of its [[/w/mutable/unreal-engine-4/user-documentation/nodes/import-pin/|parameters]]. Also defines [[/w/mutable/unreal-engine-4/user-documentation/nodes/export-pin/|properties]] for others to use or modify.
+
+This node defines a customizable object root, its basic properties and its relationship with descendant Customizable Objects. Gathers some of the [[components|Node-Component]] that will form this object (together with the ones in child objects). It also defines [[states|States]], allowing to prepare parameter modification and LOD related settings for different situations.
 
 ## Node Properties as root object
 
