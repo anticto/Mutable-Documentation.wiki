@@ -22,8 +22,10 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
   * **Runtime Parameters**: Array of customizable object [[parameter|Basic-Concepts#parameters]] names that are prepared for modification when this state is active. When this state is active, Mutable makes sure all resources are ready to modify the parameters listed in this array, so their modification is as fast as possible.
 
-  * **Texture Compression Strategy**: Toggle to enable or disable runtime compression of mutable generated textures. This only impacts mutable generated textures, and only those textures modified by one of the parameters active in the current state. Compressed textures use less memory, but Mutable will take longer to modify parameters that modify those textures.
-(WARNING)It's recommended to have this option active for all states designed for use from a character edition lobby, to ensure the fastest update time possible. It's also recommended to leave this option off for any state used during active gameplay and for NPCs, to minimize memory usage.
+  * **Texture Compression Strategy**: This is an optimization property that controls how to apply compression to textures when generating instances in this state:
+    * **None**: (default) Don't do anything special and keep the texture in its own format.
+    * **Don't compress Runtime**: The textures that are modified by any of the runtime parameters listen in this State will not be compressed. This allows for faster instance generation and slightly higher quality, but uses more memory. This is recommended for states used in character customization screens.
+    * **Never compress**: Make sure no texture is compressed when building instances in this state.
 
   * **Build Only First LOD**: Build only LOD0 for this state. Optimization for states used only in a lobby and never in-game.
 
