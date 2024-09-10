@@ -3,13 +3,13 @@
 ***
 
 ## Function
-Duplicates a Mesh Section node copying its inputs and properties except for the actual Mesh. A new Mesh can be defined through the Mesh pin.
+Duplicates a Mesh Section node by copying its material inputs and properties with the exception of the mesh. A new has to be defined through the mesh pin.
 
 ***
 
 ## Use Cases
 
-Modify a Mesh Section Node mesh without having to create and configure a new Mesh section node.
+Modify a Mesh Section Node mesh without having to create and configure a new Mesh Section node.
 
 ***
 
