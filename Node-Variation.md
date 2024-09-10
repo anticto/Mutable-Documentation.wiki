@@ -1,8 +1,4 @@
-![image](https://user-images.githubusercontent.com/7405808/234926809-88253316-ea63-4d97-b6ee-225a40cdbf20.png)
-![image](https://user-images.githubusercontent.com/7405808/234927178-c9b6ac76-4a76-4b1a-b3de-7ed22e150d80.png)
-![image](https://user-images.githubusercontent.com/7405808/234927217-88da95c3-f1b0-489f-8e11-5600353096e3.png)
-![image](https://user-images.githubusercontent.com/7405808/234927281-7046f96e-e01c-444b-869a-a1b0aeb18699.png)
-
+<img width="226" alt="image" src="https://github.com/user-attachments/assets/d95eb514-ce03-4b49-bb60-440e1e4ab4e3">
 
 ## Function
 Changes the output value (of any type) depending on what [[tags|Basic-Concepts#object-interactions]] are active to the current instance or the [[state|Basic-Concepts#states]] is active. The selection by state is only available for variation nodes of some types of data, like Mesh Sections. The first matching variation is returned, or the default value if none matches.
