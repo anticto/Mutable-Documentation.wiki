@@ -1,7 +1,7 @@
 [Overview](https://github.com/anticto/Mutable-Documentation/wiki#overview)
 * [What is it for?](https://github.com/anticto/Mutable-Documentation/wiki/use-cases)
 * [Basic concepts](https://github.com/anticto/Mutable-Documentation/wiki/basic-concepts)
-* [Example workflows](https://github.com/anticto/Mutable-Documentation/wiki/example-workflows)
+* [Example workflows](https://github.com/anticto/Mutable-Documentation/wiki/workflows)
 * [Frequently asked questions](https://github.com/anticto/Mutable-Documentation/wiki/faq)
 
 [User Reference](https://github.com/anticto/Mutable-Documentation/wiki#user-reference)
