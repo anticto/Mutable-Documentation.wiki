@@ -22,7 +22,7 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 ## Node Properties
 
-<img src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9c245093-18df-4f4e-ac6b-c0c8acae0757">
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add">
 
 * **Default Value:** Texture that is used while there's none explicitly set.
 
