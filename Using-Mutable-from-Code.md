@@ -8,7 +8,7 @@ To create an instance of a CustomizableObject, we need a reference to the Object
 UCustomizableObject* CustomizableObject = 
     LoadObject<UCustomizableObject>(nullptr, TEXT("/Game/MyCustomizableObject"));
 
-if(CustomizableObject)
+if (CustomizableObject)
 {
     CustomizableObjectInstance = NewObject<UCustomizableObjectInstance>();
     CustomizableObjectInstance->SetObject(CustomizableObject);
@@ -27,6 +27,9 @@ CSkeletalComponent =
 
 // Set the instance that will be used by the actor
 CSkeletalComponent->CustomizableObjectInstance = CustomizableObjectInstance;
+
+// Set the Mesh Component declared in the graph
+CSkeletalComponent->SetComponentName(TEXT("Body"));
 
 // Attach the CustomizableSkeletalComponent to the Actor's SkeletalMeshComponent
 CSkeletalComponent->AttachToComponent(GetMesh(), FAttachmentTransformRules::KeepRelativeTransform);
