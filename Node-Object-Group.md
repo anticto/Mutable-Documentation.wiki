@@ -10,7 +10,7 @@ Group all objects that use the same clothing "slot", like all the jackets, to on
 
 ## Node Properties
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/2fc22ced-d6f0-4f4e-bd6a-d1c2f7d8d81c">
+<img alt="image" src="https://github.com/user-attachments/assets/2fc22ced-d6f0-4f4e-bd6a-d1c2f7d8d81c">
 
 * **Group Name:** The name of this whole group of objects.
 
