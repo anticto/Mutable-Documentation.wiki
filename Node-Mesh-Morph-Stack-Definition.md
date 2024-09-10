@@ -4,7 +4,7 @@
 
 ## Function
 
-Provide a simple workflow to select and assign weights to a large number of morphs targets in a mesh.
+Provide a simple workflow to assign weights to a large number of morphs targets in a mesh.
 
 ***
 
