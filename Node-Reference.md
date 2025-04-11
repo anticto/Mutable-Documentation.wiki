@@ -16,6 +16,7 @@
 - [[ Import Pin | Node-Import-Pin ]]
 - [[ Variation | Node-Variation ]]
 - [[ Table | Node-Table ]]
+- [[ Static String | Node-Static-String]]
 
 #### Meshes
 - [[ UV Layout Properties | UV-Layouts-Properties ]]
