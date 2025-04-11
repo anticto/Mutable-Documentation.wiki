@@ -124,14 +124,22 @@ Information about the number and name of States a CustomizableObject has and the
 ![image](https://user-images.githubusercontent.com/7405808/227267354-36426846-52ae-4774-b7d1-e2c45825f8ae.png)
 
 ## Compiling a Customizable Object from a Blueprint or Code
+<img width="450" src="https://github.com/user-attachments/assets/a7ff2e08-5797-4f7e-814f-e67f42d4aaa8">
+
 A Customizable Object can be compiled from a Blueprint or Code using the function Compile. The parameters of this function are:
 * **Customizable Object:** The customizable Object that is going to be compiled.
 * **Compilation Parameters:** This is a structure that allows users define some parameters of the compilation.
     * **Skip if Compiled:** If this bool is set to true, the compilation will not occur if the Customizable Object is already compiled.
-    * **Skip if Out of Date:**
-    * **Gather References:**
+    * **Skip if Out of Date:** If this bool is set to true, the compilation will not occur if the Customizable Object or its contents are out of date (child Customizable Objects, Data Tables, referenced Materials...).
+    * **Gather References:** If this bool is set to true, all asset references used in this Customizable Object will be stored in the object. Marks the Customizable Object as modified.
+    * **Async:** If this bool is set to true, the Customizable Object will be compiled asynchronously. If is compiled synchronously and the Customizable Object is not ready the compilation will fail.
     * **Compile Only Selected Instance:** This is a pointer to a Customizable Object Instance asset. If this pointer is not null, only the options selected in the Customizable Object Instance will be compiled. This is useful because it will reduce the compilation time.
     * **Optimization Level:** This option determines if the Customizable Object will be compiled with optimizations or not. If the Optimization Level is set to "None" the compilation will be faster. However, the update of the skeletal mesh will be slower since the compilation will skip all the optimizations. If the Optimization Level is set to "Maximum" the compilation will take longer. However, the update of the skeletal mesh will be much more faster.
-    * **Texture Compression:**
+    * **Texture Compression:** There are three options:
+
+      * **None:** The compilation will not use texture compression.
+      * **Fast:** Use Mutable's fast low-quality compression.
+      * **High Quality:** Use Unreal's highest quality compression which is 100x slower to compress.
+
     * **Callbacks:** Functions that will be called once the compilation has finished.
 
