@@ -17,6 +17,7 @@
 - [[ Variation | Node-Variation ]]
 - [[ Table | Node-Table ]]
 - [[ Static String | Node-Static-String]]
+- [[ Macro Instance | Node-Macro-Instance]]
 
 #### Meshes
 - [[ UV Layout Properties | UV-Layouts-Properties ]]
