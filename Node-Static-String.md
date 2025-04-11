@@ -10,7 +10,7 @@ This node allows to define names in a CO graph and send names to macro nodes thr
 None
 
 ## Output Pins
-**Value:** This pin can be connected to other nodes that need a name which are:
+**Value:**  This pin can be connected to other nodes that need a name which are:
 * Parameter Names.
 * Component Names.
 * Enable and Required Tags.
