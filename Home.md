@@ -94,7 +94,7 @@ Can mutable work with MetaHuman data?
 #### [[UI Metadata|UI-Metadata]]
 How to store extra information for UI generation
 
-<img align="left" width="25%" height="1%" src="https://github.com/user-attachments/assets/934e0122-50e0-45d9-bd05-64c2c30e2190">
+<img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/934e0122-50e0-45d9-bd05-64c2c30e2190">
 
 
 #### [[Mutable Macro Library|Mutable-Macro-Library]]
