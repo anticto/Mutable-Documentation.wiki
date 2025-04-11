@@ -5,7 +5,7 @@ Mutable Macros are small graphs that support Mutable nodes. These graphs can be 
 
 This feature is currently experimental, so expect limitations, bugs, and future API breakage.
 
-## Usage
+## How to Use
 There is a new asset in the Mutable section of the asset creator of the content browser, the **Customizable Object Macro Library**. A Macro Library is an asset that allows users to create, edit and organize Macros. In order to create a Mutable Macro, users will need to create an instance of this asset.
 
 ![image](https://github.com/user-attachments/assets/e41eb06c-9f6f-42e5-a578-8a789676e19a)
@@ -36,6 +36,15 @@ Users can instantiate a Mutable Macro in a Customizable Object graph using the n
 
 ![image](https://github.com/user-attachments/assets/0e1b5d8c-27ea-411f-89e1-4a86e4b84a96)
 
+## What is supported
+* Create Component Nodes.
+* Create Child Object Nodes.
+* Create Group Object Nodes.
+* Create Mesh Section Nodes.
+* Create Parameter Nodes.
+* Usage of Modifier Nodes.
+* Texture Operations.
+* Nested Macros (Macros inside other Macros).
 
 
 
