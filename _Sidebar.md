@@ -1,6 +1,3 @@
-
-asdlhaksjdjhask
-
 [Overview](https://github.com/anticto/Mutable-Documentation/wiki#overview)
 * [What is it for?](https://github.com/anticto/Mutable-Documentation/wiki/use-cases)
 * [Basic concepts](https://github.com/anticto/Mutable-Documentation/wiki/basic-concepts)
