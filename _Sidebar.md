@@ -1,3 +1,13 @@
+<details>
+<summary><b>v5.8</b></summary>
+
+* [Example Page](Example-Page)
+
+</details>
+
+<details>
+<summary><b>Old</b></summary>
+
 [Overview](Home#overview)
 * [What is it for?](Use-Cases)
 * [Basic concepts](Basic-Concepts)
@@ -25,3 +35,5 @@
 * [Level of Detail](Level-of-Detail)
 * [Texture Streaming](Texture-Streaming)
 * [Storage and replication](Storage-And-Replication)
+
+</details>
