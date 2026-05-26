@@ -21,13 +21,13 @@ Group all objects that use the same clothing "slot", like all the jackets, to on
   * **At least one Option:** One object of this group must be active at any time, but only one. This group type defines an enumeration parameter named after the the property Group Name. This enumeration offers one option named after each of the objects in the group.
   * **One or None:** Only one object of this group can be active at the same time, or none. This group type defines an enumeration parameter named after the the property Group Name. This enumeration offers one option named after each of the objects in the group, and additionally a "None" option, that does not activate any of its objects.
 
-* **Parameter UI Metadata:** [Metadata](v5.8-UI-Metadata) associated to this group.
+* **Parameter UI Metadata:** [Metadata](UI-Metadata-(v5.8)) associated to this group.
 
 ## Input Pins
 
-**Objects:** [Child Object Nodes](v5.8-Node-Child-Object) directly connected to this group.
+**Objects:** [Child Object Nodes](Node-Child-Object-(v5.8)) directly connected to this group.
 
-**Projectors:** Input for one or many [Group Projector Parameter](v5.8-Node-Group-Projector-Parameter) nodes defining projectors that impact all of the Customizable Objects in this group.
+**Projectors:** Input for one or many [Group Projector Parameter](Node-Group-Projector-Parameter-(v5.8)) nodes defining projectors that impact all of the Customizable Objects in this group.
 
 ## Output Pins
 

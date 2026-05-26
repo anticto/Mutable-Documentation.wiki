@@ -9,7 +9,7 @@ Duplicates a Mesh Section node by copying its material inputs and properties wit
 
 ## Use Cases
 
-Modify an existing [Mesh Section](v5.8-Node-Mesh-Section) node without having to create a duplicate.
+Modify an existing [Mesh Section](Node-Mesh-Section-(v5.8)) node without having to create a duplicate.
 
 ***
 

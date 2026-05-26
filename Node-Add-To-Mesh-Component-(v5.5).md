@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Add-To-Mesh-Component).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Add-To-Mesh-Component-(v5.8)).
 
 ---
 
@@ -17,7 +17,7 @@ Adds additional Mesh Sections to an already existing Mesh Component node.
 * **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
     * **Only manually created LODs:** Only LOD with connections will appear in the generated Skeletal Mesh.
-    * **Automatic from mesh:** See [Automatic from mesh](v5.5-Node-Mesh-Componen##automatic-from-mesh) section.
+    * **Automatic from mesh:** See [Automatic from mesh](Node-Mesh-Componen-(v5.5)##automatic-from-mesh) section.
     * **Inherit from parent component:** Use parent Mesh Component node strategy.
 
 ## Input Pins

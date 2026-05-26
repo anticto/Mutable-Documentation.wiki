@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Projector-Parameter).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Projector-Parameter-(v5.8)).
 
 ---
 
@@ -37,7 +37,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
 
-**Parameter UI Metadata:** [Metadata](v5.5-UI-Metadata) associated to this projector parameter.
+**Parameter UI Metadata:** [Metadata](UI-Metadata-(v5.5)) associated to this projector parameter.
 
 ***
 

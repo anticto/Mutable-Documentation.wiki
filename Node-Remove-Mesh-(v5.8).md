@@ -11,7 +11,7 @@ WARNING: Each LOD is processed individually, so the input mesh LOD vertices need
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.8-Node-Modifier-Properties). This node doesn't have any additional properties.
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.8)). This node doesn't have any additional properties.
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/e8d74d30-afd3-430e-add8-392087bd897c">
 

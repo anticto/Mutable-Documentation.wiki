@@ -1,4 +1,4 @@
-Mutable supports using multiple UV channels in Mesh Sections, each with its [layout strategy](v5.8-texture-layouts). This means texture parameters can have different customization options per UV channel.
+Mutable supports using multiple UV channels in Mesh Sections, each with its [layout strategy](texture-layouts-(v5.8)). This means texture parameters can have different customization options per UV channel.
 
 # How to use them?
 
@@ -15,19 +15,19 @@ Below, you will find the list of the nodes that can interact with different or m
 
 In the Node Properties tab of this node, we can decide which texture parameters are exposed to it and how the layout will affect the texture.
 
-[Mesh Section node reference page](v5.8-Node-Mesh-Section)
+[Mesh Section node reference page](Node-Mesh-Section-(v5.8))
 
 ## Skeletal Mesh node
 
 The behavior of each UV channel can be defined per mesh section in the Layout Editor category inside the Node Properties tab.
 
-[Skeletal Mesh node reference page](v5.8-Node-Skeletal-Mesh)
+[Skeletal Mesh node reference page](Node-Skeletal-Mesh-(v5.8))
 
 ## Table node
 
 The behavior of each UV channel can be defined per mesh section in the Layout Editor category inside the Node Properties tab.
 
-[Table node reference page](v5.8-Node-Table)
+[Table node reference page](Node-Table-(v5.8))
 
 ## Edit Mesh Section Modifier node
 
@@ -36,22 +36,22 @@ It is possible to edit texture parameters from a Mesh Section with an Edit Mesh 
 Edit Mesh section nodes can only edit textures from a single UV channel. To edit all textures from Mesh Sections with multiple UV channels, an edit 
 node will be required for each of the channels to modify.
 
-[Edit Mesh Section node reference page](v5.8-Node-Edit-Mesh-Section)
+[Edit Mesh Section node reference page](Node-Edit-Mesh-Section-(v5.8))
 
 ## Remove Mesh Blocks modifier node
 
 The "UV Layout" property in the node properties can be used to select the UV channel to remove blocks from. The mesh fragment within the layout blocks will be removed from all textures and UV channels.
 
-[Remove Mesh Blocks node reference page](v5.8-Node-Remove-Mesh-Blocks).
+[Remove Mesh Blocks node reference page](Node-Remove-Mesh-Blocks-(v5.8)).
 
 ## Texture Project node
 
 The UV channel to project to can be specified in the node’s properties tab with the option “Layout”.
 
-[Texture Project node reference page](v5.8-Node-Texture-Project).
+[Texture Project node reference page](Node-Texture-Project-(v5.8)).
 
 ## Group Projector Parameter node
 
 The UV channel to project to can be specified in the node’s properties tab with the option “UVLayout”.
 
-[Group Projector Parameter node reference page](v5.8-Node-Group-Projector-Parameter).
+[Group Projector Parameter node reference page](Node-Group-Projector-Parameter-(v5.8)).

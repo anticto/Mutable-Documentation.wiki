@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Color-Parameter).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Color-Parameter-(v5.8)).
 
 ---
 
@@ -33,7 +33,7 @@ Let the user freely choose the color of a shirt at runtime.
 
 **Parameter Name:** Name of the color parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Parameter UI Metadata:** [UI Metadata](v5.5-UI-Metadata) associated to the color parameter.
+**Parameter UI Metadata:** [UI Metadata](UI-Metadata-(v5.5)) associated to the color parameter.
 
 ***
 

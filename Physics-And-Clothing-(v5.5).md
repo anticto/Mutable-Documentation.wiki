@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Physics-And-Clothing).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Physics-And-Clothing-(v5.8)).
 
 ---
 

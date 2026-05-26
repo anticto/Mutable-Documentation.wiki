@@ -1,10 +1,10 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Use-Data-Tables-with-Table-Nodes).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Use-Data-Tables-with-Table-Nodes-(v5.8)).
 
 ---
 
 ## How to use table nodes
 
-This article explains how to create and use a [Table Node](v5.5-Node-Table) to create variations of objects with similar characteristics.
+This article explains how to create and use a [Table Node](Node-Table-(v5.5)) to create variations of objects with similar characteristics.
 
 ### Required Assets
 There are two assets required to create a Table Node :

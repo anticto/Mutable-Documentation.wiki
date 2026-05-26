@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Workflows).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Workflows-(v5.8)).
 
 ---
 
@@ -13,8 +13,8 @@ This is the most common scenario in which the game lets the players change param
 Steps:
 * In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
 * In the Editor: Set the default values for each parameter in the CustomizableObject **or** create CustomizableObjectInstances with multiple example default values as a starting point for the player.
-* In the Editor: Create **[Object States](v5.5-States)** for every scenario where the player will be modifying parameters, and an additional state for the in-game version of the characters.
-* In the gameplay code: Add the gameplay states and UI for the customization scenarios. Optionally use a **[data-driven UI](v5.5-User-Interface)** for scalability and reduced development iteration.
+* In the Editor: Create **[Object States](States-(v5.5))** for every scenario where the player will be modifying parameters, and an additional state for the in-game version of the characters.
+* In the gameplay code: Add the gameplay states and UI for the customization scenarios. Optionally use a **[data-driven UI](User-Interface-(v5.5))** for scalability and reduced development iteration.
 * When packaging, the CustomizableObject and CustomizableObjectInstance assets will be cooked.
 
 ## 2. Gameplay effects
@@ -23,7 +23,7 @@ This is similar the the previous one but instead of the player, it is the gamepl
 
 Steps:
 * In the Editor: Create a CustomizableObject asset with the parameters that the game code will be able to change.
-* In the Editor: Create **[Object States](v5.5-States)** for every scenario where the gameplay code will be modifying parameters.
+* In the Editor: Create **[Object States](States-(v5.5))** for every scenario where the gameplay code will be modifying parameters.
 * In the gameplay code: Create the different CustomizableObjectInstance at runtime and manage its states to change the parameters as required.
 * When packaging, the CustomizableObject assets will be cooked.
 
@@ -44,7 +44,7 @@ This is a similar scenario than #3, but in this case the instances are baked int
 Steps:
 * In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
 * In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
-* In the Editor: [Bake](v5.5-Baking-Instances) every CustomizableObjectInstance asset into standard Unreal assets.
+* In the Editor: [Bake](Baking-Instances-(v5.5)) every CustomizableObjectInstance asset into standard Unreal assets.
 * In the gameplay code: used the baked assets as required.
 * When packaging, the baked SkeletalMesh, Material and Texture assets will be cooked.
 

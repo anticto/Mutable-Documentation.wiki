@@ -10,7 +10,7 @@ Make a colored texture with transparency from four grayscale textures that repre
 
 ## Use Cases
 
-Rebuild a texture separated from a [Texture To Channels Node](v5.8-Node-Texture-To-Channels) after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
+Rebuild a texture separated from a [Texture To Channels Node](Node-Texture-To-Channels-(v5.8)) after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
 
 ***
 

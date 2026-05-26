@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Mesh-Morph-Stack-Application).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Mesh-Morph-Stack-Application-(v5.8)).
 
 ---
 
@@ -8,13 +8,13 @@
 
 ## Function
 
-Apply a [Mesh Morph Stack Definition](v5.5-Node-Mesh-Morph-Stack-Definition) node to a mesh.
+Apply a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition-(v5.5)) node to a mesh.
 
 ***
 
 ## Use Cases
 
-If the amount of morph targets to apply to a  mesh is large, it is recommended to use a Morph Stack Application (with a [Mesh Morph Stack Definition](v5.5-Node-Mesh-Morph-Stack-Definition) node) instead of using several [Mesh Morph](v5.5-Node-Mesh-Morph) nodes. 
+If the amount of morph targets to apply to a  mesh is large, it is recommended to use a Morph Stack Application (with a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition-(v5.5)) node) instead of using several [Mesh Morph](Node-Mesh-Morph-(v5.5)) nodes. 
 
 ***
 

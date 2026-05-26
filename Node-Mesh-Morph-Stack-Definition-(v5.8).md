@@ -10,7 +10,7 @@ Provide a simple workflow to assign weights to a large number of morphs targets 
 
 ## Use Cases
 
-If the amount of morph targets to apply to a mesh is large, it is recommended to use a Morph Stack Definition (with a [Mesh Morph Stack Application](v5.8-Node-Mesh-Morph-Stack-Application) node) instead of using several [Mesh Morph](v5.8-Node-Mesh-Morph) nodes.
+If the amount of morph targets to apply to a mesh is large, it is recommended to use a Morph Stack Definition (with a [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application-(v5.8)) node) instead of using several [Mesh Morph](Node-Mesh-Morph-(v5.8)) nodes.
 
 ***
 

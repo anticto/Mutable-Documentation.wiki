@@ -1,10 +1,10 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Storage-And-Replication).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Storage-And-Replication-(v5.8)).
 
 ---
 
 ## Overview 
 
-As explained in the [Basic Concepts](v5.5-Basic-Concepts) page, Customizable Object assets contain all the data to generate all possible combinations of an object. One single combination is represented by a CustomizableObjectInstance asset, which contains only a reference to a CustomizableObject and the values for each of the parameters it exposes.
+As explained in the [Basic Concepts](Basic-Concepts-(v5.5)) page, Customizable Object assets contain all the data to generate all possible combinations of an object. One single combination is represented by a CustomizableObjectInstance asset, which contains only a reference to a CustomizableObject and the values for each of the parameters it exposes.
 
 There are 2 use cases for this data:
 

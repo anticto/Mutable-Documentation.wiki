@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Mesh-Section).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Mesh-Section-(v5.8)).
 
 ---
 
@@ -35,7 +35,7 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 
 **UV Layout Mode **(Pin Viewer array texture dropdown)**:** The mode "From Material" indicates that the UV will be same as the one defined in the "UVs" input pin on the node "Param2D" on the material graph. The mode Index allows defining from mutable which UV index will be used, without the need of altering the material graph. In **Ignore** mode indicates that the texture should not be transformed by any layout; these textures will not be reduced automatically for LODs.
 
-**UV Layout Index** : The index of the UV layout to use with the textures connected to this pin. This decides what layout settings are properties from the different [UV Layouts Properties](v5.5-UV-Layouts-Properties) are applied to this textures. If set to **-1** no layout transformation is applied to this texture.
+**UV Layout Index** : The index of the UV layout to use with the textures connected to this pin. This decides what layout settings are properties from the different [UV Layouts Properties](UV-Layouts-Properties-(v5.5)) are applied to this textures. If set to **-1** no layout transformation is applied to this texture.
 
 **Reference Texture **(Pin Viewer array texture asset)**:** Optional texture that defines the final texture configuration. If it's not set, it's considered to be the texture that is in the skeletal mesh of the same name and slot. The reference Texture is used as a source for some texture properties that Mutable doesn't modify, like LOD Bias, Texture Group, Mip Generation Settings, Max Texture Size, sRGB, Filter, Compression Settings, Dither Mip Map Alpha and others.
 

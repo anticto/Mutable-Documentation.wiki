@@ -34,7 +34,7 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 * **Texture Size Y:** If no Reference Texture is provided, the size Y of the texture.
 
-* **Parameter UI Metadata:** See [UI Metadata](v5.8-UI-Metadata) section.
+* **Parameter UI Metadata:** See [UI Metadata](UI-Metadata-(v5.8)) section.
 
 ***
 

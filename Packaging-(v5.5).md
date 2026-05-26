@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Packaging).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Packaging-(v5.8)).
 
 ---
 
@@ -54,4 +54,4 @@ The Embedded Data Limit setting in the compilation options sets the embedded dat
 # Customizable Object Instance Assets
 
 Instances are also packed into the build, but their size is usually negligible since they only contain parameter values.
-These values are stored in a portable way to support adding, removing, and changing parameters in the source graph of the Customizable Object. At runtime, the parameters and values will be validated and updated. See the section for [Storage and Replication](v5.5-Storage-And-Replication) for details.
+These values are stored in a portable way to support adding, removing, and changing parameters in the source graph of the Customizable Object. At runtime, the parameters and values will be validated and updated. See the section for [Storage and Replication](Storage-And-Replication-(v5.5)) for details.

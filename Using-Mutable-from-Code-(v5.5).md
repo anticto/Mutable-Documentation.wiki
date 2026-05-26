@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Using-Mutable-from-Code).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Using-Mutable-from-Code-(v5.8)).
 
 ---
 
@@ -21,7 +21,7 @@ if (CustomizableObject)
 
 ### Connecting Instances with Actors
 
-The best way to link an instance to an actor is to use the CustomizableSkeletalComponent, which can be attached to the actor’s SkeletalMeshComponent in order to update and replace the mesh asset with a Mutable generated SkeletalMesh (in case of [Mesh Component](v5.5-Node-Mesh-Component) node), or a standard Unreal Engine SkeletalMesh (in case of a [Passthrough Mesh Component](v5.5-Node-Passthrough-Mesh-Component) node).
+The best way to link an instance to an actor is to use the CustomizableSkeletalComponent, which can be attached to the actor’s SkeletalMeshComponent in order to update and replace the mesh asset with a Mutable generated SkeletalMesh (in case of [Mesh Component](Node-Mesh-Component-(v5.5)) node), or a standard Unreal Engine SkeletalMesh (in case of a [Passthrough Mesh Component](Node-Passthrough-Mesh-Component-(v5.5)) node).
 
 Creating the component as shown below, when the actor is added to a level, it will automatically show the customized skeletal mesh.
 

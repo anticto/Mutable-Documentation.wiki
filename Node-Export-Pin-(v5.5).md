@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Export-Pin).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Export-Pin-(v5.8)).
 
 ---
 
@@ -14,7 +14,7 @@ Define a value useful for multiple customizable object children, like the team c
 ## Node Properties
 <img align=left src="https://user-images.githubusercontent.com/7405808/234925723-2df2260a-6ffd-43bf-acf7-20954be315a8.png">
 
-**Name:** Name of the exported value, to find it in an [Import Pin](v5.5-Node-Import-Pin) of the same type.
+**Name:** Name of the exported value, to find it in an [Import Pin](Node-Import-Pin-(v5.5)) of the same type.
 
 ## Input Pins
-**Object:** Runtime value that will be exported to every Customizable Object [Import Pin](v5.5-Node-Import-Pin) that selects this name on this Customizable Object. Each Export Pin Node kind only accepts a value of its same Type.
+**Object:** Runtime value that will be exported to every Customizable Object [Import Pin](Node-Import-Pin-(v5.5)) that selects this name on this Customizable Object. Each Export Pin Node kind only accepts a value of its same Type.

@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Mesh-Morph).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Mesh-Morph-(v5.8)).
 
 ---
 
@@ -17,7 +17,7 @@ Change the shape of the nose.
 Change the shape of the moustache to adapt to the change of shape of the nose.
 
 Additionally the node can also deform physics bodies and skeletons to accommodate the new proportions of the resulting mesh.
-This functionality, still experimental, is analogous to the [Mesh Reshape Node](v5.5-Node-Mesh-Reshape). In this case, the source mesh takes the 
+This functionality, still experimental, is analogous to the [Mesh Reshape Node](Node-Mesh-Reshape-(v5.5)). In this case, the source mesh takes the 
 role of the base shape mesh and the target is the morphed mesh. A similar bone selection to the one in the Mesh Reshape Node can be found.
 
 ***

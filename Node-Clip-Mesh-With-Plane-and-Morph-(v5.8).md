@@ -10,7 +10,7 @@ Cut any of the geometry that passes a certain point with a graceful cutting line
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.8-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.8)). In addition to that, this node has the following properties:
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/03a4fbb1-c494-423b-9042-716a251de6bb">
 

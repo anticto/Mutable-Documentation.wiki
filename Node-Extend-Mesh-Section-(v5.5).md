@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Extend-Mesh-Section).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Extend-Mesh-Section-(v5.8)).
 
 ---
 
@@ -15,7 +15,7 @@ Extend the outfit of a character with a shirt.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.5-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/27f45dc2-8447-40af-b1c1-0e01a7b5cb04">
 

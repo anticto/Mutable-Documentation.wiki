@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Import-Pin).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Import-Pin-(v5.8)).
 
 ---
 
@@ -17,7 +17,7 @@ Modify the current object by a value that is defined at one of its ancestors, li
 
 **(source Customizable Object dropdown):** The Customizable Object that has the export variable that this node imports.
 
-**(export value name dropdown):** Name of the [Export Pin](v5.5-Node-Export-Pin) that this **Import Pin Node** imports.
+**(export value name dropdown):** Name of the [Export Pin](Node-Export-Pin-(v5.5)) that this **Import Pin Node** imports.
 
 ## Output Pins
 

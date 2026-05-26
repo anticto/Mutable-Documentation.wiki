@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Edit-Mesh-Section).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Edit-Mesh-Section-(v5.8)).
 
 ---
 
@@ -16,7 +16,7 @@ Add wrinkles to make an aged face.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.5-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
 <img width="385" alt="image" src="https://github.com/user-attachments/assets/9db6726a-2039-42df-9d0f-bc38c0a4c9b9">
 

@@ -13,13 +13,13 @@ In order to take advantage of states in-game, you must set the state if the Cust
 
 ## Runtime Parameters
 The Runtime Parameters array defines the set of parameters that Mutable will use to optimize a given State. Each of these parameters can be of the following types:
-- [Object Group](v5.8-Node-Object-Group)
-- [Float Parameter](v5.8-Node-Float-Parameter)
-- [Enum Parameter](v5.8-Node-Enum-Parameter)
-- [Color Parameter](v5.8-Node-Color-Parameter)
-- [Texture Parameter](v5.8-Node-Texture-Parameter)
-- [Projector Parameter](v5.8-Node-Projector-Parameter)
-- [Group Projector Parameter](v5.8-Node-Group-Projector-Parameter)
+- [Object Group](Node-Object-Group-(v5.8))
+- [Float Parameter](Node-Float-Parameter-(v5.8))
+- [Enum Parameter](Node-Enum-Parameter-(v5.8))
+- [Color Parameter](Node-Color-Parameter-(v5.8))
+- [Texture Parameter](Node-Texture-Parameter-(v5.8))
+- [Projector Parameter](Node-Projector-Parameter-(v5.8))
+- [Group Projector Parameter](Node-Group-Projector-Parameter-(v5.8))
 
 The Runtime Parameters array can be found on the bottom of the Base Object and Child Object properties details:
 

@@ -15,7 +15,7 @@ Let the user modify a morph allowing for arbitrary intermediate values.
 
 **Parameter Name:** Name of the float parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Parameter UI Metadata:** [UI metadata](v5.8-UI-Metadata) associated to the float parameter.
+**Parameter UI Metadata:** [UI metadata](UI-Metadata-(v5.8)) associated to the float parameter.
 
 ## Output Pins
 

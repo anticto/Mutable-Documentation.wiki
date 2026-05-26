@@ -41,7 +41,7 @@ No. Mutable only builds meshes and textures for your static or skeletal objects,
 
 ### Does Mutable provide a crowd system?
 
-Yes, Mutable provide a built-in out-of-the-box example system to generate crowds. Its customization features combined with LOD support is used to easily create populations. These kind of systems are very tailored to each project, so you can use this one as an example to create your own. Check [this page](v5.8-Populations) for more information. 
+Yes, Mutable provide a built-in out-of-the-box example system to generate crowds. Its customization features combined with LOD support is used to easily create populations. These kind of systems are very tailored to each project, so you can use this one as an example to create your own. Check [this page](Populations-(v5.8)) for more information. 
 
 ### Is it possible to connect the solution to any Navigation System, IK solver, and Crowd System?
 
@@ -69,7 +69,7 @@ Mutable does not provide any additional dynamic system on top of what UE provide
 
 ### Does Mutable support the hair grooms and hair rendering system released in UE?
 
-There is experimental support for Unreal Engine's [Grooms](v5.8-Grooms).
+There is experimental support for Unreal Engine's [Grooms](Grooms-(v5.8)).
 
 ### Does Mutable support morphs?
 

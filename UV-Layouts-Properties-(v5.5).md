@@ -1,8 +1,8 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-UV-Layouts-Properties).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](UV-Layouts-Properties-(v5.8)).
 
 ---
 
-Several nodes in the Mutable graph handle the management of texture UV layouts. See the [Texture Layout](v5.5-Texture-Layouts) examples for more information. Additionally, some nodes can also use UV layout blocks to control their operation like the [Remove Mesh Blocks](v5.5-Node-Remove-Mesh-Blocks) modifier node.
+Several nodes in the Mutable graph handle the management of texture UV layouts. See the [Texture Layout](Texture-Layouts-(v5.5)) examples for more information. Additionally, some nodes can also use UV layout blocks to control their operation like the [Remove Mesh Blocks](Node-Remove-Mesh-Blocks-(v5.5)) modifier node.
 
 Each Mesh Section may have several UV channels used in the materials, usually for texturing. In Mutable you can specify how each of this should be managed. 
 
@@ -12,7 +12,7 @@ Each Mesh Section may have several UV channels used in the materials, usually fo
 
 ## Layout Properties
 
-These properties appear in the [Skeletal Mesh Node](v5.5-Node-Skeletal-Mesh) and the [Table Node](v5.5-Node-Table) for each available layout in each mesh section represented by the nodes.
+These properties appear in the [Skeletal Mesh Node](Node-Skeletal-Mesh-(v5.5)) and the [Table Node](Node-Table-(v5.5)) for each available layout in each mesh section represented by the nodes.
 
 <img width="635" alt="image" src="https://github.com/user-attachments/assets/33adb23d-2d86-49a7-9f8c-2f2bbfb43810">
 

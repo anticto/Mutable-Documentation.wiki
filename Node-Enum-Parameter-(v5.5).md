@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Enum-Parameter).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Enum-Parameter-(v5.8)).
 
 ---
 
@@ -6,7 +6,7 @@
 
 ## Function
 
-Exposes a parameter offering multiple choices to modify the Customizable Object. It also defines a default value. It's abstract, it does not define what type those options refer to. It is usually linked to a [switch nodes](v5.5-Node-Switch). This allows changing textures, meshes, colors and numbers at the same time when a single enum parameter changes.
+Exposes a parameter offering multiple choices to modify the Customizable Object. It also defines a default value. It's abstract, it does not define what type those options refer to. It is usually linked to a [switch nodes](Node-Switch-(v5.5)). This allows changing textures, meshes, colors and numbers at the same time when a single enum parameter changes.
 
 ## Use Cases
 Change a mesh that can have at most one version active at any time, like offer the option to chose what glasses is a character wearing, if any.
@@ -23,7 +23,7 @@ Offer many different cybernetic implants to the ear area of a character, changin
 
 **Values**: Options offered by this enum.
 * **Name:** Name of the option
-* **Parameter UI Metadata:** [Metadata](v5.5-UI-Metadata) associated to this single enumeration option.
+* **Parameter UI Metadata:** [Metadata](UI-Metadata-(v5.5)) associated to this single enumeration option.
 
 ## Output Pins
 

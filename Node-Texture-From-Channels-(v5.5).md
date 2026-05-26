@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Texture-From-Channels).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Texture-From-Channels-(v5.8)).
 
 ---
 
@@ -14,7 +14,7 @@ Make a colored texture with transparency from four grayscale textures that repre
 
 ## Use Cases
 
-Rebuild a texture separated from a [Texture To Channels Node](v5.5-Node-Texture-To-Channels) after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
+Rebuild a texture separated from a [Texture To Channels Node](Node-Texture-To-Channels-(v5.5)) after making a modification that only affects some of the channels, like turning down the blue and green channels on a tattoo to make it fade with age.
 
 ***
 

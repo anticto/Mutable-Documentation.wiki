@@ -10,7 +10,7 @@ Fine grained mesh clipping in texture space.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.8-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.8)). In addition to that, this node has the following properties:
 
 <img width="394" alt="image" src="https://github.com/user-attachments/assets/9519f883-93c5-4938-a008-f4f07be611f0">
 

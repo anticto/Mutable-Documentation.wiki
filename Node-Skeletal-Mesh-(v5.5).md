@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Skeletal-Mesh).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Skeletal-Mesh-(v5.8)).
 
 ---
 
@@ -26,9 +26,9 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 **Animation Gameplay Tags** : This is metadata that will be attached to this skeletal mesh node in the form of tags. If a generated CustomizableObjectInstance/skeletal mesh ends up using this skeletal mesh, it will also have these tags. It will be possible to query them via the Mutable API (NOT grouped by component and AnimBlueprintSlot). They can be used to indicate that certain variables or features should be enabled/disabled in the anim instances. For example, if the generated character equips a physically-simulated cape, it can be used to indicate that physical simulation should be enabled in the character's anim instance. If the cape is not equipped, the tag won't be present and the physical simulation should be disabled for performance reasons.
 
-**Real Time Morph Targets** : Data relevant for the use of real-time morph targets in the generated instances. See [this section](v5.5-Real‐Time-Morphs) for details.
+**Real Time Morph Targets** : Data relevant for the use of real-time morph targets in the generated instances. See [this section](Real‐Time-Morphs-(v5.5)) for details.
 
-**Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [UV Layouts Properties](v5.5-UV-Layouts-Properties) for details.
+**Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [UV Layouts Properties](UV-Layouts-Properties-(v5.5)) for details.
 
 **Pins**: Control what output pins are shown in the graph node. This is necessary to prevent big assets with lots of sections and LODs from creating unmanageable nodes.
 

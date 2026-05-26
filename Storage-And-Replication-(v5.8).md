@@ -1,6 +1,6 @@
 ## Overview 
 
-As explained in the [Basic Concepts](v5.8-Basic-Concepts) page, Customizable Object assets contain all the data to generate all possible combinations of an object. One single combination is represented by a CustomizableObjectInstance asset, which contains only a reference to a CustomizableObject and the values for each of the parameters it exposes.
+As explained in the [Basic Concepts](Basic-Concepts-(v5.8)) page, Customizable Object assets contain all the data to generate all possible combinations of an object. One single combination is represented by a CustomizableObjectInstance asset, which contains only a reference to a CustomizableObject and the values for each of the parameters it exposes.
 
 There are 2 use cases for this data:
 

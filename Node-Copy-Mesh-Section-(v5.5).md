@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Copy-Mesh-Section).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Copy-Mesh-Section-(v5.8)).
 
 ---
 
@@ -13,7 +13,7 @@ Duplicates a Mesh Section node by copying its material inputs and properties wit
 
 ## Use Cases
 
-Modify an existing [Mesh Section](v5.5-Node-Mesh-Section) node without having to create a duplicate.
+Modify an existing [Mesh Section](Node-Mesh-Section-(v5.5)) node without having to create a duplicate.
 
 ***
 

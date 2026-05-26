@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Morph-Mesh-Section).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Morph-Mesh-Section-(v5.8)).
 
 ---
 
@@ -15,7 +15,7 @@ Deform an accessory when another one is selected.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.5-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/50288898-b592-45f9-ba0d-a4de8d578c16">
 

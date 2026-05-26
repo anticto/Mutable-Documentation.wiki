@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Texture-Parameter).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Texture-Parameter-(v5.8)).
 
 ---
 
@@ -38,7 +38,7 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 * **Texture Size Y:** If no Reference Texture is provided, the size Y of the texture.
 
-* **Parameter UI Metadata:** See [UI Metadata](v5.5-UI-Metadata) section.
+* **Parameter UI Metadata:** See [UI Metadata](UI-Metadata-(v5.5)) section.
 
 ***
 

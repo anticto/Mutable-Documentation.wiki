@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Grooms).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Grooms-(v5.8)).
 
 ---
 
@@ -18,7 +18,7 @@ To use grooms with Mutable you need to enable _Grooms Extensions For Mutable_ pl
 <img width="103" alt="image" src="https://github.com/user-attachments/assets/42974f3b-668e-4c43-8728-818c6b8413ff">
 
 ## Usage
-Grooms can be added to any Skeletal Mesh Component tagged by Mutable (see [Node Mesh Component](v5.5-Node-Mesh-Component)). Groom Components will be dynamically created as children of tagged Skeletal Mesh Component.
+Grooms can be added to any Skeletal Mesh Component tagged by Mutable (see [Node Mesh Component](Node-Mesh-Component-(v5.5))). Groom Components will be dynamically created as children of tagged Skeletal Mesh Component.
 
 1. Create a new Groom Constant node and specify, with the _Component Name_, which component do you want it to bound.
 2. In the Node Properties panel, specify the Groom and Binding assets. The Binding asset must have, as Target Skeletal Mesh, the same Skeletal Mesh as the one in the bound Skeletal Mesh Component. Other properties will be automatically copied to the dynamically created Groom Component.

@@ -10,11 +10,11 @@ vertices and what is clipped. Vertices in the affected meshes are attached to th
 ## Use Cases
 
 This node can be used to tuck clothing garments into others and clip the unseen parts when a more generic shape than the ellipses provided by the
-[ClipMorphMesh Node](v5.8-Node-Clip-Mesh-With-Plane-and-Morph) is needed.
+[ClipMorphMesh Node](Node-Clip-Mesh-With-Plane-and-Morph-(v5.8)) is needed.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.8-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.8)). In addition to that, this node has the following properties:
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b">
 

@@ -1,4 +1,4 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Skeletons-and-Mutable).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Skeletons-and-Mutable-(v5.8)).
 
 ---
 
@@ -15,7 +15,7 @@ This feature allows for a more modular approach than adding extra bones to an ex
 
 ### Using Linked Anim Graphs to animate the generated meshes.
 
-Linked Anim Graph nodes can run multiple Anim BPs on a single component. This may be useful if you want one of the accessories to play a specific animation. Mutable can establish a correlation between animation instances and merged meshes to be linked to the component's Anim BP. See the animation-related properties of [Skeletal Mesh](v5.5-Node-Skeletal-Mesh) and [Table](v5.5-Node-Table) nodes.
+Linked Anim Graph nodes can run multiple Anim BPs on a single component. This may be useful if you want one of the accessories to play a specific animation. Mutable can establish a correlation between animation instances and merged meshes to be linked to the component's Anim BP. See the animation-related properties of [Skeletal Mesh](Node-Skeletal-Mesh-(v5.5)) and [Table](Node-Table-(v5.5)) nodes.
 
 ***
 
@@ -23,7 +23,7 @@ Linked Anim Graph nodes can run multiple Anim BPs on a single component. This ma
 
 ### Avoid merging complex skeletons.
 
-The skeleton of a character’s head, like a MetaHuman head, may have hundreds, if not thousands, of bones and many additional data structures, such as anim curves. Merging these skeletons may be expensive. A good approach here would be to create a separate [mesh component](v5.5-Node-Mesh-Component) for these meshes.
+The skeleton of a character’s head, like a MetaHuman head, may have hundreds, if not thousands, of bones and many additional data structures, such as anim curves. Merging these skeletons may be expensive. A good approach here would be to create a separate [mesh component](Node-Mesh-Component-(v5.5)) for these meshes.
 
 For example, creating a skeletal mesh for the head and a mesh for the body and its accessories.
 

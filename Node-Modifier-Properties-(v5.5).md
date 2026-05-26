@@ -1,8 +1,8 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Node-Modifier-Properties).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Modifier-Properties-(v5.8)).
 
 ---
 
-Modifiers are a type of node that applies its effect to a number of other nodes in the entire Customizable Object structure. Modifiers can merge mesh sections, patch textures, clip meshes, etc. The way to decide *what* other nodes are affected, is by using *Tags*. They type of node that can be affected by a Modifier dependes on the type of modifier, but it is basically [Mesh Section Nodes](v5.5-Node-Mesh-Section).
+Modifiers are a type of node that applies its effect to a number of other nodes in the entire Customizable Object structure. Modifiers can merge mesh sections, patch textures, clip meshes, etc. The way to decide *what* other nodes are affected, is by using *Tags*. They type of node that can be affected by a Modifier dependes on the type of modifier, but it is basically [Mesh Section Nodes](Node-Mesh-Section-(v5.5)).
 
 <img width="393" alt="image" src="https://github.com/user-attachments/assets/3bd53257-3885-44ce-8f66-0a6429c9896d">
 

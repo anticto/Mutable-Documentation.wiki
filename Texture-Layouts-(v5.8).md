@@ -1,4 +1,4 @@
-As introduced in the [Basic Concepts page](v5.8-Basic-Concepts#texture-layouts), UV layouts of every mesh can be managed by Mutable to optimize its use. They can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of what it can do.
+As introduced in the [Basic Concepts page](Basic-Concepts-(v5.8)#texture-layouts), UV layouts of every mesh can be managed by Mutable to optimize its use. They can be separated and organized into blocks to achieve some rendering, optimization and organization benefits. This page explains three examples of what it can do.
 
 # Texture and Mesh Section merge
 
@@ -25,7 +25,7 @@ The node graph of this example consist of a Base Object with a Child Object. The
 
 ## The UV layout settings
 
-In the properties tab of the the [Skeletal Mesh Node](v5.8-Node-Skeletal-Mesh), it allows to set a grid resolution in which to create the blocks. The resolution of the base mesh's Mesh Layout will establish the resolution of all the child meshes of the same Customizable Object hierarchy.
+In the properties tab of the the [Skeletal Mesh Node](Node-Skeletal-Mesh-(v5.8)), it allows to set a grid resolution in which to create the blocks. The resolution of the base mesh's Mesh Layout will establish the resolution of all the child meshes of the same Customizable Object hierarchy.
 
 In this example, the base mesh has a resolution of 2x2 and is organized in two blocks. These two blocks were strategically set as the mesh inside one of them will be entirely removed in a future customization.
 
@@ -41,7 +41,7 @@ The following image shows the resulting UV layout if no Child Object is active.
 
 ## Texture Merge
 
-The Extend Mesh modifier extends the mesh sections it is applied to, based on its tags (see [Tags and Modifiers](v5.8-Node-Modifier-Properties)). This means that its mesh is added to the modified mesh section and its textures are added to the modified section's textures. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
+The Extend Mesh modifier extends the mesh sections it is applied to, based on its tags (see [Tags and Modifiers](Node-Modifier-Properties-(v5.8))). This means that its mesh is added to the modified mesh section and its textures are added to the modified section's textures. The block resolution of this child's Mesh Layout is set to 1x1. This 1x1 block will be added to the base blocks.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c299570e-ac7d-4337-b99e-e8a9055e2598)
 
@@ -69,7 +69,7 @@ The following images show the resulting textures.
 
 # Use blocks for mesh removal
 
-Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [Remove Mesh Blocks](v5.8-Node-Remove-Mesh-Blocks) modifier node.
+Mutable allows mesh removal by selecting blocks in their UV layout. This can be achieved with the [Remove Mesh Blocks](Node-Remove-Mesh-Blocks-(v5.8)) modifier node.
 
 In this extension of the previous example, a bigger and blue base is added to the yellow pillar. A part of the yellow pillar mesh will be overlapped by the new blue base, so this part will be removed.
 

@@ -1,6 +1,6 @@
 ## How to use table nodes
 
-This article explains how to create and use a [Table Node](v5.8-Node-Table) to create variations of objects with similar characteristics.
+This article explains how to create and use a [Table Node](Node-Table-(v5.8)) to create variations of objects with similar characteristics.
 
 ### Required Assets
 There are two assets required to create a Table Node :

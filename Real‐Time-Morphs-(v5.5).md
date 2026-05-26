@@ -1,10 +1,10 @@
-> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](v5.8-Real‐Time-Morphs).
+> **Note:** This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Real‐Time-Morphs-(v5.8)).
 
 ---
 
 # Transfer real time Morph Targets
 
-In addition to support baked morphs [See [Morph Node](v5.5-Node-Mesh-Morph)] Mutable can also add
+In addition to support baked morphs [See [Morph Node](Node-Mesh-Morph-(v5.5))] Mutable can also add
 regular morph targets to the generated meshes. 
 
 This feature needs to be enabled per CutomizableObject in its compilation

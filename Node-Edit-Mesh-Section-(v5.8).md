@@ -12,7 +12,7 @@ Add wrinkles to make an aged face.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](v5.8-Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.8)). In addition to that, this node has the following properties:
 
 <img width="385" alt="image" src="https://github.com/user-attachments/assets/9db6726a-2039-42df-9d0f-bc38c0a4c9b9">
 
