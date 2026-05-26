@@ -50,7 +50,7 @@ The main panels of this interface are:
 The editor contains its own tool bar with the following elements:
 
 * **Save** Saves the current object.
-* **Compile** Compile the current object with all of its children and update the preview. This is necessary to reflect changes in the graph. Find out more about the compilation options in the [Performance Tuning](https://github.com/anticto/Mutable-Documentation/wiki#performance) documentation.
+* **Compile** Compile the current object with all of its children and update the preview. This is necessary to reflect changes in the graph. Find out more about the compilation options in the [Performance Tuning](Home#performance) documentation.
 * **Compile Only Selected** Compile the current object, and only the children that are currently in use in the preview. This is useful for faster iteration when the customizable object is very big.
 * **Texture Memory Analyzer**: Opens a tool panel that will show the resulting textures of the preview object and details like final size, format and memory usage.
 * **Performance Analyzer**: This button will open a tool that let's you benchmark the current object by generating many random instances and showing many relevant metrics like triangle count or generation time.

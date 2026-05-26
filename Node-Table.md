@@ -52,7 +52,7 @@ Generate multiple variations of a garment with a single node since this node all
 * **Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
 > The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if the users do not select a Mesh in the **Mesh Column** option.
 
-> More information about what these three properties do in the [[Skeletal Mesh Node documentation|https://github.com/anticto/Mutable-Documentation/wiki/Node-Skeletal-Mesh#node-properties]].
+> More information about what these three properties do in the [[Skeletal Mesh Node documentation|Node-Skeletal-Mesh#node-properties]].
 
 ### Layout Editor:
 

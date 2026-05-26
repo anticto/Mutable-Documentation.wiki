@@ -45,7 +45,7 @@ The generated face skeletal mesh should be set up to use the Metahuman-provided 
 
 # Passing the facial morphs to the GPU
 
-In order for the LOD0 facial animations to look completely right when zoomed-in, you should set up all the morphs in the face to be realtime (by default they are baked or removed). See the [Real-time morphs](https://github.com/anticto/Mutable-Documentation/wiki/real-time-morphs) section for more details on how to achieve that. Select all the morphs in each Metahuman face skeletal mesh node.
+In order for the LOD0 facial animations to look completely right when zoomed-in, you should set up all the morphs in the face to be realtime (by default they are baked or removed). See the [Real-time morphs](Real‐Time-Morphs) section for more details on how to achieve that. Select all the morphs in each Metahuman face skeletal mesh node.
 
 ![image](https://github.com/user-attachments/assets/13ebf505-fc30-4200-b6e7-d6572563978e)
 

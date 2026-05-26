@@ -29,7 +29,7 @@ Let the user freely choose the color of a shirt at runtime.
 
 **Parameter Name:** Name of the color parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-**Parameter UI Metadata:** [UI Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to the color parameter.
+**Parameter UI Metadata:** [UI Metadata](UI-Metadata) associated to the color parameter.
 
 ***
 

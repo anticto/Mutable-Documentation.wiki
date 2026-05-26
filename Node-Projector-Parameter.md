@@ -33,7 +33,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
 
-**Parameter UI Metadata:** [Metadata](https://github.com/anticto/Mutable-Documentation/wiki/UI-Metadata) associated to this projector parameter.
+**Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this projector parameter.
 
 ***
 
