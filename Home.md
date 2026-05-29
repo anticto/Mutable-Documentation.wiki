@@ -6,7 +6,13 @@
 
 **Mutable** is a built-in Unreal Engine plugin for creating highly customizable characters and other modular assets. It generates Skeletal Meshes, Materials, and Textures dynamically in the editor or at runtime, making it especially useful for character customization systems.
 
-Additional tutorials can be found at the [Unreal Developers Community](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials).
+In addition to this documentation, here is list official resources publicated so far:
+* [Mutable Tutorials](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials).
+* [Mutable sample | FAB](https://www.fab.com/listings/209e82f6-ad40-4253-b565-d2f65b12efe7)
+* Talks:
+    * [A Masterclass on Mutable Character Customization Workflows | Inside Unreal](https://www.youtube.com/watch?v=NMfjZp0oKqs&t=252s)
+    * [Deep Dive into Customizations](https://www.youtube.com/watch?v=OMgjYC-lggI)
+    * [Customize Anything: Embracing Mutable | Unreal Fest Bali 2025](https://www.youtube.com/watch?v=UKtoVg5GrGc&t)
 
 ## Overview
 
@@ -25,7 +31,7 @@ Assets, classes and other concepts used by Mutable.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235158696-d3848ac5-de22-4c5c-9746-0db5180e61af.png">
 
 
-#### [Example Workflows](Workflows)
+#### [Example Workflows](Example-Workflows)
 Description of the different ways of using Mutable, and how to set them up.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232075345-7b3a1bbe-54d7-46ef-a942-c4afb3c234d3.png">

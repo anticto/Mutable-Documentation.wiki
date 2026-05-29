@@ -4,7 +4,7 @@
 [Overview](Home#overview)
 * [Use Cases](Use-Cases)
 * [Basic concepts](Basic-Concepts)
-* [Example workflows](Workflows)
+* [Example Workflows](Example-Workflows)
 * [Frequently asked questions](FAQ)
 
 [User Reference](Home#user-reference)
