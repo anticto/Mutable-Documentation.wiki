@@ -28,8 +28,8 @@ In general, Mutable translates some of the recurrent CPU and memory cost at gene
 
 ### General
 
-* **Complex customizations:** The graph allows creating complex logic for your customizations, allowing multiple parts to interact between them.
-* **Collaborative:** Artists can work independently on their parts, while merging those is done later by Mutable (either at runtime or editor).
+* **Complex customizations:** The graph allows defining complex rules on how multiple parts must interact between them.
+* **Collaborative:** Artists can work independent parts. Merging of those is done later by Mutable (either at runtime or editor).
 
 
 
@@ -57,6 +57,6 @@ In general, Mutable translates some of the recurrent CPU and memory cost at gene
 * **Metadata:** Add metadata to the graph to create data-driven UIs.
 * **Cloth Editing:** Merge and edit cloth simulation data.
 * **Physics Editing:** Merge and deform collision physics assets together with the meshes.
-* "Metahuman DNA"
-* "Grooms"
+* Metahuman DNA
+* Grooms
 
