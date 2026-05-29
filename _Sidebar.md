@@ -1,6 +1,8 @@
 <details>
 <summary><b>v5.8</b></summary>
 
+[Home](Home)
+
 [Overview](Home#overview)
 * [Use Cases](Use-Cases)
 * [Basic concepts](Basic-Concepts)
@@ -32,6 +34,8 @@
 
 <details>
 <summary><b>v5.5</b></summary>
+
+[Home](Home-(v5.5))
 
 [Overview](Home-(v5.5)#overview)
 * [What is it for?](Use-Cases-(v5.5))

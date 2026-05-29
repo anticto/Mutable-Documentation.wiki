@@ -7,7 +7,7 @@
 **Mutable** is a built-in Unreal Engine plugin for creating highly customizable characters and other modular assets. It generates Skeletal Meshes, Materials, and Textures dynamically in the editor or at runtime, making it especially useful for character customization systems.
 
 In addition to this documentation, here is list official resources publicated so far:
-* [Mutable Tutorials](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials).
+* [Mutable Tutorials](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials)
 * [Mutable sample | FAB](https://www.fab.com/listings/209e82f6-ad40-4253-b565-d2f65b12efe7)
 * Videos:
     * [A Masterclass on Mutable Character Customization Workflows | Inside Unreal](https://www.youtube.com/watch?v=NMfjZp0oKqs&t=252s)
