@@ -1,10 +1,10 @@
-# Mutable: a character customization plugin for Unreal Engine
+# Mutable: A Customization Plugin for Unreal Engine
 
 
 <img align="left" width="100%" height="100%" src="https://user-images.githubusercontent.com/57942474/232061325-50cc0cda-bf86-4448-9498-2fcfa8dbdc70.png">
 
 
-**Mutable** is a plugin for Unreal Engine that generates dynamic skeletal meshes, materials and textures at runtime. It is mostly used to create character customization systems but it can be used for all kinds of dynamic content. Mutable is already included with Unreal Engine starting with version 5.1 as an experimental plugin, and became a beta plugin as of version 5.5. This documentation is for the 5.8 version. 
+**Mutable** is a built-in Unreal Engine plugin for creating highly customizable characters and other modular assets. It generates Skeletal Meshes, Materials, and Textures dynamically in the editor or at runtime, making it especially useful for character customization systems.
 
 Additional tutorials can be found at the [Unreal Developers Community](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials).
 
@@ -13,26 +13,26 @@ Additional tutorials can be found at the [Unreal Developers Community](https://d
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232069682-838ef553-56e2-41e8-a455-be41a8761467.PNG">
 
 
-#### [What is it for?](Use-Cases)
+#### [What Is It For?](Use-Cases)
 The different ways Mutable can help your project and a summary of its features.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232073732-b5e4fe48-944c-4c69-9b9e-5b870182c038.PNG">
 
 
-#### [Basic concepts](Basic-Concepts)
+#### [Basic Concepts](Basic-Concepts)
 Assets, classes and other concepts used by Mutable.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235158696-d3848ac5-de22-4c5c-9746-0db5180e61af.png">
 
 
-#### [Example workflows](Workflows)
-Description of how the different ways of using Mutable, and how to set them up.
+#### [Example Workflows](Workflows)
+Description of the different ways of using Mutable, and how to set them up.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232075345-7b3a1bbe-54d7-46ef-a942-c4afb3c234d3.png">
 
 
-#### [Frequently asked questions](FAQ)
-List of common inquires and requests.
+#### [Frequently Asked Questions](FAQ)
+List of common inquiries and requests.
 
 ## User Reference
 
@@ -66,14 +66,14 @@ Advice and tools to generate crowds with specific conditions and constraints.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
 
-#### [Real-time morphs](Real‐Time-Morphs)
+#### [Real-Time Morphs](Real‐Time-Morphs)
 What is the interaction of Mutable's morph system with Unreal Engine's?
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
 
 
-#### [Physics and clothing](Physics-And-Clothing)
+#### [Physics and Clothing](Physics-And-Clothing)
 Describe the interaction of Unreal's physics and clothing data with Mutable.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235161481-3550abcb-72ea-4d8d-a4bd-22ae6f3b64df.png">
@@ -86,7 +86,7 @@ Explain how to use Unreal Engine's grooms with Mutable.
 
 
 #### [Mutable and MetaHumans](Mutable-and-MetaHumans)
-Can mutable work with MetaHuman data?
+Can Mutable work with MetaHuman data?
 
 <img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/23b8c7dc-937a-4853-896c-73e847894dfd">
 
@@ -125,14 +125,14 @@ Explain the different ways Mutable can be used from Blueprint.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235126924-c677f74f-5c8e-4e60-be71-906eb873e6f2.png">
 
 
-#### [Resource usage](Resource-Usage)
+#### [Resource Usage](Resource-Usage)
 What Memory, CPU, GPU and disk resources are used and when.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235159477-37a58b05-0d07-4a10-9b3d-71d231c87248.png">
 
 
-#### [Packaging projects](Packaging)
+#### [Packaging Projects](Packaging)
 Explain what happens when packaging a project with Mutable assets.
 
 
@@ -153,12 +153,12 @@ How to use the different features to LOD your data.
 
 
 #### [Texture Streaming](Texture-Streaming)
-Interactions between Mutable and the Unreal Engine the texture streaming.
+Interactions between Mutable and Unreal Engine's texture streaming.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156479-7bdbb592-ba59-42cf-a0f2-379ddfc44afb.png">
 
 
-#### [Storage and replication](Storage-And-Replication)
+#### [Storage and Replication](Storage-And-Replication)
 How are customized objects stored and replicated on the network?
 
