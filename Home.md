@@ -158,6 +158,6 @@ How to use the different features to LOD your data.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156479-7bdbb592-ba59-42cf-a0f2-379ddfc44afb.png">
 
 
-#### [Storage and Replication](Storage-And-Replication)
+#### [Replication](Replication)
 How are customized objects stored and replicated on the network?
 

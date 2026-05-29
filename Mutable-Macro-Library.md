@@ -1,9 +1,5 @@
-⚠️**EXPERIMENTAL**⚠️
-
 # Overview
 Mutable Macros are small graphs that support Mutable nodes. These graphs can be instantiated in any Customizable Object graph. The purpose of this new type of graph is to reduce the amount of repeated node patterns.
-
-This feature is currently experimental, so expect limitations, bugs, and future API breakage.
 
 ## How to Use
 There is a new asset in the Mutable section of the asset creator of the content browser, the **Customizable Object Macro Library**. A Macro Library is an asset that allows users to create, edit and organize Macros. In order to create a Mutable Macro, users will need to create an instance of this asset.

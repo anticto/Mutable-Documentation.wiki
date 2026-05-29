@@ -28,7 +28,7 @@
 * [Packaging projects](Packaging)
 * [Customizable Object States](States)
 * [Level of Detail](Level-of-Detail)
-* [Storage and replication](Storage-And-Replication)
+* [Replication](Replication)
 
 </details>
 
