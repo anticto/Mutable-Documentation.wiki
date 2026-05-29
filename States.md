@@ -4,7 +4,9 @@ A State represents a specific use case of a Customizable Object in your game. Fo
 
 ## Creating States
 
-To create a new state, you must first select the top-most Base Object. The Details panel contains the State array in which you can add, remove and edit existing or new States.
+To create a new state, you must first select the top-most Base Object. The Details panel contains the State array in which you can add, remove and edit existing or new States. If no State is created, a default State with no optimized parameters and optimization options will be automatically created.
+
+Ideally, a game should have an "in-game" state with no optimized parameters, and several "customization" states to create and update objects in the different in-game customization scenarios.
 
 ### Runtime Parameters
 
@@ -23,17 +25,7 @@ States also give you more options in order to further optimize them. For each in
 * **Build Only First LOD:** Only generates the first LOD (highest quality). Reduces the update latency by skipping other LODs.
 * **Forced Parameter Values:** List of Enumeration Parameters that will be automatically changed when the State is selected. For example, allows you to hide the jackets when editing the shirts underneath. The first field represents the Enumeration Parameter name, while the second field is the forced value.
 
-
-
-
-
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/9475c7a3-a258-4964-9326-e42f207da225">
-
-States can be created at any Base Object node. If no State is created, a default State with no optimized parameters and optimization options will be automatically created. Additionally, a Child Object can contain its own States. A State defined at a Child Object functions identically to one defined at the Base Object.
-
-Ideally, a game should have an "in-game" state with no optimized parameters, and several "customization" states to create and update objects in the different in-game customization scenarios.
-
-
 
 ## Using States
 
