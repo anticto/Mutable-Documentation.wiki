@@ -1,63 +1,30 @@
-## Overview
+This page explains and compares the different ways Mutable can be used to generate customizations for a project. Every project has different needs, and Mutable can be adapted to fulfill them. Here are some common examples:
 
-This page explains and compares the different ways Mutable can be used to generate characters for a project. Every project has different needs and can use Mutable in any of these ways or a combination of them for different assets.
+## Player Customization
+This is the most common scenario, in which the game lets the players customize their character (or other assets) by changing parameters. This happens in-game at **realtime** in gameplay-specific scenarios (like a customization lobby), or just at **runtime** when loading into a level.
 
-## 1. Player customization
+This setup is usually achieved by instantiating a single cooked **Customizable Object** into multiple dynamically created **Customizable Object Instances**, one for each player. Then each player can control their own Instance parameters through a UI.
 
-This is the most common scenario in which the game lets the players change parameters of their character or any other game object (their pet, their weapon, the furniture on their house). This happens in-game at **realtime** in gameplay-specific scenarios (like a customization lobby), or just at **runtime** when loading into a level, or an object customized by another player becomes relevant.
+## Gameplay Effects
+This setup is very similar to **Player Customization**, but the Instance parameters are only exposed to gameplay code. Keep in mind that the customization is not instantaneous and in heavy scenarios it may take a fraction of a second to show up. For critical gameplay effects we recommend implementing those outside Mutable.
 
-Steps:
-* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
-* In the Editor: Set the default values for each parameter in the CustomizableObject **or** create CustomizableObjectInstances with multiple example default values as a starting point for the player.
-* In the Editor: Create **[Object States](States)** for every scenario where the player will be modifying parameters, and an additional state for the in-game version of the characters.
-* In the gameplay code: Add the gameplay states and UI for the customization scenarios. Optionally use a **[data-driven UI](User-Interface)** for scalability and reduced development iteration.
-* When packaging, the CustomizableObject and CustomizableObjectInstance assets will be cooked.
+## Predefined Instances
+In this scenario, we want the artists or designers to create the different Instances whose parameters will not change in-game. This can be used to create NPCs, or all the different versions of the player character. Since assets are still generated at runtime, you can also use these Instances as a starting point for runtime customization.
 
-## 2. Gameplay effects
+This setup can be achieved by cooking both the **Customizable Object** and the **Customizable Object Instances**. In game, assign an already cooked Instance to each Actor you want to customize.
 
-This is similar the the previous one but instead of the player, it is the gameplay code that changes object parameters. This may happen when a character puts of a helmet power-up it found in-game, or when the character walks into a mud pool at it becomes dirty, etc.
-
-Steps:
-* In the Editor: Create a CustomizableObject asset with the parameters that the game code will be able to change.
-* In the Editor: Create **[Object States](States)** for every scenario where the gameplay code will be modifying parameters.
-* In the gameplay code: Create the different CustomizableObjectInstance at runtime and manage its states to change the parameters as required.
-* When packaging, the CustomizableObject assets will be cooked.
-
-## 3. Predefined instances
-
-In this scenario, we want the artists or designers to create the different instances whose parameters will not change in-game. This can be used to create NPCs, or all the different versions of the player character when you don't want them to have fine-tuned control. The instances are still generated at runtime from Mutable data.
-
-Steps:
-* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
-* In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
-* In the gameplay code: Load and generate the CustomizableObjectInstances as required.
-* When packaging, the CustomizableObject and CustomizableObjectInstance assets will be cooked.
-
-## 4. Baked instances
-
-This is a similar scenario than #3, but in this case the instances are baked into standard Unreal assets in the editor. This removes all the performance impact from Mutable, but it may result in duplicated data (no mesh data will be shared among instances).
-
-Steps:
-* In the Editor: Create a CustomizableObject asset with the parameters that the player will be able to change.
-* In the Editor: Artists can create CustomizableObjectInstance assets customizaing the objects for every NPC, etc.
-* In the Editor: [Bake](Baking-Instances) every CustomizableObjectInstance asset into standard Unreal assets.
-* In the gameplay code: used the baked assets as required.
-* When packaging, the baked SkeletalMesh, Material and Texture assets will be cooked.
+## Baked Instances
+Unlike the previous setups, this setup cooks neither the **Customizable Object** nor the **Customizable Object Instance**. Assets are generated at Editor time by an artist or a script. This completely removes all the performance impact from Mutable, at the cost of zero runtime customization.
 
 ## Comparison
-In this table, **Object** refers to CustomizableObject assets, and **Instance** refers to **CustomizableObjectInstance** assets.
+Here is a quick comparison of the different ways Mutable can be used:
 
-|                             | 1. Player customization      | 2. Gameplay effects     | 3. Predefined instances    | 4. Baked instances              |
+|                             | **Player Customization**     | **Gameplay Effects**    | **Predefined Instances**   | **Baked Instances**             |
 | --------------------------- | ---------------------------- | ----------------------- | -------------------------- | ------------------------------- |
-| **Who Customizes**          | Player                       | Gameplay code           | Artist/Designer            | Artist/Designer                 |
-| **When are parameters set** | Game                         | Gameplay programming    | Editor                     | Editor                          |
-| **When does Mutable run**   | Game                         | Game                    | Game                       | Editor                          |
-| **In-game Asset Types**     | Object, Material             | Object, Material        | Object, Instance, Material | SkeletalMesh, Material, Texture |
-| **In-game Impact**          | Generation of Instances      | Generation of Instances | Generation of Instances    | None                            |
-| **Cook Impact**             | Compilation of Objects       | Compilation of Objects  | Compilation of Objects     | None                            |
-| **Editor Impact**           | None                         | None                    | None                       | Manual Baking of Instances      |
+| **Who Customizes**          | Player                       | Gameplay Code           | Artist                     | Artist                          |
+| **Who Sets Parameter Values** | Player (Game UI)          | Gameplay Code (C++)     | Artist (Editor)            | Artist (Editor)                 |
+| **Asset Generation**        | Runtime                      | Runtime                 | Runtime                    | Editor                          |
+| **Cook Impact**             | Compilation                  | Compilation             | Compilation                | -                               |
+| **In-game Impact**          | Generation                   | Generation              | Generation                 | -                               |
+| **Editor Impact**           | -                            | -                       | -                          | Compilation + Generation        |
 | **Quality**                 | Normal                       | Normal                  | Normal                     | High                            |
-
-The table _In-game Asset Types_ row doesn't include the pass-through textures, physics assets, cloth assets and Reference Meshes that are always included in the game data when using CustomizableObjects.
-
-
