@@ -26,7 +26,6 @@
 * [Packaging projects](Packaging)
 * [Customizable Object States](States)
 * [Level of Detail](Level-of-Detail)
-* [Texture Streaming](Texture-Streaming)
 * [Storage and replication](Storage-And-Replication)
 
 </details>

@@ -139,7 +139,7 @@ Explain what happens when packaging a project with Mutable assets.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232089536-9b0a0bfd-146a-4254-8afd-8e661f7f2b58.png">
 
 
-#### [Customizable Object States](States)
+#### [States](States)
 What are they and how can they be used for each use case in your game.
 
 
@@ -148,13 +148,6 @@ What are they and how can they be used for each use case in your game.
 
 #### [Level of Detail](Level-of-Detail)
 How to use the different features to LOD your data.
-
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235155096-3cf34447-ce0e-498c-9949-b5b8bba89bf1.png">
-
-
-#### [Texture Streaming](Texture-Streaming)
-Interactions between Mutable and Unreal Engine's texture streaming.
-
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156479-7bdbb592-ba59-42cf-a0f2-379ddfc44afb.png">
 
