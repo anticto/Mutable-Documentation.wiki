@@ -2,7 +2,7 @@
 <summary><b>v5.8</b></summary>
 
 [Overview](Home#overview)
-* [What is it for?](Use-Cases)
+* [Use Cases](Use-Cases)
 * [Basic concepts](Basic-Concepts)
 * [Example workflows](Workflows)
 * [Frequently asked questions](FAQ)

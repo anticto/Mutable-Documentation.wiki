@@ -13,7 +13,7 @@ Additional tutorials can be found at the [Unreal Developers Community](https://d
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232069682-838ef553-56e2-41e8-a455-be41a8761467.PNG">
 
 
-#### [What Is It For?](Use-Cases)
+#### [Use Cases](Use-Cases)
 The different ways Mutable can help your project and a summary of its features.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232073732-b5e4fe48-944c-4c69-9b9e-5b870182c038.PNG">
