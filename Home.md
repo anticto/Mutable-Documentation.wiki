@@ -63,12 +63,6 @@ Management of UV coordinates by Mutable.
 #### [Baking Instances](Baking-Instances)
 Tools to generate static characters assets inside the editor.
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232087467-41cc043b-0f57-4bce-8a10-149d42ce3993.png">
-
-
-#### [Populations and Crowds](Populations)
-Advice and tools to generate crowds with specific conditions and constraints.
-
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
 
