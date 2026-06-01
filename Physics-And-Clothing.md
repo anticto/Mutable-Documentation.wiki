@@ -1,5 +1,7 @@
 # Physics Assets
 
+[!CAUTION] TODO
+
 When a Mutable mesh is assembled, by default the mesh component's reference mesh
 PhysicsAsset is assigned to it. With simple setups this will suffice but
 if the CustomizableObject can have parts with very different proportions this
