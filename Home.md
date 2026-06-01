@@ -149,12 +149,6 @@ Explain what happens when packaging a project with Mutable assets.
 What are they and how can they be used for each use case in your game.
 
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235131322-894d2b73-f229-48d9-9b3e-84bbda107daa.png">
-
-
-#### [Level of Detail](Level-of-Detail)
-How to use the different features to LOD your data.
-
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235156479-7bdbb592-ba59-42cf-a0f2-379ddfc44afb.png">
 
 

@@ -73,9 +73,9 @@ One of the limitations one can find when using morphs with Skeletal Meshes is th
 
 ## How does Mutable handle content updates and binary differences?
 
-All the data Mutable compiles is stored in a folder inside the game project, split into multiple files. Both the folder and the number of files can be easily changed via some configuration options. These options let the developer specify how big the files can be, so if the dev sets a really high limit, all the data will be stored in a single big file which will be modified after each content update.
+All data compiled by Mutable is stored in BulkData files, similar to the way textures and meshes store their cooked data. Compiled resources are organized by resource type and source asset, ensuring a stable ordering across builds. This helps minimize binary differences between builds and reduces patch churn.
 
-Conversely, a very low size limit will pack every single object in its own small file. This will generate a ton of files, but will handle content updates more gracefully, modifying only the files that have really changed. UE's own pak system will take on from here, with the possibility of packaging all the Mutable files in a single pack file, splitting them into several pak files or even not putting them in a pak file at all.
+Skeletal Meshes, Textures, and Material Parameters are not stored in a Mutable-specific format. Instead, they follow Unreal Engine's standard cooking and serialization rules, allowing them to benefit from the existing asset pipeline and patching behavior.
 
 ## Can I examine or debug Mutable characters? What if something doesn't work the way I expect?
 

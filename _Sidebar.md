@@ -27,7 +27,6 @@
 * [Resource usage](Resource-Usage)
 * [Packaging projects](Packaging)
 * [Customizable Object States](States)
-* [Level of Detail](Level-of-Detail)
 * [Replication](Replication)
 
 </details>

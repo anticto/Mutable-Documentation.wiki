@@ -15,6 +15,10 @@
 #### Component
 - [Skeletal Mesh Component](Node-Mesh-Component)
 
+#### Skeletal Mesh Object
+- [Skeletal Mesh Object Make](Node-Skeletal-Mesh-Object-Make)
+- [Skeletal Mesh Object Break](Node-Skeletal-Mesh-Object-Break)
+
 #### Skeletal Mesh
 - [Skeletal Mesh](Node-Skeletal-Mesh)
 - [Skeletal Mesh Make](Node-Skeletal-Mesh-Make)
@@ -26,8 +30,6 @@
 - [Skeletal Mesh Transform In Bone Hierarchy](Node-Skeletal-Mesh-Transform-In-Bone-Hierarchy)
 - [Skeletal Mesh Clip With Skeletal Mesh](Node-Skeletal-Mesh-Clip-With-Skeletal-Mesh)
 - [Skeletal Mesh Parameter](Node-Skeletal-Mesh-Parameter)
-- [Skeletal Mesh Object Make](Node-Skeletal-Mesh-Object-Make)
-- [Skeletal Mesh Object Break](Node-Skeletal-Mesh-Object-Break)
 
 #### Static Mesh
 - [Static Mesh](Node-Static-Mesh)
