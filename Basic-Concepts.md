@@ -37,7 +37,7 @@ Here is a quick overview of the different widgets you can find on the Customizab
 * **Object Properties** : General properties of the asset.
 * **Details** : When a node is selected in the *Source Graph*, its properties are displayed here. Right-clicking a node or pin usually also provides additional contextual options.
 * **Preview Instance Viewport** : By default the Editor always shows a Preview Customizable Object Instance. This panel shows an automatically created Actor.
-* **Preview Instance Parameters** : The selected parameter values of the Preview Customizable Object Instance. They can be directly modified here and allow you to see how changes made in the graph actually modify the customization. It also allows you to **Bake** the current parameters into a static asset (see [baking objects](Baking-Instances)).
+* **Preview Instance Parameters** : The selected parameter values of the Preview Customizable Object Instance. They can be directly modified here and allow you to see how changes made in the graph actually modify the customization. It also allows you to **Bake** the current parameters into a static asset.
 
 The editor contains its own tool bar with the following elements:
 
@@ -55,7 +55,7 @@ The editor contains its own tool bar with the following elements:
 Mutable allows you to split the graph into multiple assets. You can split it by using:
 * **Customizable Object Macro Library:** Similar to Blueprint Macros, it allows you to reuse a sub-graph in multiple places. See [Macro Instance Node](Node-Macro-Instance).
 * **Import/Export:** There are special diagram nodes to [export](Node-Export-Pin) and [import](Node-Import-Pin) connections from one Customizable Object to another.
-* **Child Object:** A [Child Object](Node-Child-Object) can be connected to an [Object Group](Node-Object-Group) directly, but also in between Customizable Objects (only when it is the root).
+* **Child Object:** A [Child Object](Node-Child-Object) can be connected to an [Object Group](Node-Object-Group) directly, but also in between Customizable Objects (only when it is the root node of the graph). When a Customizable Object is connected to another Customizable Object, this is called a Child Customizable Object.
 
 
 ### Reference Assets

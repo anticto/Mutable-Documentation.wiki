@@ -57,12 +57,6 @@ Description of all available nodes and their options.
 Management of UV coordinates by Mutable.
 
 
-<img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232091037-2986082b-babb-46f9-be1a-aa4f028ec4a6.png">
-
-
-#### [Baking Instances](Baking-Instances)
-Tools to generate static characters assets inside the editor.
-
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
 
@@ -136,7 +130,7 @@ What Memory, CPU, GPU and disk resources are used and when.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235159477-37a58b05-0d07-4a10-9b3d-71d231c87248.png">
 
 
-#### [Packaging Projects](Packaging)
+#### [Packaging Projects](Packaging-Projects)
 Explain what happens when packaging a project with Mutable assets.
 
 

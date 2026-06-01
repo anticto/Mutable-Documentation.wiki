@@ -9,7 +9,7 @@ In general, any pin or node that is in **Object** mode is kept as a reference. S
 
 # Customizable Object
 
-It is important to notice that not all Customizable Objects are packaged. Only root Customizable Objects are packaged, while nested ones are not (see [Basic Concepts](Basic-Concepts)).
+It is important to notice that not all Customizable Objects are packaged. Only Customizable Objects that are not [Child Customizable Objects](Basic-Concepts#splitting-the-graph) are packaged.
 
 Some data is so small that streaming it would be inefficient. It is possible to configure a size limit to decide which data will be streamed or embedded into the object. Embedded data can improve performance at the cost of additional memory.
 

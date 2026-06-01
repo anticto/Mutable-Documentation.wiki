@@ -12,7 +12,6 @@
 [User Reference](Home#user-reference)
 * [Node Reference](Node-Reference)
 * [Texture Layouts](Texture-Layouts)
-* [Baking Instances](Baking-Instances)
 * [Real-time morphs](Real‐Time-Morphs)
 * [Physics and clothing](Physics-And-Clothing)
 * [Grooms](Grooms)
@@ -25,7 +24,7 @@
 
 [Performance](Home#performance)
 * [Resource usage](Resource-Usage)
-* [Packaging projects](Packaging)
+* [Packaging projects](Packaging-Projects)
 * [Customizable Object States](States)
 * [Replication](Replication)
 
