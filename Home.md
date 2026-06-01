@@ -101,6 +101,10 @@ How to store extra information for UI generation
 How to create reusable graphs using Mutable Macro Library Assets.
 
 
+#### [Mutable vs Object](Mutable-vs-Object)
+The difference between Mutable and Object (pass-through) pins, and how it affects packaging.
+
+
 ## Integration
 
 
