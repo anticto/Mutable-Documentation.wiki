@@ -51,12 +51,16 @@ The editor contains its own tool bar with the following elements:
 <img width="1548" alt="image" src="https://github.com/user-attachments/assets/d0cc2239-6f76-4a48-b98f-54d5309dbb93">
 
 
-# Splitting the Graph
+## Splitting the Graph
 Mutable allows you to split the graph into multiple assets. You can split it by using:
 * **Customizable Object Macro Library:** Similar to Blueprint Macros, it allows you to reuse a sub-graph in multiple places. See [Macro Instance Node](Node-Macro-Instance).
 * **Import/Export:** There are special diagram nodes to [export](Node-Export-Pin) and [import](Node-Import-Pin) connections from one Customizable Object to another.
 * **Child Object:** A [Child Object](Node-Child-Object) can be connected to an [Object Group](Node-Object-Group) directly, but also in between Customizable Objects (only when it is the root node of the graph). When a Customizable Object is connected to another Customizable Object, this is called a Child Customizable Object.
 
 
-### Reference Assets
-Different nodes have a property called **Reference Asset**. This asset is used at compile time to define which properties the generated assets should have. For example, for the *Reference Texture* in the [Material Modify Node](Node-Material-Modify) it defines the format and sizes the final Texture should have. See each node for specific details.
+## Mutable vs Object
+Although Mutable is usually used to generate new resources, it also have the option to use already existing ones. Using those have the benefit of being much more performance. In the other hand, since existing resources are already packaged, they can not be modified. Only switching and is allowd on them. At any time you can know which type or resource are you using by looking at the node's pins. Round or Mutable pins, are new resources that are being generated. Object or triangular pins, are resources already existing in the project. 
+
+
+## Reference Assets
+Different nodes have a property called **Reference Asset** (e.g., Reference Texture, Reference Skeletal Mesh). This asset is used at compile time to define which properties the generated assets should have. For example, for the *Reference Texture* in the [Material Modify Node](Node-Material-Modify) it defines the format and sizes the final Texture should have. See each node for specific details.

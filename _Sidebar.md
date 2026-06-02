@@ -16,7 +16,6 @@
 * [Physics and Clothing](Physics-And-Clothing)
 * [Grooms](Grooms)
 * [Mutable and MetaHumans](Mutable-and-MetaHumans)
-* [Mutable vs Object](Mutable-vs-Object)
 
 [Integration](Home#integration)
 * [Using Mutable from C++](Using-Mutable-from-Code)

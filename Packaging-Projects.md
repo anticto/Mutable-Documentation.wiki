@@ -5,7 +5,7 @@ Although the graph is removed from the Customizable Object, most of the asset re
 * **Skeletal Mesh, Static Mesh and Texture Nodes:** At compile time, Mutable converts data from _Mutable_ pins into its own format. The Skeletal Mesh reference is Editor Only and lost during compile.
 * **Reference Assets:** Many nodes contain a Reference Asset. Like the graph, these references are Editor Only.
 
-In general, any pin or node that is in **Object** mode is kept as a reference. See [Mutable vs Object](Mutable-vs-Object) for more details.
+In general, any pin or node that is in **Object** mode is kept as a reference. See [Mutable vs Object](Basic-Concepts#mutable-vs-object) for more details.
 
 # Customizable Object
 
