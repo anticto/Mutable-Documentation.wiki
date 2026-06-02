@@ -19,7 +19,7 @@ Linked Anim Graph nodes can run multiple Anim BPs on a single component. This ma
 
 ### Avoid merging complex skeletons.
 
-The skeleton of a character’s head, like a MetaHuman head, may have hundreds, if not thousands, of bones and many additional data structures, such as anim curves. Merging these skeletons may be expensive. A good approach here would be to create a separate [mesh component](Node-Mesh-Component) for these meshes.
+The skeleton of a character’s head, like a MetaHuman head, may have hundreds, if not thousands, of bones and many additional data structures, such as anim curves. Merging these skeletons may be expensive. A good approach here would be to create a separate [mesh component](Node-Skeletal-Mesh-Component) for these meshes.
 
 For example, creating a skeletal mesh for the head and a mesh for the body and its accessories.
 

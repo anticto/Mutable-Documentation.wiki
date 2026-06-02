@@ -13,7 +13,7 @@
 - [Object Group](Node-Object-Group)
 
 #### Component
-- [Skeletal Mesh Component](Node-Mesh-Component)
+- [Skeletal Mesh Component](Node-Skeletal-Mesh-Component)
 
 #### Skeletal Mesh Object
 - [Skeletal Mesh Object Make](Node-Skeletal-Mesh-Object-Make)
