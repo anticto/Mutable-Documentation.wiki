@@ -3,17 +3,19 @@
 
 [Home](Home)
 
+[What's New](What's-New)
+
 [Overview](Home#overview)
 * [Use Cases](Use-Cases)
-* [Basic concepts](Basic-Concepts)
+* [Basic Concepts](Basic-Concepts)
 * [Example Workflows](Example-Workflows)
-* [Frequently asked questions](FAQ)
+* [Frequently Asked Questions](FAQ)
 
 [User Reference](Home#user-reference)
 * [Node Reference](Node-Reference)
 * [Texture Layouts](Texture-Layouts)
-* [Real-time morphs](Real‐Time-Morphs)
-* [Physics and clothing](Physics-And-Clothing)
+* [Real-Time Morphs](Real‐Time-Morphs)
+* [Physics and Clothing](Physics-And-Clothing)
 * [Grooms](Grooms)
 * [Mutable and MetaHumans](Mutable-and-MetaHumans)
 * [Mutable vs Object](Mutable-vs-Object)
@@ -23,8 +25,8 @@
 * [Using Mutable from Blueprint](Using-Mutable-from-Blueprint)
 
 [Performance](Home#performance)
-* [Resource usage](Resource-Usage)
-* [Packaging projects](Packaging-Projects)
+* [Resource Usage](Resource-Usage)
+* [Packaging Projects](Packaging-Projects)
 * [Customizable Object States](States)
 * [Replication](Replication)
 
