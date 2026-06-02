@@ -1,7 +1,5 @@
 <details>
-<summary><b>v5.8</b></summary>
-
-[Home](Home)
+<summary>[v5.8](Home)</summary>
 
 [What's New](What's-New)
 
