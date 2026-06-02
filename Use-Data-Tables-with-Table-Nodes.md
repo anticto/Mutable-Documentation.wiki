@@ -9,7 +9,7 @@ There are two assets required to create a Table Node :
 
 ![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
 
-* **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
+* **UDataTable:** This asset will store all the asset of the different parameter values. Each column can represent a pin in our Table Node and each row an option for our objects. 
 >Check the node documentation to see which types of columns generate a pin.
 
 ![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
