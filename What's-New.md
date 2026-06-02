@@ -1,4 +1,5 @@
 # 5.8
+<img width="1497" height="532" alt="image" src="https://github.com/user-attachments/assets/f2f25ee2-9f88-48d6-be8f-275c95456d20" />
 
 We are proud to announce that with 5.8 we are releasing the plugin as production ready. This version not only greatly improves performance but also includes many quality-of-life features like the Skeletal Mesh Pin. Here is a non-exhaustive list of the changes:
 
