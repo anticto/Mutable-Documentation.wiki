@@ -1,5 +1,5 @@
-<details>
-<summary>[v5.8](Home)</summary>
+<details open>
+<summary><b><a href="Home">v5.8</a></b></summary>
 
 [What's New](What's-New)
 
@@ -31,9 +31,7 @@
 </details>
 
 <details>
-<summary><b>v5.5</b></summary>
-
-[Home](Home-(v5.5))
+<summary><b><a href="Home-(v5.5)">v5.5</a></b></summary>
 
 [Overview](Home-(v5.5)#overview)
 * [What is it for?](Use-Cases-(v5.5))
