@@ -19,7 +19,6 @@
 * [Grooms](Grooms)
 * [Mutable and MetaHumans](Mutable-and-MetaHumans)
 * [UI Metadata](UI-Metadata)
-* [Macro Library](Macro-Library)
 
 [Integration](Home#integration)
 * [Using Mutable from C++](Using-Mutable-from-Code)

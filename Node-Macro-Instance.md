@@ -3,7 +3,7 @@
 ⚠️**EXPERIMENTAL**⚠️
 
 ## Function
-This node instantiates a Macro from a [Macro Library](Macro-Library) asset.
+This node instantiates a Macro from a Macro Library asset.
 
 ## Node Properties
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/abb7bfc0-7235-4dde-a1d5-bbd3724827b5">

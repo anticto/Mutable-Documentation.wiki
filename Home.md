@@ -90,12 +90,6 @@ Can Mutable work with MetaHuman data?
 How to store extra information for UI generation.
 
 
-<img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/934e0122-50e0-45d9-bd05-64c2c30e2190">
-
-#### [Macro Library](Macro-Library)
-How to create reusable graphs using Macro Library Assets.
-
-
 ## Integration
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235125297-bd28a3d1-46f3-49cc-a570-9f94312fd3dc.png">
