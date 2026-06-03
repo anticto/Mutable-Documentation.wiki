@@ -1,6 +1,8 @@
 <details open>
 <summary><b><a href="Home">v5.8</a></b></summary>
 
+<br>
+
 [What's New](What's-New)
 
 [Overview](Home#overview)
@@ -16,6 +18,8 @@
 * [Physics and Clothing](Physics-And-Clothing)
 * [Grooms](Grooms)
 * [Mutable and MetaHumans](Mutable-and-MetaHumans)
+* [UI Metadata](UI-Metadata)
+* [Macro Library](Macro-Library)
 
 [Integration](Home#integration)
 * [Using Mutable from C++](Using-Mutable-from-Code)
@@ -24,13 +28,15 @@
 [Performance](Home#performance)
 * [Resource Usage](Resource-Usage)
 * [Packaging Projects](Packaging-Projects)
-* [Customizable Object States](States)
+* [States](States)
 * [Replication](Replication)
 
 </details>
 
 <details>
 <summary><b><a href="Home-(v5.5)">v5.5</a></b></summary>
+
+<br>
 
 [Overview](Home-(v5.5)#overview)
 * [What is it for?](Use-Cases-(v5.5))

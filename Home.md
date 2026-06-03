@@ -6,7 +6,7 @@
 
 **Mutable** is a built-in Unreal Engine plugin for creating highly customizable characters and other modular assets. It generates Skeletal Meshes, Materials, and Textures dynamically in the editor or at runtime, making it especially useful for character customization systems.
 
-In addition to this documentation, here is list official resources publicated so far:
+In addition to this documentation, here is a list of official resources published so far:
 * [Mutable Tutorials](https://dev.epicgames.com/community/learning/tutorials/yjw9/unreal-engine-mutable-tutorials)
 * [Mutable sample | FAB](https://www.fab.com/listings/209e82f6-ad40-4253-b565-d2f65b12efe7)
 * Videos:
@@ -63,19 +63,19 @@ Management of UV coordinates by Mutable.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232101090-ae207c0d-884f-46c4-bed2-8c492d2514bf.png">
 
 #### [Real-Time Morphs](Real‐Time-Morphs)
-What is the interaction of Mutable's morph system with Unreal Engine's?
+How Mutable's morph system interacts with Unreal Engine's.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232097885-05433e4d-989a-4a96-b0de-af304137a1a4.png">
 
 #### [Physics and Clothing](Physics-And-Clothing)
-Describe the interaction of Unreal's physics and clothing data with Mutable.
+How Unreal's physics and clothing data interact with Mutable.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235161481-3550abcb-72ea-4d8d-a4bd-22ae6f3b64df.png">
 
 #### [Grooms](Grooms)
-Explain how to use Unreal Engine's grooms with Mutable.
+How to use Unreal Engine's grooms with Mutable.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235164085-dce7c9a7-103b-4eeb-b19a-af4a5a63483d.png">
@@ -87,13 +87,13 @@ Can Mutable work with MetaHuman data?
 <img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/23b8c7dc-937a-4853-896c-73e847894dfd">
 
 #### [UI Metadata](UI-Metadata)
-How to store extra information for UI generation
+How to store extra information for UI generation.
 
 
 <img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/934e0122-50e0-45d9-bd05-64c2c30e2190">
 
-#### [Mutable Macro Library](Mutable-Macro-Library)
-How to create reusable graphs using Mutable Macro Library Assets.
+#### [Macro Library](Macro-Library)
+How to create reusable graphs using Macro Library Assets.
 
 
 ## Integration
@@ -101,13 +101,13 @@ How to create reusable graphs using Mutable Macro Library Assets.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235125297-bd28a3d1-46f3-49cc-a570-9f94312fd3dc.png">
 
 #### [Using Mutable from C++](Using-Mutable-from-Code)
-Explain the different ways Mutable can be used from C++.
+The different ways Mutable can be used from C++.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
 
 #### [Using Mutable from Blueprint](Using-Mutable-from-Blueprint)
-Explain the different ways Mutable can be used from Blueprint.
+The different ways Mutable can be used from Blueprint.
 
 
 ## Performance
@@ -115,13 +115,13 @@ Explain the different ways Mutable can be used from Blueprint.
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235126924-c677f74f-5c8e-4e60-be71-906eb873e6f2.png">
 
 #### [Resource Usage](Resource-Usage)
-What Memory, CPU, GPU and disk resources are used and when.
+What memory, CPU, GPU and disk resources are used, and when.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/235159477-37a58b05-0d07-4a10-9b3d-71d231c87248.png">
 
 #### [Packaging Projects](Packaging-Projects)
-Explain what happens when packaging a project with Mutable assets.
+What happens when packaging a project with Mutable assets.
 
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232089536-9b0a0bfd-146a-4254-8afd-8e661f7f2b58.png">
