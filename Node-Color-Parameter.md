@@ -1,10 +1,6 @@
 ![image](https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2)
 
-***
-
 Expose a runtime modifiable color parameter from the Customizable Object.
-
-***
 
 ## Node Properties
 

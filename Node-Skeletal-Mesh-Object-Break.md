@@ -1,6 +1,1 @@
-> **TODO:** This page is a placeholder. Document the **Skeletal Mesh Object Break** node.
-
-***
-
-TODO
-
+Decomposes a Skeletal Mesh Object into its individual Material Slots, exposing each as a **Material** output.

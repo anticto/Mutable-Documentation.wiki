@@ -1,12 +1,8 @@
 <img width="176" alt="image" src="https://github.com/user-attachments/assets/a44c0f4f-7845-46e0-9bba-b918a807eb86">
 
-***
-
 Changes the reference pose of a mesh. This node modifies the skeleton's reference pose and adjusts the vertices' positions accordingly. The pose will be baked onto the generated mesh.
 
 Selecting a pose can also help move parts out of the way so a [Group Projector](Node-Group-Projector-Parameter) does not affect nearby geometry — for example, preventing a tattoo projected onto the arm from also hitting the torso beneath it.
-
-***
 
 ## Node Properties
 

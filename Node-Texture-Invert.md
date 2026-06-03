@@ -1,7 +1,5 @@
 ![image](https://github.com/user-attachments/assets/4bf9ccd5-1f6b-4053-b6c7-ad496fc546d7)
 
-***
-
 Inverts the colors of a Mutable texture.
 
 > [!NOTE]

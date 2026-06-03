@@ -1,7 +1,5 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9e6066a5-8000-4703-9ac6-0d8c30ee81d8)
 
-***
-
 Allows the user to modify the Mutable texture's transform by changing its offset, scale and also rotation:
 
   - **Offset (X and Y) :** Applies a delta over the texture's pixel positions. It displaces their position over the texture space.  Each unit means a full texture offset so -1 would produce the exact same output as 0 or 1 or 2. Then 0.5 would displace the texture half its size to X or/and Y, depending on the axis updated.

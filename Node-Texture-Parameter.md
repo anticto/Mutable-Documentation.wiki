@@ -1,14 +1,10 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e572df2e-4cf9-4c1e-9e88-5139c00cb5c7)
 
-***
-
 Expose a texture parameter from the Customizable Object. This allows to use any existing project textures without having to declare them at compile time. Also, it is possible to directly provide a texture from a buffer. Both features requires specific coding on the game side. See:
    
     UCustomizableSystemImageProvider
 
 IMPORTANT: This feature has a higher performance cost than compile time textures. 
-
-***
 
 
 ## Node Properties
@@ -26,8 +22,6 @@ IMPORTANT: This feature has a higher performance cost than compile time textures
 * **Texture Size Y:** If no Reference Texture is provided, the size Y of the texture.
 
 * **Parameter UI Metadata:** See [UI Metadata](UI-Metadata) section.
-
-***
 
 ## Additional Notes
 

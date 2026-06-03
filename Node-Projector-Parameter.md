@@ -1,10 +1,6 @@
 <img width="129" alt="image" src="https://github.com/user-attachments/assets/7aa0ff20-89a0-4125-ae04-37f5a444bde0">
 
-***
-
 Expose a runtime modifiable projector parameter from the Customizable Object.
-
-***
 
 
 ## Node Properties
@@ -27,8 +23,6 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
 
 **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this projector parameter.
-
-***
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 

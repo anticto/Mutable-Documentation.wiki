@@ -1,10 +1,6 @@
 ![image](https://github.com/user-attachments/assets/edcfbe68-0d14-4d99-baf2-907b5a5f84af)
 
-***
-
 Perform an arithmetic operation between two floats.
-
-***
 
 ## Node Properties
 

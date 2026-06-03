@@ -1,12 +1,8 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bd89ed2a-4d2d-4560-a879-59b5f3e46572)
 
-***
-
 Provide a simple workflow to assign weights to a large number of morphs targets in a mesh.
 
 When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application) node) over using several [Mesh Morph](Node-Mesh-Morph) nodes.
-
-***
 
 ## Node Properties
 

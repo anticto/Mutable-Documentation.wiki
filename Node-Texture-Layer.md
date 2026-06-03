@@ -1,10 +1,6 @@
 ![image](https://github.com/user-attachments/assets/6687a29b-bf8c-499e-bcbe-fad26cb04184)
 
-***
-
 Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
-
-***
 
 
 ## Node Properties
@@ -27,8 +23,6 @@ The **Layer** pin can also take a **Color** input directly. If the input would c
 
 ![image](https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71)
 
-
-***
 
 ## Blending Effects
 

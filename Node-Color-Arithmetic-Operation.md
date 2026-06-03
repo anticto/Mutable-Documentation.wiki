@@ -1,10 +1,6 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5255d655-e2a3-4304-883d-d89a37c34ee1)
 
-***
-
 Perform an arithmetic operation between two colors on a per-component basis.
-
-***
 
 ## Node Properties
 

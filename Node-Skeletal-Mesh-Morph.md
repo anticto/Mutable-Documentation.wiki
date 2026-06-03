@@ -1,6 +1,1 @@
-> **TODO:** This page is a placeholder. Document the **Skeletal Mesh Morph** node.
-
-***
-
-TODO
-
+Changes the weight of a Skeletal Mesh morph target.

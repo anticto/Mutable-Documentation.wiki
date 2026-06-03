@@ -1,10 +1,6 @@
 <img width="161" alt="image" src="https://github.com/user-attachments/assets/185adb6b-771d-416f-bfc3-44a9216738d4">
 
-***
-
 Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter. This node is only activated when it is connected to an [Object Group](Node-Object-Group) node.
-
-***
 
 ## Node Properties
 
@@ -57,8 +53,6 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 * **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this group projector parameter.
 
-***
-
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 
 **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
@@ -66,8 +60,6 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 For planar and wrapping projectors: The red box defines the volume that will be affected by default by the projector. This can change at runtime when the parameter is modified.
 
 For cylindrical projectors: The red cylinder defines the volume that will be affected by the projector. It is further limited by the projection angle.  Both can change at runtime when the parameter is modified.
-
-***
 
 ## Reference Texture
 

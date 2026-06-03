@@ -1,6 +1,1 @@
-> **TODO:** This page is a placeholder. Document the **Skeletal Mesh Clip With Skeletal Mesh** node.
-
-***
-
-TODO
-
+Removes the part of a Skeletal Mesh that is completely enclosed in a mesh volume. The mesh to modify is provided through the **Base Skeletal Mesh** input, and the cutting volume through the **Clip Skeletal Mesh** input.

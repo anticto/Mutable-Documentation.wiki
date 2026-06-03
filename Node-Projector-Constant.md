@@ -1,10 +1,6 @@
 <img width="139" alt="image" src="https://github.com/user-attachments/assets/2bc3740b-2ec5-40fb-9b46-081226dcb46c">
 
-***
-
 Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [texture project node](Node-Texture-Project) that is connected to the projector constant.
-
-***
 
 
 ## Node Properties
@@ -25,8 +21,6 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 * **Projector Bone **(dropdown)**:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
 
 * **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this constant projector.
-
-***
 
 <img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 

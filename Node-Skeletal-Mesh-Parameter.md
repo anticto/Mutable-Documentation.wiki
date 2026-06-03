@@ -1,6 +1,1 @@
-> **TODO:** This page is a placeholder. Document the **Skeletal Mesh Parameter** node.
-
-***
-
-TODO
-
+Exposes a runtime-modifiable Mesh parameter from the Customizable Object.

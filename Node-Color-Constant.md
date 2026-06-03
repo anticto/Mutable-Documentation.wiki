@@ -1,10 +1,6 @@
 ![image](https://github.com/user-attachments/assets/4842ba02-6db7-4e5d-912f-766589493d6b)
 
-***
-
 Define a constant color value.
-
-***
 
 ## Node Properties
 
