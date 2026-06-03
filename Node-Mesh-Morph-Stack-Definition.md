@@ -2,15 +2,9 @@
 
 ***
 
-## Function
-
 Provide a simple workflow to assign weights to a large number of morphs targets in a mesh.
 
-***
-
-## Use Cases
-
-If the amount of morph targets to apply to a mesh is large, it is recommended to use a Morph Stack Definition (with a [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application) node) instead of using several [Mesh Morph](Node-Mesh-Morph) nodes.
+When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application) node) over using several [Mesh Morph](Node-Mesh-Morph) nodes.
 
 ***
 
@@ -18,18 +12,7 @@ If the amount of morph targets to apply to a mesh is large, it is recommended to
 
 This node has no properties.
 
-***
-
-## Input Pins
-
-**Mesh**: The skeletal mesh which contains the morph targets to modify.
-
-**(Morph target name) Target**: Optional, when this pin is not connected to a float or curve node, the morph target will not be applied.
+The **Mesh** input provides the skeletal mesh that contains the morph targets to modify. For each morph target, a **(Morph target name) Target** pin is exposed; these are optional, and when a target pin is not connected to a float or curve node that morph target is not applied.
 
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dd32de67-e3a9-4e46-9e24-06d1498f9706)
 
-***
-
-## Output Pins
-
-**Stack**: Stack definition with all the linked morphs prepared to be apply.

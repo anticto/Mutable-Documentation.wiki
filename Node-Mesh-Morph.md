@@ -2,19 +2,9 @@
 
 ***
 
-## Function
-Change the weight of a mesh morph target.
+Change the weight of a mesh morph target. The morph weight is driven by the **Factor** input.
 
-***
-
-## Use Cases
-
-Change the shape of the nose.
-Change the shape of the moustache to adapt to the change of shape of the nose.
-
-Additionally the node can also deform physics bodies and skeletons to accommodate the new proportions of the resulting mesh.
-This functionality, still experimental, is analogous to the [Mesh Reshape Node](Node-Mesh-Reshape). In this case, the source mesh takes the 
-role of the base shape mesh and the target is the morphed mesh. A similar bone selection to the one in the Mesh Reshape Node can be found.
+Additionally, the node can also deform physics bodies and skeletons to accommodate the new proportions of the resulting mesh. This functionality, still experimental, is analogous to the [Mesh Reshape](Node-Mesh-Reshape) node: the source mesh takes the role of the base shape mesh and the target is the morphed mesh, and a similar bone selection is available.
 
 ***
 
@@ -30,20 +20,6 @@ role of the base shape mesh and the target is the morphed mesh. A similar bone s
 **(Bones To Deform):** Experimental. Selection of bones that will be affected if ReshapeSkeleton is enabled.
 
 **(Physics Bodies To Deform):** Experimental. Selection of physics bodies that will be affected if Reshape Physics Volumes is enabled. 
-
-***
-
-## Input Pins
-
-**Mesh:** Mesh with the morph target to modify.
-
-**Factor:** Rational number by which the morph target will be modified.
-
-***
-
-## Output Pins
-
-**Mesh:** Mesh with the morph target weight changed.
 
 
 

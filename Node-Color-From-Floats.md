@@ -2,30 +2,5 @@
 
 ***
 
-## Function
+Defines a color from its four RGBA components. Each of the **R**, **G**, **B**, and **A** components is an optional input ranging from 0.0 to 1.0; any component left unconnected defaults to 1.0 (full red, green, blue, and opaque alpha, respectively).
 
-Defines a color from its four RGBA components.
-
-***
-
-## Use Cases
-
-Have a color that can be modified by specific channels, like progressively reducing the red channel to make a submerged looking tint.
-
-***
-
-## Input Pins
-
-**R:** Optional value for the red channel from 0.0 to 1.0. Defaults to 1.0, full red.
-
-**G:** Optional value for the green channel from 0.0 to 1.0. Defaults to 1.0, full green.
-
-**B:** Optional value for the blue channel from 0.0 to 1.0. Defaults to 1.0, full blue.
-
-**A:** Optional value for the alpha channel from 0.0 to 1.0. Defaults to 1.0, opaque.
-
-***
-
-## Output Pins
-
-**Color:** Resulting color from combining the current values of the four input channels.

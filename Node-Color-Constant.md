@@ -2,15 +2,7 @@
 
 ***
 
-## Function
-
 Define a constant color value.
-
-***
-
-## Use Cases
-
-Define constant color inputs to use on other operations, like defining the red and blue used as input for a color switch node that will paint the armor details of the ally and enemy characters.
 
 ***
 
@@ -27,9 +19,3 @@ Define constant color inputs to use on other operations, like defining the red a
 **B:** Value for the blue channel from 0.0 to 1.0. Defaults to 1.0, full blue.
 
 **A:** Value for the alpha channel from 0.0 to 1.0. Defaults to 1.0, opaque.
-
-***
-
-## Output Pins
-
-**Value:** Resulting constant color from combining the current channels.

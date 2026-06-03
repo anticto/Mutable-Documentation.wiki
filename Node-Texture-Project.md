@@ -2,18 +2,10 @@
 
 ***
 
-## Function
-
 Projects one or more textures onto a mesh. Transforms a flat texture to a laid out version usable as texture for the input mesh. This node does not modify the mesh section or material.
 
 ***
 
-## Use Cases
-
-Put a logo customized by the player on a jacket back.
-Give the character a tattoo that can be placed anywhere, but no matter how the player moves it, won't affect the eyes or the nails.
-
-***
 
 ## Node Properties
 
@@ -31,27 +23,14 @@ Give the character a tattoo that can be placed anywhere, but no matter how the p
 
 **ReferenceTexture:** Reference Texture used to decide the texture properties of the mutable-generated textures connected to this material (e.g. LODBias, Size X,...). If not connected, mutable default texture properties will be applied.
 
-***
+The node also exposes the following inputs:
+* **Texture (index):** Texture to be projected onto the mesh — one input per texture defined in the node properties.
+* **Mesh:** Mesh used for the projection.
+* **Mesh Mask:** Texture defining which part of the mesh can receive the projector (white full effect, black none, grayscale partial). It marks where the projector may apply, not the projector's shape.
+* **Fade Start Angle:** Maximum angle (in degrees, from the face normal to the projector normal) that still receives the full effect of a planar projection; beyond it the effect fades up to the Fade End Angle. Planar projectors only.
+* **Fade End Angle:** Maximum angle (in degrees) that receives any effect of a planar projection; beyond it there is no projection. Planar projectors only.
+* **Projector:** Defines the location, orientation and size of the projector. The texture is stretched and rotated to fit it and has no impact outside its bounds; the projector must intersect the mesh.
 
-## Input Pins
-
-**Texture (index):** Texture to be projected on top of the mesh. As many input texture pins as textures defined in the node properties.
-
-**Mesh:** Mesh that will be used in the projection.
-
-**Mesh Mask:** Texture that defines what part of the mesh can receive the projector. White for full effect, black for no effect, and grayscale for partial projector application. This is not intended as a projector shape, but as to detail where the projector can apply. As an example, it would be useful to leave the visor of a helmet black and the hard surface white, to allow the player to project on any solid surface of the helmet but not obstruct the character visual field.
-
-**Fade Start Angle:** Maximum angle in degrees that a face can have and still receive the full effect of a planar projection. Angles larger than this will receive a faded effect up to the Fade End Angle defined below. The angle is calculated from the face normal to the projector normal. It has no effect on projector types other than planar.
-
-**Fade End Angle:** Maximum angle in degrees that a face can have and still receive any effect of a planar projection. Angles larger than this will receive no projection at all. The angle is calculated from the face normal to the projector normal. It has no effect on projector types other than planar.
-
-**Projector:** Projector input, defines the location, orientation and size of the projector. The texture will be stretched and rotated to fit this projector, and the projector will have no impact on the texture outside this bounds. It's important that the projector intersects the mesh to get a projection effect.
-
-***
-
-## Output Pins
-
-**Texture (index):** Result texture from projecting the input texture on top of the mesh, according to the layout selected in the node properties, and limiting its printable area as defined by the mesh mask. This contains as many output texture pins as textures defined in the node properties, each output index corresponding to the same index in the input textures.
 
 ***
 

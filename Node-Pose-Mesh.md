@@ -2,17 +2,9 @@
 
 ***
 
-## Function
-
 Changes the reference pose of a mesh. This node modifies the skeleton's reference pose and adjusts the vertices' positions accordingly. The pose will be baked onto the generated mesh.
 
-***
-
-## Use Cases
-
-Adjust the height of a character. Character proportions and mesh parts placement can be modified with this node.
-
-Avoid projecting to nearby geometry when using group projector nodes. A tattoo projected onto the arm might also be projected onto the torso below it. Selecting a pose for the projection can help move parts out of the way if they should not be affected by the projector.
+Selecting a pose can also help move parts out of the way so a [Group Projector](Node-Group-Projector-Parameter) does not affect nearby geometry — for example, preventing a tattoo projected onto the arm from also hitting the torso beneath it.
 
 ***
 
@@ -22,16 +14,5 @@ Avoid projecting to nearby geometry when using group projector nodes. A tattoo p
 
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/4d96febb-d78f-4d7d-a6a8-3a1950989788">
 
-***
+The **Mesh** input provides the mesh to apply the pose to. A **Table Pose** can also be supplied through a data table, allowing a different pose per table row; it overwrites the Pose Asset specified above.
 
-## Input Pins
-
-**Mesh:** Mesh to apply the pose to.
-
-**Table Pose:** Pose asset supplied through a data table. Allows to have different poses per table row. Overwrites the Pose Asset specified in the node properties. 
-
-***
-
-## Output Pins
-
-**Mesh:** Mesh with the applied pose.

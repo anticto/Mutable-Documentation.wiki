@@ -1,13 +1,6 @@
 <img width="175" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
 
-## Function
-
 Extend an ancestor's material: add a new mesh section, and add its corresponding texture to the ancestor's material texture parameters.
-
-## Use Cases
-
-Add a magazine to the base body of a weapon.
-Extend the outfit of a character with a shirt.
 
 ## Node Properties
 
@@ -19,13 +12,5 @@ This node is a modifier and has all the [standard modifier properties](Node-Modi
 
 **Enable Tags** : Tags that will be enabled when this modifier is applied to any mesh section. This is also the tag list used to decide what other modifiers are applied to the extended mesh data (but not the originally modified data).
 
-## Input Pins
+The new mesh fragment is supplied through the **Add Mesh** input. For each texture parameter in the Reference Material, a texture pin is exposed for the texture added to the modified mesh section. The modified mesh section's material layout partition size defines the relative sizes of these added textures, and each modified material texture's resolution defines the resolution of one block for the added mesh. It is *mandatory* to connect all of these pins; otherwise the merged mesh would lack texture data for some channels.
 
-**Add Mesh:** The new mesh fragment that is merges into the modified mesh section.
-
-**(reference material texture name):** Texture added to the modified mesh section's material texture parameter.
-The modified mesh section material layout partition size defines the relative sizes of the textures added with this node. Each of the modified material textures resolution defines what is the resolution of one block for that texture for the added mesh. It is *mandatory* to provide connections for all these pins, otherwise the merged mesh would lack texture data for some channels.
-
-## Output Pins
-
-**Modifier:** Modifier that will extend mesh sections when applied.

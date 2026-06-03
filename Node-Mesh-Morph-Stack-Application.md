@@ -2,32 +2,12 @@
 
 ***
 
-## Function
-
 Apply a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node to a mesh.
 
-***
-
-## Use Cases
-
-If the amount of morph targets to apply to a  mesh is large, it is recommended to use a Morph Stack Application (with a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node) instead of using several [Mesh Morph](Node-Mesh-Morph) nodes. 
+When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node) over using several [Mesh Morph](Node-Mesh-Morph) nodes.
 
 ***
 
 ## Node Properties
 
 This node has no properties.
-
-***
-
-## Input Pins
-
-**Mesh**: The skeletal mesh to be morphed.
-
-**Stack**. The stack definition to apply to the skeletal mesh.
-
-***
-
-## Output Pins
-
-**Result Mesh**:  The morphed mesh.

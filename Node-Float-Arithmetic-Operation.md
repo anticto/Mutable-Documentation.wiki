@@ -2,15 +2,7 @@
 
 ***
 
-## Function
-
 Perform an arithmetic operation between two floats.
-
-***
-
-## Use Cases
-
-Transform input float parameters to values useful for customization.
 
 ***
 
@@ -21,17 +13,3 @@ Transform input float parameters to values useful for customization.
 (dropdown) 
 
 **Operation:** Arithmetic operator that defines the process that will take place.
-
-***
-
-## Input Pins
-
-**A:** Float used as left operand.
-
-**B:** Float used as right operand.
-
-***
-
-## Output Pins
-
-**Result:** Resulting float of applying the operator to the inputs A and B.

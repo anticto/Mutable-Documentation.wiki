@@ -2,31 +2,10 @@
 
 ***
 
-## Function
-Duplicates a Mesh Section node by copying its material inputs and properties with the exception of the mesh. A new has to be defined through the mesh pin.
-
-***
-
-## Use Cases
-
-Modify an existing [Mesh Section](Node-Mesh-Section) node without having to create a duplicate.
+Duplicates a Mesh Section node by copying its material inputs and properties, with the exception of the mesh. Connect the original node to the **Base Mesh Section** input, and supply the replacement mesh through the **Mesh** input.
 
 ***
 
 ## Node Properties
 
 This node does not have any property.
-
-***
-
-## Input Pins
-
-**Base Mesh Section:** Mesh Section node to duplicate.
-
-**Mesh:** New mesh that this Mesh Section will instead use.
-
-***
-
-## Output Pins
-
-**Mesh Section:** The resulting duplicated Mesh Section with the new mesh.

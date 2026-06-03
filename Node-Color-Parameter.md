@@ -2,14 +2,7 @@
 
 ***
 
-## Function
-
 Expose a runtime modifiable color parameter from the Customizable Object.
-
-***
-
-## Use Cases
-Let the user freely choose the color of a shirt at runtime.
 
 ***
 
@@ -30,9 +23,3 @@ Let the user freely choose the color of a shirt at runtime.
 **Parameter Name:** Name of the color parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
 **Parameter UI Metadata:** [UI Metadata](UI-Metadata) associated to the color parameter.
-
-***
-
-## Output Pins
-
-**Value:** A reference to the parameter to be connected to other nodes. Runtime modifiable.

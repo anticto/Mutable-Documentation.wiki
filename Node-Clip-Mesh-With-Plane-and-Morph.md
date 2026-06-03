@@ -1,12 +1,6 @@
 <img width="206" alt="image" src="https://github.com/user-attachments/assets/d2b9f0de-1454-47f6-9c99-8da23e084b94">
 
-## Function
-
 This modifier defines a cutting plane on a skeleton bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
-
-## Use Cases
-
-Cut any of the geometry that passes a certain point with a graceful cutting line, like putting any long pants inside the boots, or putting any upper clothes inside the jeans waist.
 
 ## Node Properties
 
@@ -49,7 +43,3 @@ The editor Preview window will show the planes and ellipse defined in the parame
 It represents the morphing plane location and rotation, and allows allows modification of its location and rotation. The plane defined is limitless, so its scale can't be changed: the node influence ends only when the mesh is not bound to the chosen bone. It also shows a red circle representing the cutting ellipse that defines the morph destination and the cutting plane, but its shape and distance from the morphing plane are modified through the Node Properties, not here.
 
 <img width="299" alt="image" src="https://github.com/user-attachments/assets/f46e2e13-4436-481b-98c1-a6d9c82c23f9">
-
-## Output Pins
-
-**Material:** A modifier that cuts modified mesh sections with a plane and then morphs nearby mesh according to the parameters.

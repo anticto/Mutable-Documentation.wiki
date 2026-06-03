@@ -2,24 +2,5 @@
 
 ***
 
-## Function
-
 TODO
 
-***
-
-## Use Cases
-
-TODO
-
-***
-
-## Input Pins
-
-TODO
-
-***
-
-## Output Pins
-
-TODO

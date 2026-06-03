@@ -2,17 +2,10 @@
 
 ***
 
-## Function
-
 Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [texture project node](Node-Texture-Project) that is connected to the projector constant.
 
 ***
 
-## Use Cases
-Define a static projector, like a facial scar.
-Define a projector with a fixed transform but with modifiable contents, like the emblem of a shield or a shoulder-pad.
-
-***
 
 ## Node Properties
 
@@ -42,9 +35,3 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 For planar and wrapping projectors: The red box defines the volume that will be affected by the projector. Texture outside this volume will never be modified by the projector.
 
 For cylindrical projectors: The red cylinder defines the volume that will be affected by the projector. This is further limited by the projection angle. Texture outside this volume will never be modifiec by the projector.
-
-***
-
-## Output Pins
-
-**Value:** Constant projector as setup in the properties located where the red gizmo defines.

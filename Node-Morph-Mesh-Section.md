@@ -1,13 +1,6 @@
 <img width="145" alt="image" src="https://github.com/user-attachments/assets/8b0e40f3-eb2a-4ba2-9043-a372b2c9bacd">
 
-## Function
-
-Bake one morph on a mesh section with a given weight.
-
-## Use Cases
-
-Apply a character's nose shape when selected.
-Deform an accessory when another one is selected.
+Bake one morph on a mesh section with a given weight. The morph weight is controlled by the **Factor** input; when it is not connected, a default weight of 1 is used.
 
 ## Node Properties
 
@@ -19,10 +12,3 @@ This node is a modifier and has all the [standard modifier properties](Node-Modi
 
 **Morph Target **(dropdown)**:** Name of the morph target to apply to the modified mesh section. This is a morph that must exist in the modified mesh section's base mesh. Otherwise the modifier will have no effect.
 
-## Input Pins
-
-**Factor** : Scalar value used to control the morph weight. If it is not connected the default weight of 1 is used.
-
-## Output Pins
-
-**Modifier:** Modifier that will morph the mesh sections where it is applied.

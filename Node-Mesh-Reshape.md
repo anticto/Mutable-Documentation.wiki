@@ -1,8 +1,4 @@
-⚠️**EXPERIMENTAL**⚠️
-
 <img width="154" alt="image" src="https://github.com/user-attachments/assets/fcd72cc1-0db4-4429-99f7-fe5ef4b70f9d">
-
-## Function
 
 The mesh reshape operation allows to drive mesh deformation using other meshes. Base
 shape and Target shape meshes define a deformation that will be transferred to
@@ -19,14 +15,6 @@ bodies. Bone joins use a method similar to vertices. The joint position is bind
 to the base shape and then re-targeted to the target shape. Physics bodies are
 bind using a set of points representative of the body shape and then
 reconstructed from the re-targeted positions of these points.
-
-## Use case
-
-One of the use cases for the node is to fit the same garment mesh to multiple
-body constitutions. For example, a collection of clothing pieces (shirts,
-pants, jackets, etc...) that needs to fit a large variety of body shapes. The
-node allows to author the garments meshes for a single body constitution and
-reuse it for all other body shapes.
 
 ## Options
 
@@ -55,6 +43,3 @@ In that case vertices that are not part of a rigid cluster must be set to the hi
 value possible, if all channels are used for this purpose then the color would be white. 
 Notice that more than one channel can be specified for this purpose, and the combination 
 of the selected channel values will determine the cluster id.
-
-## Output
-Mesh: Base mesh with the reshape defined by Base Shape and Target Shape applied. (Note) Only skeleton or physics may be modified if Reshape Vertices is not selected. 

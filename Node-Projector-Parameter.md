@@ -2,17 +2,10 @@
 
 ***
 
-## Function
-
 Expose a runtime modifiable projector parameter from the Customizable Object.
 
 ***
 
-## Use Cases
-
-Put a tattoo on a character or a decal on a jacket allowing the player to choose the location and size of it.
-
-***
 
 ## Node Properties
 
@@ -44,9 +37,3 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 For planar and wrapping projectors: The red box defines the volume that will be affected by default by the projector. This can change at runtime when the parameter is modified.
 
 For cylindrical projectors: The red cylinder defines the volume that will be affected by the projector. It is further limited by the projection angle.  Both can change at runtime when the parameter is modified.
-
-***
-
-## Output Pins
-
-**Value:** Projector that can be relocated, resized and/or rotated at runtime. Default transformation defined by the red gizmo.

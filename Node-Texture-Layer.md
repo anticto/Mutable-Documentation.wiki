@@ -2,17 +2,10 @@
 
 ***
 
-## Function
-
 Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
 
 ***
 
-## Use Cases
-
-Create a shirt design with several independently modifiable patterns and colors.
-
-***
 
 ## Node Properties
 
@@ -28,30 +21,12 @@ Create a shirt design with several independently modifiable patterns and colors.
 
 ![image](https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c)
 
-***
-
-## Input Pins
-
-**Layer (index):** Texture **or color** that is blended with the effect chosen at the node property with the same index. One appears for each element in the Layers array node property.
-
-(WARNING)**This texture pin is special, it can also take Color input directly.** If the input of this pin is the result of a [Texture From Color node](Node-Texture-From-Color), passing the color directly improves performance!
-This is okay:
+The **Layer** pin can also take a **Color** input directly. If the input would come from a [Texture From Color](Node-Texture-From-Color) node, connecting the color directly instead improves performance:
 
 ![image](https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896)
 
-But this is perfect, as it gives more performance:
-
 ![image](https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71)
 
-**Mask (index):** This texture controls the zones that are affected by the layer with the same index. White means full effect, black means no effect, grayscale partially applies the layer. One appears for each element in the Layers array node property.
-
-**Base:** Base texture upon which all layers are applied, from lower index to higher index.
-
-***
-
-## Output Pins
-
-**Texture:** Texture resulting from the blending all layers, from low index to high index, applying the corresponding effects to each layer limited by the corresponding mask.
 
 ***
 

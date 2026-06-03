@@ -1,16 +1,7 @@
 ![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a8612499-d2d5-4a16-a8b3-6a391b24ef1e)
 
 
-## Function
-
 Defines a Mesh Section than can be part of instances of the Customizable Object. It contains a mesh, a material asset to render it and the runtime modifiable inputs to the material asset parameters.
-
-
-## Use Cases
-
-Modify texture parameters of a material of the base object skeletal mesh, like mixing in a new normal map to enhance the appearance of an applied morph, or change the color of the skin of the character.
-Modify texture parameters of a material of one of the child objects, like switching the albedo, normals, metallicity and roughness of a jacket to offer the option of leather or denim.
-Modify scalar or vector parameters of a material, like globally increasing the specular levels of a wet character.
 
 
 ## Node Properties
@@ -35,23 +26,9 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 
 **Reference Texture **(Pin Viewer array texture asset)**:** Optional texture that defines the final texture configuration. If it's not set, it's considered to be the texture that is in the skeletal mesh of the same name and slot. The reference Texture is used as a source for some texture properties that Mutable doesn't modify, like LOD Bias, Texture Group, Mip Generation Settings, Max Texture Size, sRGB, Filter, Compression Settings, Dither Mip Map Alpha and others.
 
-
-## Input Pins
-
-**Mesh:** Mesh section that this material will be used on.
-
-**Table Material:** Connection to the material table node, to use tables as data sources instead of nodes.
-
-**(texture parameter name):**. Optional, when disconnected leaves this material texture parameter unaltered if the Texture Parameters mode is **Passthrough**, or considers it connected directly to the same texture on the same skeletal mesh slot if the Texture Parameters mode is **Mutable**. The pin is hidden by default, visibility can be individually toggled in the Pin Viewer.
-
-**(vector parameter name):**. Optional, when disconnected leaves this material vector parameter unaltered. The pin is hidden by default, visibility can be individually toggled in the Pin Viewer.
-
-**(scalar parameter name):**. Optional, when disconnected leaves this material texture parameter unaltered. The pin is hidden by default, visibility can be individually toggled in the Pin Viewer.
+The **Mesh** input provides the mesh section this material is used on, and the **Table Material** input connects to a material table node to use tables as data sources instead of nodes. Each material parameter (texture, vector, or scalar) is exposed as an optional pin, hidden by default and toggled in the Pin Viewer. When disconnected, the parameter is left unaltered — for textures this depends on the Texture Parameters Mode: **Passthrough** leaves the parameter out of Mutable with its value untouched, while **Mutable** treats it as connected to the same texture on the skeletal mesh slot.
 
 
-## Output Pins
-
-**Material:** Result material, with all the provided input parameters modified when connected, at runtime if appliable. Disconnected input texture pins when the **Texture Parameters Mode** is **Passthrough** leave the parameters out of Mutable, with their values untouched.
 
 
 ## Final texture properties taken from the reference texture

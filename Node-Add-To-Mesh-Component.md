@@ -1,8 +1,7 @@
 <img width="160" alt="image" src="https://github.com/user-attachments/assets/c56b9bed-5eb4-43f9-a78a-ab9a41274ea1">
 <img width="160" alt="image" src="https://github.com/user-attachments/assets/fd071aec-a946-4ea5-94f1-0a683b90550f">
 
-## Function
-Adds additional Mesh Sections to an already existing Mesh Component node. 
+Adds additional Mesh Sections to an already existing Mesh Component node. Connect Mesh Sections to the **LOD _n_** inputs to add them to that LOD, and connect the **Component** output to activate the node — optionally conditionally, through Switch, Variation, and Group nodes.
 
 <img width="608" alt="image" src="https://github.com/user-attachments/assets/761f4fa3-6535-41b1-8b8a-a3a82d0a50d6">
 
@@ -15,9 +14,3 @@ Adds additional Mesh Sections to an already existing Mesh Component node.
     * **Only manually created LODs:** Only LOD with connections will appear in the generated Skeletal Mesh.
     * **Automatic from mesh:** See [Automatic from mesh](Node-Mesh-Componen##automatic-from-mesh) section.
     * **Inherit from parent component:** Use parent Mesh Component node strategy.
-
-## Input Pins
-* **LOD _n_:** Adds all connected Mesh Sections to the component's _n_ LOD.
-
-## Output Pins
-* **Component:** If connected, activate this node. The activation can be conditionally using Switch, Variation, and Group nodes.

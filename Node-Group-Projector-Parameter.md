@@ -2,9 +2,7 @@
 
 ***
 
-## Function
-
-Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter.
+Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter. This node is only activated when it is connected to an [Object Group](Node-Object-Group) node.
 
 ***
 
@@ -68,12 +66,6 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 For planar and wrapping projectors: The red box defines the volume that will be affected by default by the projector. This can change at runtime when the parameter is modified.
 
 For cylindrical projectors: The red cylinder defines the volume that will be affected by the projector. It is further limited by the projection angle.  Both can change at runtime when the parameter is modified.
-
-***
-
-## Output Pins
-
-**Value:** This node will only be activated only if is connected to a [Object Group](Node-Object-Group) node.
 
 ***
 

@@ -2,11 +2,7 @@
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1">
 </p align="left">
 
-## Function
 Automatically exposes a new option parameter where each option is a row of a Data Table.
-
-## Use Cases
-Generate multiple variations of a garment with a single node since this node allows to change meshes, textures and materials with a single parameter.
 
 ## Node Properties
 <img width = 550 src="https://github.com/user-attachments/assets/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0">
@@ -64,7 +60,7 @@ Generate multiple variations of a garment with a single node since this node all
 
 ---
 
-## Output Pins
+## Generated Pins
 This node will generate an output pin for each column of the Data Table asset selected on the node properties. The name of the pin will be the name of the column ("column name" + "information" for meshes).
 
 ## Supported variable types:

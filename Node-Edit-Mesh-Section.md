@@ -1,14 +1,6 @@
 <img width="214" alt="image" src="https://github.com/user-attachments/assets/19ff6f54-9be8-4799-970d-d0713e00ef0d">
 
-## Function
-
 Modify part of the textures connected to the material parameters of a Mesh Section.
-
-## Use Cases
-
-Add a skin tight bandage to the forearm of a character that can be done with just texture and normal map.
-Change the whole skin of a burnt defeated character to coal black.
-Add wrinkles to make an aged face.
 
 ## Node Properties
 
@@ -24,12 +16,5 @@ This node is a modifier and has all the [standard modifier properties](Node-Modi
 
 **Layout** : Blocks defined in the UV layout to be patched.
 
-## Input Pins
+For each texture parameter in the Reference Material, an optional texture pin and a matching mask pin are exposed. The **texture** is blended onto the material's original texture; connecting it is optional, and when left empty that texture parameter is left unaltered. The **mask** restricts which pixels are modified — white is fully replaced, black is left as the parent, and grey blends between the two — and only applies to the texture parameter of the same name (when something is connected there) and to the blocks defined in the layout.
 
-**(texture parameter name):** The texture that will be blended on the modified material's original texture. There is one of these pins per texture parameter in the reference material but connecting them is optional. When the pin is empty the corresponding texture parameter will be left unaltered.
-
-**(texture parameter name) Mask:** Optional texture restricting the exact pixels that will be modified by the changes. White for what is completely replaced, black for what is left as the parent is. Grey is used as blending factor between the two. The mask only applies to the texture parameter with its same name, if there is something connected there, and only for the blocks defined in the layout properties.
-
-## Output Pins
-
-**Modifier:** The resulting modifier.
