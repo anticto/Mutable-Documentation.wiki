@@ -42,10 +42,6 @@ Automatically exposes a new option parameter where each option is a row of a Dat
 
     * **Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
 
-> The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if no Mesh is selected in the **Mesh Column** option.
-
-> More information about what these three properties do can be found in the [Skeletal Mesh Node documentation](Node-Skeletal-Mesh#node-properties).
-
 * **Layout Editor:**
 
   * **Mesh Section:** Mesh Section to edit in the layout editor.
@@ -61,14 +57,14 @@ Automatically exposes a new option parameter where each option is a row of a Dat
 > [!NOTE]
 > Not all columns generate a pin. Some types that do not are: Anim Instance, Gameplay Tag Container, Mutable Param UI Metadata, Ints, Bools...
 
-## Usage Example
-There are two assets required to use this node:
+## Data Table
+To create a Table you need these two assets:
 
-* **Struct:** Determines the row structure and default values of the Data Table.
+* **Struct:** Determines the Data Table structure. Asset required when creating a new Data Table.
 
-* **Data Table:** This asset will store all the rows. 
+* **Data Table:** This asset stores the values of the rows.
 
-The values set in the Struct are also used as [Reference Assets](Basic-Concepts#reference-assets). Settings used by each type:
+The default value of each column in the Struct is used as that column's [Reference Asset](Basic-Concepts#reference-assets), defining the settings shared by every row in the column. Settings used by each type:
 * Skeletal Mesh / Static Mesh:
   * Number of LODs
   * Number of Materials
