@@ -13,7 +13,7 @@
 
 [User Reference](Home#user-reference)
 * [Node Reference](Node-Reference)
-* [Texture Layouts](Texture-Layouts)
+* [Texture Packing](Texture-Packing)
 * [Real-Time Morphs](Real‐Time-Morphs)
 * [Physics and Clothing](Physics-And-Clothing)
 * [Grooms](Grooms)

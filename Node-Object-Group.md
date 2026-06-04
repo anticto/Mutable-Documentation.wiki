@@ -7,4 +7,4 @@ When using this node in conjunction with [Child Object](Node-Child-Object) node,
 * **One:** One Child Object of this group must be active at any time, but only one. 
 * **One or None:** Only one Child Object of this group can be active at the same time. 
 
-In addition to the Type, this node also allows disambiguating priorities when merging bones and sockets with other Child Objects. The lower the value, the higher the priority.
+In addition to the Type, this node also allows disambiguating priorities when merging bones and sockets with other Child Objects. The higher the value, the higher the priority.

@@ -5,7 +5,7 @@ Mutable also allows you to add metadata to its parameters and their values. With
 * **Minimum & Maximum Values:** If it is a float parameter, it defines its range.
 * **Editor Gameplay Tags:** **Editor Only** option that allows you to add tags to parameters and parameter values. From the **Preview Instance** tab, you can filter those that contain the specified tags.
 * **Object Friendly & UI Section Names:** User defined names.
-* **UI Order:** The lower the value, the higher the priority.
+* **UI Order:** Lower values will show first.
 * **UI Thumbnail:** User defined Texture 2D.
 * **Editor UIThumbnail Object:** **Editor Only** option used to set a thumbnail to a parameter value in the **Instance Properties** tab, only when the **UI Thumbnails** option is checked.
 * **Extra Information:** User defined key value pairs.

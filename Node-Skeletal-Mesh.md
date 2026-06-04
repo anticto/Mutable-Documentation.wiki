@@ -10,4 +10,4 @@ Defines a constant Skeletal Mesh.
 * **Anim Blueprint Slot Name:** Similar to _Anim Instance_, metadata attached to the geometry. Key of the **Anim Instance**.
 * **Animation Gameplay Tags:**  Similar to _Anim Instance_, metadata attached to the geometry.
 * **Real Time Morph Targets:** Which real time morph to enable. If not specified, no real time morph will be available. See [Real Time Morphs](Real‐Time-Morphs) for details.
-* **Layout Editor:** Manage how UV Layouts are packed. See the section [UV Layouts Properties](Texture-Layouts#uv-layout-properties) for details.
+* **Layout Editor:** Manage how UV Layouts are packed. See the section [UV Layouts Properties](Texture-Packing#uv-layout-properties) for details.

@@ -56,7 +56,7 @@ Description of all available nodes and their options.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232081437-b719c1ac-faca-4e03-ad97-a021d5a4e921.png">
 
-#### [Texture Layouts](Texture-Layouts)
+#### [Texture Packing](Texture-Packing)
 Management of UV coordinates by Mutable.
 
 
