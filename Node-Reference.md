@@ -101,7 +101,7 @@
 #### String
 - [Static String](Node-Static-String)
 
-#### [Modifier](Modifiers)
+#### [Modifiers](Modifiers)
 - [Edit Mesh Section](Node-Edit-Mesh-Section)
 - [Extend Mesh Section](Node-Extend-Mesh-Section)
 - [Morph Mesh Section](Node-Morph-Mesh-Section)
@@ -118,6 +118,3 @@
 #### Extension
 - [External Operation](Node-External-Operation)
 - [External Type Parameter](Node-External-Type-Parameter)
-
-#### Other
-- [UV Layout Properties](Texture-Layouts#uv-layout-properties)

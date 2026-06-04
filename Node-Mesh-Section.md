@@ -10,7 +10,7 @@ Defines a Skeletal Mesh Mesh Section: Geometry + Material. A Material can be set
 
 * **Tags:** These tags allow the current mesh section to activate other [Modifiers](Modifiers) and [Variation](Node-Variations) nodes.
 
-* **Texture Parameter**: Righ clicking a Texture Parameter Pin give you more options:
+* **Texture Parameter**: Righ clicking a Texture Parameter Pin give you more options.
 	* **Mode:** Override Texture Parameter Mode.
 	* **UV Layout Mode:** UV associated to that Textue Parameter. Allows to detect it automatically or set i manually using the _UV Layout Index_.
 	* **UV Layout Index:** User defined UV associated ot this Texture Parameter. If set to **-1** no layout transformation is applied to this texture. See [UV Layouts Properties](Texture-Layouts#uv-layout-properties) for more infomratoin.

@@ -1,149 +1,86 @@
-TODO GMT
-
 <p align="left">
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1">
 </p align="left">
 
-Automatically exposes a new option parameter where each option is a row of a Data Table.
+Automatically exposes a new option parameter where each option is a row of a Data Table. All pins act as a [Switch](Node-Switch) node controlled by an automatically generated [Enum Parameter](Node-Enum-Parameter).
 
-## Node Properties
-<img width = 550 src="https://github.com/user-attachments/assets/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0">
+## Properties
 
-### Table Properties:
+* **Table Properties:**
+  * **Parameter Name:** Name of the exposed parameter.
 
-* **Parameter Name:** Name of the exposed parameter.
+  * **Add None Option:** If checked, a new "None" option will be automatically added to the Parameter's options. A "None" option can be considered as a new Table row with all the asset columns empty.
 
-* **Add None Option:** If checked, a new "None" option will be automatically added to the Parameter's options. A "None" option can be considered as a new Table row with all the asset columns empty.
-
-* **Table Gathering Mode:** Source where the node gathers the data.
+  * **Table Gathering Mode:** Source where the node gathers the data.
     * **Data Table**: The data will be gathered from the provided Data Table asset.
-    * **Struct + Asset Registry**: Users need to provide a Struct asset. On compilation time, the asset registry will search all Data Tables using the provided Struct asset as Row Structure. It acts as if all Data Table rows were merged into a single large Data Table.
+    * **Struct + Asset Registry**: Provide a Struct asset; at compile time, all Data Tables using it as Row Structure are gathered, as if their rows were merged into one large table.
 
-* **Filter Paths:** If _Struct + Asset Registry_ is the method selected, users can specify where the asset registry can search the references of the struct. If there is no path specified, the asset registry will look through all the assets of the engine.
+  * **Filter Paths:** If _Struct + Asset Registry_ is the method selected, users can specify where the asset registry can search the references of the struct. If there is no path specified, the asset registry will look through all the assets of the engine.
 
-* **Default Row Name:** Determines the name of the row that will be used as the parameter's default value. If this value is not specified, the first row of the table will be selected as the default value. In case that a "None" option has been added automatically, it will be set as the first row of the table.
+  * **Default Row Name:** Row used as the parameter's default value. If unspecified, the first row is used — or the auto-added "None" option, which is placed first.
 
-### Compilation Restrictions:
-* **Version Column:** If the CO has a **Version Bridge** asset specified, users can decide which rows of a Data Table will be compiled in the CO's compilation. As this asset can be any type of asset, with this node property, users can select which column of a Data Table will be used as the version of the rows.
+  * **Compilation Restrictions:**
+    * **Version Column:** When the CO has a **Version Bridge** asset, this selects the column holding each row's version, controlling which rows are compiled.
 
-* **Compilation Filter Column:** Users can specify a column to determine whether a row will be compiled or not. If the value (or values) of a row matches the Compilation Filters of the Table Node, the row will be compiled.
-    * **Filter Operation Type:** We can set one or more compilation filters. If the Filter Operation is set to **Or** and a table row contains at least one of the compilation filters of the node, the row will be compiled. If the Filter Operation is set to **And**, a table row must contain all the compilation filters of the node in order to be compiled.
-    * **Compilation Filters:** Array of Strings that define the compilation filters of the node.
+    * **Compilation Filter Column:** Specifies a column to determine whether a row will be compiled or not. If the value (or values) of a row matches the Compilation Filters of the Table Node, the row will be compiled.
+      * **Filter Operation Type:** Set one or more compilation filters. If the Filter Operation is set to **Or** and a table row contains at least one of the compilation filters of the node, the row will be compiled. If the Filter Operation is set to **And**, a table row must contain all the compilation filters of the node in order to be compiled.
+      * **Compilation Filters:** Array of Strings that define the compilation filters of the node.
 
->[!NOTE] 
->Supported Column Filter Types: Float, Integers, Names, Strings, Text, Colors and Bools.
+* **UI:**
+  * **Options UI Metadata Column:** Select which column will be used as [UI Metadata](UI-Metadata) for the parameter values generated by the node.
 
-### UI:
-* **Options UI Metadata Column:** With this option users can select which column will be used as [UI Metadata](UI-Metadata) for the parameter values generated by the node. As one table can be used in multiple nodes at the same time, a data table can contain more than one UI Metadata column.
+  * **Options Thumbnail Column:** When the **UI Thumbnails** option of the **Preview Instance** tab is checked, a thumbnail appears next to each parameter value in the combo-box, taken from the texture or asset in the selected column's row.
 
-* **Options Thumbnail Column:** If the **UI Thumbnails** option of the **Preview Instance** Tab is checked, a thumbnail will appear next to the parameter value names in the parameter's combo-box. If a column is selected in this option, the thumbnails will be the texture or asset thumbnails of each row of the selected column.
+  * **Gather Tags:** If checked and the data table contains a gameplay tags container column, these tags will be added to the UI Metadata tags. These tags can be used to filter parameter values in the **Parameter Instance** tab.
 
-* **Gather Tags:** If this option is checked and the data table contains a gameplay tags container column, these tags will be added to the UI Metadata tags. These tags can be used to filter parameter values in the **Parameter Instance** tab.
+ * **Animation Properties:**
+    * **Mesh Column:** Mesh column to edit its animation options.
 
-### Animation Properties:
-* **Mesh Column:** In this option, users can select a mesh column to edit its animation options.
+    * **Animation Blueprint Column:** Animation column that will be used for the mesh column selected previously.
 
-* **Animation Blueprint Column:** Animation column that will be used for the mesh column selected previously.
+    * **Animation Slot Column:** Integer column that will be used to identify an Animation Slot for the Animation column selected previously.
 
-* **Animation Slot Column:** Integer column that will be used to identify an Animation Slot for the Animation column selected previously.
+    * **Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
 
-* **Animation Tags Column:** Gameplay tag container column that will be used in the animation blueprint selected previously.
 > The **Animation Blueprint**, **Animation Slot** and **Animation Tags** column options will not appear if no Mesh is selected in the **Mesh Column** option.
 
 > More information about what these three properties do can be found in the [Skeletal Mesh Node documentation](Node-Skeletal-Mesh#node-properties).
 
-### Layout Editor:
+* **Layout Editor:**
 
-* **Mesh Section:** Mesh Section to edit in the layout editor.
+  * **Mesh Section:** Mesh Section to edit in the layout editor.
 
-* **UV Channel:** UV channel from the mesh section to edit in the layout editor.
+  * **UV Channel:** UV channel from the mesh section to edit in the layout editor.
 
-* **Layout Editor:** Widget that allows users to edit the UV layout of the previously selected Mesh Section. The UVs previewed in the widget are the UVs of the Default Mesh (the one set in the Structure Asset). You can find more information on how the layout editor works in the [UV Layout Properties](Texture-Layouts#uv-layout-properties) section.
+  * **Layout Editor:** Widget that allows users to edit the UV layout of the previously selected Mesh Section. The UVs previewed in the widget are the UVs of the Default Mesh (the one set in the Structure Asset). You can find more information on how the layout editor works in the [UV Layout Properties](Texture-Layouts#uv-layout-properties) section.
 
----
 
-## Generated Pins
-This node will generate an output pin for each column of the Data Table asset selected in the node properties. The name of the pin will be the name of the column ("column name" + "information" for meshes).
+>[!NOTE] 
+>Supported Column Filter Types are: Float, Integers, Names, Strings, Text, Colors and Bools.
 
-## Supported variable types:
-<img align="right" height="600" alt="image" src="https://github.com/user-attachments/assets/389c0765-297d-4d70-ac99-7ad42f9dda29">
+> [!NOTE]
+> Not all columns generate a pin. Some types that do not are: Anim Instance, Gameplay Tag Container, Mutable Param UI Metadata, Ints, Bools...
 
-### Assets that Generate Pins:
-A pin will be generated for each column of the provided Data Table.
-* Soft Object References:
-  * Meshes: **USkeletalMesh** and **UStaticMesh**.
-  >The node will generate a pin for each LOD and for each material section
-  * Textures: **UTexture**, **UTexture2D** and **UTexture2DArray**
-  * Material: **UMaterialInstance**.
-  * Animation: **UPoseAsset**
-* Structures:
-  * Colors: **FLinearColor**
-* Numbers:
-  * Scalars: **Float**
+## Usage Example
+There are two assets required to use this node:
 
-### Assets that do not Generate Pins:
-* Soft Class References:
-  * Animation: **UAnimInstance**
-* Structures:
-  * Tags: **FGameplayTagContainer**.
-* Mutable: **FMutableParamUIMetadata**.
-* Numbers:
-  * Integers: **Int**
-* Bool
+* **Struct:** Determines the row structure and default values of the Data Table.
 
-<br>
+* **Data Table:** This asset will store all the rows. 
 
-## Working with Table Nodes
-
-### Required Assets
-There are two assets required to create a Table Node:
-
-* **UStruct:** This asset will determine the row structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allows us to select the Default Asset which helps to set similar properties between all the assets of the same column.
-
-![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
-
-* **UDataTable:** This asset will store all the assets of the different parameter values. Each column can represent a pin in our Table Node and each row an option for our objects. 
->Check the node documentation to see which types of columns generate a pin.
-
-![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
-
-### Structure Default Values: 
-If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from these default values:
-
-* The Default Skeletal Mesh (or Static Mesh) determines which properties must be the same for all the Skeletal Meshes of the same column:
+The values set in the Struct are also used as [Reference Assets](Basic-Concepts#reference-assets). Settings used by each type:
+* Skeletal Mesh / Static Mesh:
   * Number of LODs
   * Number of Materials
   * Mesh section structure (Mesh sections must be in the same position)
-  * Same Layout block Structure. The UVs of default mesh are the ones visible in the Layout Editor of the Table Node.
 
-* The Default Texture determines the final properties of the textures generated by Mutable:
+* Texture:
   * Texture Size
   * Texture Format
   * LODBias
-  * UTexture2DArrays automatically set the texture pin to Passthrough, and it can't be changed.
 
-> [!Note]
-> We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
->
-> <img width="500" src="https://github.com/user-attachments/assets/3c8e1160-8936-42c9-80dc-9d0f62fc966c">
-> <img width="460" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">
-  
-* Default Material Instance:
-  * The default material instance must have the same parent as the instance set in the linked Mesh Section Node.
-  * All the material instances of the same column must share the same material parent.
+> [!NOTE]
+> Right clicking a pin gives you more options.
 
-> [!Note]   
-> If we need to use instances that have a different parent, we have to check the option **Disable Table Materials Parent Check** (Compile Options section). If we check that option we have to be sure that the material parameters that are going to be modified have the **exact** same name in all the parent materials.
-> <img width="500" src="https://github.com/user-attachments/assets/4aad008d-ddad-4901-84d1-7cf03946943e">
-
-### Mesh Section
-Mesh section material can be changed using Table Nodes. To do so, users have to link a material pin from the Table Node to the **Table Material** pin of the Mesh Section.
-
-![image](https://github.com/user-attachments/assets/b6d21500-6d3d-42d8-a7b1-5ccced0bff7e)
-
-Users can override material parameters using Table Nodes.
-
-![image](https://github.com/user-attachments/assets/a1f5a8e0-b759-4676-9565-7cb9a96f91e8)
-
-
-
+> [!WARNING]
+> If a Material is connected to a Mesh Section, all the Materials must have the same parent as the one in the Mesh Section. This check can be disabled with _Disable Table Materials Parent_, located in _Compilation Options_.
