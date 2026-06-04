@@ -4,7 +4,7 @@ Removes the part of a mesh section that is completely enclosed in a mesh volume.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/45fc0bbe-3fcd-4313-9201-efc4cbfd78c2">
 

@@ -5,7 +5,7 @@ Remove all the geometry in the chosen UV layout blocks from a mesh section.
 
 ## Node Properties
 
-This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties). In addition to that, this node has the following properties:
+This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/0cd18ced-12ca-454a-91cd-0c66717a7cee">
 

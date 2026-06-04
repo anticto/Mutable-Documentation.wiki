@@ -15,4 +15,4 @@ Defines a constant Skeletal Mesh.
 
 **Real Time Morph Targets** : Which real time morph to enable. If not specified, no real time morph will be available. See [this section](Real‐Time-Morphs) for details.
 
-**Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [UV Layouts Properties](UV-Layouts-Properties) for details.
+**Layout Editor**: Provides all the properties to manage the UV layouts used for textures. See the section [UV Layouts Properties](Texture-Layouts#uv-layout-properties) for details.

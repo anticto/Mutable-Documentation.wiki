@@ -58,7 +58,7 @@ Automatically exposes a new option parameter where each option is a row of a Dat
 
 * **UV Channel:** UV channel from the mesh section to edit in the layout editor.
 
-* **Layout Editor:** Widget that allows users to edit the UV layout of the previously selected Mesh Section. The UVs previewed in the widget are the UVs of the Default Mesh (the one set in the Structure Asset). You can find more information on how the layout editor works in the [UV Layout Properties](UV-Layouts-Properties) section.
+* **Layout Editor:** Widget that allows users to edit the UV layout of the previously selected Mesh Section. The UVs previewed in the widget are the UVs of the Default Mesh (the one set in the Structure Asset). You can find more information on how the layout editor works in the [UV Layout Properties](Texture-Layouts#uv-layout-properties) section.
 
 ---
 
