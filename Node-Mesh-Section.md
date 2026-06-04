@@ -1,8 +1,6 @@
 Defines a Skeletal Mesh Mesh Section: Geometry + Material. A Material can be set using the input pin or directly in the Details panel. When using Material Parameter pins, this node acts as a [Material Modify](Node-Material-Modify) node.
 
-## Node Properties
-
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bdb4242d-680f-4ab9-8ad7-31a8e769532e">
+## Properties
 
 * **Material:** Material asset to be applied to the mesh section. It can also be set as a pin.
 
