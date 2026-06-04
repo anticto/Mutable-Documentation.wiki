@@ -2,10 +2,12 @@
 #### Generic
 - [Switch](Node-Switch)
 - [Variation](Node-Variation)
-- [Table](Node-Table)
 - [Export Pin](Node-Export-Pin)
 - [Import Pin](Node-Import-Pin)
+
+#### Other
 - [Macro Instance](Node-Macro-Instance)
+- [Table](Node-Table)
 
 #### Object
 - [Base Object](Node-Base-Object)

@@ -2,8 +2,8 @@
 
 Define a constant floating point value that cannot be changed at runtime.
 
-## Node Properties
+## Properties
 
 ![image](https://github.com/user-attachments/assets/8edb9b1e-0c21-4212-a9e4-78066b18d9db)
 
-**Value:** Constant floating point numeric value stored in this node.
+* **Value:** Constant floating point numeric value stored in this node.

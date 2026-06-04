@@ -2,6 +2,6 @@
 
 Duplicates a Mesh Section node by copying its material inputs and properties, with the exception of the mesh. Connect the original node to the **Base Mesh Section** input, and supply the replacement mesh through the **Mesh** input.
 
-## Node Properties
+## Properties
 
 This node does not have any property.

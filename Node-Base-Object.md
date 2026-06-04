@@ -6,6 +6,6 @@ Root of a graph. When attached to an external Customizable Object, this node is 
 
 When a root, some of the properties you can edit are:
 
-* **States (array)**: Allows to optimize. See [States](States) for details.
+* **States (array):** Allows to optimize. See [States](States) for details.
 
-* **Real Time Morph Targets**: Control what morph targets in source meshes are kept in the generated Skeletal Meshes for real-time use. See [this section](Real‐Time-Morphs) for details.
+* **Real Time Morph Targets:** Control what morph targets in source meshes are kept in the generated Skeletal Meshes for real-time use. See [this section](Real‐Time-Morphs) for details.

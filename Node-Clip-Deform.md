@@ -9,13 +9,13 @@ vertices and what is clipped. Vertices in the affected meshes are attached to th
 
 Use this node when a more generic clip shape is needed than the ellipses provided by the [Clip Mesh With Plane and Morph](Node-Clip-Mesh-With-Plane-and-Morph) node.
 
-## Node Properties
+## Properties
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b">
 
-**Binding Method**: It allows to choose the mesh to shape bind method. Depending on the characteristics of the shapes and meshes different binding methods will work better, three are provided. 
-* **Closest Project** : Attaches to the closes clip shape face but uses the normals of this face to project the point on to the surface.
-* **Closest To Surface** : Attaches to the closes point on the clip shape mesh surface.
-* **Normal Project** : Uses the direction of the affected mesh vertices normal to find the attachment position on the clip surface.
+* **Binding Method:** It allows to choose the mesh to shape bind method. Depending on the characteristics of the shapes and meshes different binding methods will work better, three are provided. 
+* **Closest Project:** Attaches to the closes clip shape face but uses the normals of this face to project the point on to the surface.
+* **Closest To Surface:** Attaches to the closes point on the clip shape mesh surface.
+* **Normal Project:** Uses the direction of the affected mesh vertices normal to find the attachment position on the clip surface.

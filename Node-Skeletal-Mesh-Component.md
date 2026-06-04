@@ -6,4 +6,4 @@ This node represents a Skeletal Mesh Component. When updating a Customizable Obj
 
 ## Properties
 
-**Reference Skeletal Mesh**: Can be used as a placeholder when the actor has not yet been customized. See _Skip Set Reference Skeletal Mesh_ in UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage.
+* **Reference Skeletal Mesh:** Can be used as a placeholder when the actor has not yet been customized. See _Skip Set Reference Skeletal Mesh_ in UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage.

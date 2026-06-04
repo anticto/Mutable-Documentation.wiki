@@ -2,10 +2,10 @@
 
 Perform an arithmetic operation between two colors on a per-component basis.
 
-## Node Properties
+## Properties
 
 <img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/e7bc6687-118b-487b-96bc-e1fe9152557a">
 
 (dropdown) 
 
-**Operation:** Arithmetic operator that defines the process that will take place.
+* **Operation:** Arithmetic operator that defines the process that will take place.

@@ -4,9 +4,9 @@ Changes the reference pose of a mesh. This node modifies the skeleton's referenc
 
 Selecting a pose can also help move parts out of the way so a [Group Projector](Node-Group-Projector-Parameter) does not affect nearby geometry — for example, preventing a tattoo projected onto the arm from also hitting the torso beneath it.
 
-## Node Properties
+## Properties
 
-**Pose Asset:** Pose asset to apply to the mesh.
+* **Pose Asset:** Pose asset to apply to the mesh.
 
 <img width="286" alt="image" src="https://github.com/user-attachments/assets/4d96febb-d78f-4d7d-a6a8-3a1950989788">
 

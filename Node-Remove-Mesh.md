@@ -5,7 +5,7 @@ Remove the faces of a mesh section that are defined only by vertices with matchi
 > [!WARNING]
 > Each LOD is processed individually, so the input mesh's LOD vertices need to match the modified mesh vertices at all LODs. This usually doesn't work with automatically generated LODs for the input remove mesh.
 
-## Node Properties
+## Properties
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). This node doesn't have any additional properties.
 

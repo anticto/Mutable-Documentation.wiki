@@ -3,21 +3,21 @@
 Projects one or more textures onto a mesh. Transforms a flat texture to a laid out version usable as texture for the input mesh. This node does not modify the mesh section or material.
 
 
-## Node Properties
+## Properties
 
 ![image](https://github.com/user-attachments/assets/12451169-4d8c-4fa9-a368-ed990382f8ab)
 
-**Layout:** Index of the mesh layout to use for the projection operation. Beginning at 0, and should be left as 0 for meshes with a single layout.
+* **Layout:** Index of the mesh layout to use for the projection operation. Beginning at 0, and should be left as 0 for meshes with a single layout.
 
-**Textures:** Amount of textures that the node offers to modify using the same projection parameters. Among other uses, it's handy for modifying flat color projectors and the masks that define their shape in a single node. Having more channels performs better than having multiple texture projections.
+* **Textures:** Amount of textures that the node offers to modify using the same projection parameters. Among other uses, it's handy for modifying flat color projectors and the masks that define their shape in a single node. Having more channels performs better than having multiple texture projections.
 
-**EnableTextureSeamCorrection:** When this is enabled, additional operations will happen to correct projections that go over a texture UV seam to prevent interpolation artifacts. This is not necessary if the projection is guaranteed to not go over a seam.
+* **EnableTextureSeamCorrection:** When this is enabled, additional operations will happen to correct projections that go over a texture UV seam to prevent interpolation artifacts. This is not necessary if the projection is guaranteed to not go over a seam.
 
-**TextureSizeX:** Set the width of the output Texture. If greater than zero, it overrides the Reference Texture width.
+* **TextureSizeX:** Set the width of the output Texture. If greater than zero, it overrides the Reference Texture width.
 
-**TextureSizeY:** Set the height of the output Texture. If greater than zero, it overrides the Reference Texture width.
+* **TextureSizeY:** Set the height of the output Texture. If greater than zero, it overrides the Reference Texture width.
 
-**ReferenceTexture:** Reference Texture used to decide the texture properties of the mutable-generated textures connected to this material (e.g. LODBias, Size X,...). If not connected, mutable default texture properties will be applied.
+* **ReferenceTexture:** Reference Texture used to decide the texture properties of the mutable-generated textures connected to this material (e.g. LODBias, Size X,...). If not connected, mutable default texture properties will be applied.
 
 The node also exposes the following inputs:
 * **Texture (index):** Texture to be projected onto the mesh — one input per texture defined in the node properties.

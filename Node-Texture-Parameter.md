@@ -7,7 +7,7 @@ Expose a texture parameter from the Customizable Object. This allows to use any 
 IMPORTANT: This feature has a higher performance cost than compile time textures. 
 
 
-## Node Properties
+## Properties
 
 <img width="398" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add">
 

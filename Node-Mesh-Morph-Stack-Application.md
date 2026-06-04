@@ -4,6 +4,6 @@ Apply a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node to 
 
 When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node) over using several [Mesh Morph](Node-Mesh-Morph) nodes.
 
-## Node Properties
+## Properties
 
 This node has no properties.

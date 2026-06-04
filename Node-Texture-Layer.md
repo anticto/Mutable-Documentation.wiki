@@ -3,13 +3,13 @@
 Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
 
 
-## Node Properties
+## Properties
 
 ![image](https://github.com/user-attachments/assets/2c08fce0-64d4-446a-afdb-0a1eeec5402f)
 
-**Layers **(array)**:** Add one for each texture to blend to the base texture.
+* **Layers (array):** Add one for each texture to blend to the base texture.
 
-**Effect **(array element blend mode dropdown)**:** Blend mode that is used to mix this layer with the rest. It's applied to the result of blending the previous layers with the base texture. Layers with smaller indexes are blended first.
+* **Effect (array element blend mode dropdown):** Blend mode that is used to mix this layer with the rest. It's applied to the result of blending the previous layers with the base texture. Layers with smaller indexes are blended first.
 
 (WARNING)If the blend mode is "Modulate" and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
 
