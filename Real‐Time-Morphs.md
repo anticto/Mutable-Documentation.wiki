@@ -2,8 +2,6 @@ In addition to supporting baked morphs (see the [Mesh Morph](Node-Mesh-Morph) no
 
 This feature is disabled by default and needs to be enabled. To enable it check the _Enable Real Time Morph Target_ toggle inside the Object Properties.
 
-![image](https://github.com/user-attachments/assets/2d520025-e0c1-4588-b07d-c0a2c3052928)
-
 In addition to enabling this feature, you also have to specify which morphs Mutable has to transfer. There are multiple ways of selecting those:
 
 * **Skeletal Mesh Node:** In the node properties, there is a list of all morphs that can be transferred.
