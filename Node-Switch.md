@@ -1,4 +1,4 @@
-<img width="365" height="257" alt="image" src="https://github.com/user-attachments/assets/a98958fb-98fe-4f82-8470-6f087b6511b8" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bf98f39c-22c0-46b4-8846-dfd0b931cd10" />
 
 Outputs one of several input values depending on the option currently selected by an enumeration. There is a Switch node for each data type (Mesh, Texture, Color, etc.), so its title reflects the type it handles — for example *Texture Switch* — and its output is of that same type.
 
