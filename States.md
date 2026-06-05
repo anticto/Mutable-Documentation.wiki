@@ -1,5 +1,5 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6486e7c8-471c-4043-ad94-eb2f9734cec2" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f7570977-ad1d-4bb1-9e63-adc59715107b" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2fa37271-21e2-4f6b-bafb-a9db601cb9df" />
 
 When an application uses complex Customizable Objects with many parameters, updating the instances may be a costly process that takes many milliseconds. In game, however, there are some usage scenarios that require these updates to be interactive (big delays are not acceptable). To solve this problem, Mutable has the concept of States.
 
@@ -9,7 +9,7 @@ A State represents a specific use case of a Customizable Object in your game. Fo
 
 To create a new state, you must first select the top-most Base Object. The Details panel contains the State array in which you can add, remove and edit existing or new States. If no State is created, a default State with no optimized parameters and optimization options will be automatically created.
 
-Ideally, a game should have an "in-game" state with no optimized parameters, and several "customization" states to create and update objects in the different in-game customization scenarios.
+Ideally, a game should have an "in-game" State with no optimized parameters, and several "customization" States to create and update objects in the different in-game customization scenarios.
 
 ### Runtime Parameters
 
@@ -28,11 +28,9 @@ States also give you more options in order to further optimize them. For each in
 
 ## Using States
 
-In the Editor Preview Instance, you can choose which state to use by using the State combobox located at the top:
+In the Editor Preview Instance, you can choose which State to use by using the State combobox located at the top.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/eed69682-4811-4080-8643-e02ce3b4cc98">
-
-In order to take advantage of states in-game, you must set the state in the Customizable Object Instance before the update is issued with the following call:
+In order to take advantage of States in-game, you must set the state in the Customizable Object Instance before the update is issued with the following call:
 
 `void SetCurrentState(const FString& StateName);`
 
