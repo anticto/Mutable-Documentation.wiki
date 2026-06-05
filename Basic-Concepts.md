@@ -47,7 +47,7 @@ The editor contains its own tool bar with the following elements:
 * **Texture Memory Analyzer**: Opens a tool panel that will show the generated textures and their details.
 * **Performance Analyzer**: Opens a tool that lets you benchmark the current Customizable Object by generating many random Instances while monitoring their performance.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ade7d9b5-bbd2-4972-bc6c-eba0ff45bd88" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/68b07679-38b4-49b7-bb49-025fc8a2d8fd" />
 
 ## Splitting the Graph
 Mutable allows you to split the graph into multiple assets. You can split it by using:
