@@ -1,4 +1,4 @@
-<img width="154" alt="image" src="https://github.com/user-attachments/assets/fcd72cc1-0db4-4429-99f7-fe5ef4b70f9d">
+<img width="1156" height="585" alt="image" src="https://github.com/user-attachments/assets/6e7e1fbf-9cf5-48b7-87a5-478d30d485e0" />
 
 The mesh reshape operation allows to drive mesh deformation using other meshes. Base
 shape and Target shape meshes define a deformation that will be transferred to
