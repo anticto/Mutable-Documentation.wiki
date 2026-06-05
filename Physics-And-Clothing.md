@@ -19,5 +19,6 @@ Mutable also supports transfer of clothing simulation data to the generated Skel
 Clothing assets may have configurations that control some simulation properties such as iterations or subdivisions shared for all mesh sections with clothing in a skeletal mesh. These are assumed to be the same for all skeletal meshes involved in a CustomizableObject. If multiple shared configurations are found, the first one will be used. 
 
 Generated clothing simulation meshes can be visualized in the Customizable Object Editor preview.
+
 ![image](https://github.com/user-attachments/assets/4f05e5ea-4cb6-4215-95a9-439516dd7e19)
 
