@@ -10,9 +10,7 @@
 ## Requirements
 To use grooms with Mutable you need to enable the _Grooms Extensions For Mutable_ plugin in Project Settings. Once enabled, you will see a new pin appearing in existing [Child Object](Node-Child-Object) nodes.
 
-<img width="464" alt="image" src="https://github.com/user-attachments/assets/949e7969-f70a-4de6-a0ba-4d7839d1c54d">
-
 ## Usage
 Grooms can be added to any [Skeletal Mesh Component](Node-Skeletal-Mesh-Component) node. Groom Components will be dynamically created as children of those.
 
-<img alt="image" src="https://github.com/user-attachments/assets/fede9cd6-e027-487f-b14c-5ce5573a5f6a">
+<img width="1429" height="910" alt="image" src="https://github.com/user-attachments/assets/53c50f17-4a2d-4f79-980a-45fafe64d9bf" />
