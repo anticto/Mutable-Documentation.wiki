@@ -1,3 +1,5 @@
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6486e7c8-471c-4043-ad94-eb2f9734cec2" />
+
 When an application uses complex Customizable Objects with many parameters, updating the instances may be a costly process that takes many milliseconds. In game, however, there are some usage scenarios that require these updates to be interactive (big delays are not acceptable). To solve this problem, Mutable has the concept of States.
 
 A State represents a specific use case of a Customizable Object in your game. For example, at some point during the character creation you may want to let the player customize the face and hair of a character. During this stage, you show a close up camera of the character head and display a user interface for the related parameters: hair color, nose size, hair style, etc. During this stage, you will not be modifying other parameters, like t-shirt color, torso tattoos, etc. In order for Mutable to provide maximum performance, you can create a State in your Customizable Object, with the subset of parameters that you will modify in this stage. Using this State, the system will generate an optimized version of the data that updates faster.
@@ -12,8 +14,6 @@ Ideally, a game should have an "in-game" state with no optimized parameters, and
 
 The Runtime Parameters array defines the set of parameters that Mutable will use to optimize a given State. These parameters are the ones you expect the user to be constantly editing in the given State.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/374f1129-3271-41b9-a834-b9b5294530e8">
-
 ### Optimization Options
 
 States also give you more options in order to further optimize them. For each individual State, Mutable gives you the following optimization options, in addition to the Runtime Parameters:
@@ -24,8 +24,6 @@ States also give you more options in order to further optimize them. For each in
 * **Live Update Mode:** Considerably speeds up updates by reusing data from previous updates. Very memory intensive. Useful for continuous updates like texture projections.
 * **Build Only First LOD:** Only generates the first LOD (highest quality). Reduces the update latency by skipping other LODs.
 * **Forced Parameter Values:** List of Enumeration Parameters that will be automatically changed when the State is selected. For example, allows you to hide the jackets when editing the shirts underneath. The first field represents the Enumeration Parameter name, while the second field is the forced value.
-
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/9475c7a3-a258-4964-9326-e42f207da225">
 
 ## Using States
 
