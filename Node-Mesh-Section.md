@@ -1,3 +1,5 @@
+<img width="1149" height="582" alt="image" src="https://github.com/user-attachments/assets/a509b7b4-1568-476c-9ee8-ed21a94654da" />
+
 Defines a Skeletal Mesh Mesh Section: Geometry + Material. A Material can be set using the input pin or directly in the Details panel. When using Material Parameter pins, this node acts as a [Material Modify](Node-Material-Modify) node.
 
 ## Properties
