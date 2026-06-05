@@ -22,5 +22,3 @@ This Metadata is stored inside the Customizable Object and can be accessed using
 
 ## Table Nodes
 Parameters generated through a Table Node can have metadata too. This can be done by adding a new variable to the Data Table Structure of type **Mutable Param UI Metadata**. Then, from the Table Node Properties tab, you can specify which column of the Data Table will be used as UI Metadata for each parameter value.
-
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/7cd6e40a-ba43-4d44-94fd-6f9cca9aaff3">
