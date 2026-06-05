@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/27ea3f04-75de-409b-aa2d-02fe33d1f830)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/00554cb9-5cd4-4cf1-87bf-c047175d449b" />
 
 Mutable also allows you to add metadata to its parameters and their values. With this metadata, you can easily create data-driven UIs. Some options you can specify are:
 
