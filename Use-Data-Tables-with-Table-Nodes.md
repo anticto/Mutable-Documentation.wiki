@@ -98,7 +98,7 @@ We could also use a float variable to control some float parameters of the mater
 ![image26](https://github.com/anticto/Mutable-Documentation/assets/69459179/b7969d4f-1456-4bf6-a9dd-aa727e248e92)
 
 > [!Note]
-> We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
+> We can convert a Mutable Texture to an Object Texture using the pin viewer or by right-clicking the Texture pin we want to change. This also works to convert an Object Texture back to a Mutable Texture.
 
 <img width="500" src="https://github.com/user-attachments/assets/3c8e1160-8936-42c9-80dc-9d0f62fc966c">
 <img width="500" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">

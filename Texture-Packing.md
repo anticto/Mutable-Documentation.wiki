@@ -21,7 +21,7 @@ Texture Packing settings are split across two places:
 The _UV Packaging Settings_ define the maximum number of blocks that a Texture or UV will have. This is an upper limit, so the resulting packing may have fewer blocks than specified here. If the resulting number of blocks does not fit this limit, some of them will be reduced.
 
 > [!WARNING]
-> Only Mutable Textures can be packed; Object (pass-through) ones cannot.
+> Only Mutable Textures can be packed; Object ones cannot.
 
 ### Skeletal Mesh Nodes
 Using the Layout Editor you can specify, per Mesh Section and UV Index, the blocks that will compose the resulting packing. 
@@ -45,10 +45,7 @@ In addition, you can specify per block settings:
 * **Block Mask:** Each block can have an optional mask that will be used when packing Textures.
 
 > [!WARNING]
-> Every vertex must belong to a block.
-
-> [!WARNING]
-> A face cannot cross block boundaries, or it would be stretched across the texture.
+> Every vertex must belong to a block and faces cannot cross block boundaries.
 
 > [!NOTE]
 > When using automatically generated LODs, in LODs greater than 0, vertices outside the block will be automatically corrected. A warning will be thrown when this happens. This warning can be suppressed with _Ignore Unassigned Vertices Warning_.
