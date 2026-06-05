@@ -1,3 +1,3 @@
-<img width="1156" height="580" alt="image" src="https://github.com/user-attachments/assets/c173ee2a-7f82-4770-bd02-3b458ab2d4b7" />
+<img width="1155" height="576" alt="image" src="https://github.com/user-attachments/assets/dd6e1fde-c5e8-417e-b8ea-c16bfc98dee4" />
 
 Decomposes a Skeletal Mesh Object into its individual Material Slots, exposing each as a **Material** output.
