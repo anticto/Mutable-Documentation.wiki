@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e572df2e-4cf9-4c1e-9e88-5139c00cb5c7)
+<img width="1156" height="583" alt="image" src="https://github.com/user-attachments/assets/9f1c6eef-e554-4686-bb27-40324432641d" />
 
 Expose a texture parameter from the Customizable Object. This allows to use any existing project textures without having to declare them at compile time. Also, it is possible to directly provide a texture from a buffer. Both features requires specific coding on the game side. See:
    
