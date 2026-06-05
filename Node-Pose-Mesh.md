@@ -1,4 +1,4 @@
-<img width="176" alt="image" src="https://github.com/user-attachments/assets/a44c0f4f-7845-46e0-9bba-b918a807eb86">
+<img width="1165" height="588" alt="image" src="https://github.com/user-attachments/assets/2aaef835-db30-4bad-9396-50a1d9ae5a78" />
 
 Changes the reference pose of a mesh. This node modifies the skeleton's reference pose and adjusts the vertices' positions accordingly. The pose will be baked onto the generated mesh.
 
