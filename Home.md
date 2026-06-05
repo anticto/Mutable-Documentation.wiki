@@ -16,7 +16,7 @@ In addition to this documentation, here is a list of official resources publishe
 
 ## Overview
 
-<img align="left" width="25%" height="25%" src="https://github.com/user-attachments/assets/46824e2d-1d54-4068-85b5-06e8636fb32d" />
+<img width="1280" height="320" alt="image" src="https://github.com/user-attachments/assets/45785d0c-9c23-468c-b71e-ccba3ca40d41" />
 
 #### [What's New](What's-New)
 Summary of the latest changes and additions in Mutable.
