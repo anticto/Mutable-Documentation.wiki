@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2fa37271-21e2-4f6b-bafb-a9db601cb9df" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7e7155bf-9f9c-40c9-8b16-3056f5eabbd5" />
 
 When an application uses complex Customizable Objects with many parameters, updating the instances may be a costly process that takes many milliseconds. In game, however, there are some usage scenarios that require these updates to be interactive (big delays are not acceptable). To solve this problem, Mutable has the concept of States.
 
