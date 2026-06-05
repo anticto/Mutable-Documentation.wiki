@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5ffc268b-de10-48c0-8d7d-45bcb7b0760b)
+<img width="1153" height="589" alt="image" src="https://github.com/user-attachments/assets/9390a2be-8a49-4028-a954-6c4bbda5185f" />
 
 Apply a [Mesh Morph Stack Definition](Node-Mesh-Morph-Stack-Definition) node to a mesh.
 
