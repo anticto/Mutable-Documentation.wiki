@@ -1,4 +1,4 @@
-> **TODO:** This page is a placeholder. Document the **Material Modify** node.
+<img width="1156" height="582" alt="image" src="https://github.com/user-attachments/assets/f9af3922-da91-44f9-811f-a98b7826bf49" />
 
 TODO
 
