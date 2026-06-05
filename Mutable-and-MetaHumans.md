@@ -14,7 +14,7 @@ Although MetaHuman assets imported into the UE Editor with Quixel bridge work ou
 
 * **Enable 16 bit bone weights:** Set _Enable 16bit Bone Weight_ to true, located in the Compile options.
 
-![image](https://github.com/user-attachments/assets/d5828396-288f-4764-8322-925e7d17381f)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb6296a1-6cbe-428d-8471-9b2d51083e42" />
 
 * **Discard LODs:** MetaHuman characters are expensive and many projects do not need or cannot afford a full character. You can leverage Mutable to skip unnecessary LODs.
 
