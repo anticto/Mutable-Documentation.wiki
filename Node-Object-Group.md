@@ -1,4 +1,4 @@
-<img width="154" alt="image" src="https://github.com/user-attachments/assets/465be31c-e474-45ac-aafc-ea8e5c244036">
+<img width="1156" height="581" alt="image" src="https://github.com/user-attachments/assets/cc865208-5184-4a38-8636-4f9b87960cfb" />
 
 When using this node in conjunction with [Child Object](Node-Child-Object) node, they act as a [Switch](Node-Switch) node. The **Group Type** defines how the different Child Object nodes can be activated:
 
