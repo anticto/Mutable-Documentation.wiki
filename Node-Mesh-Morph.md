@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/b59d7c4a-4b11-464e-a87a-5fc2f8558a35)
+<img width="1152" height="583" alt="image" src="https://github.com/user-attachments/assets/fe30766a-cd48-480a-b1a0-926529b411bd" />
 
 Change the weight of a mesh morph target. The morph weight is driven by the **Factor** input.
 
