@@ -1,11 +1,11 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/575b2b41-91ec-4ef9-9a81-d3ab7777a491)
+<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/575b2b41-91ec-4ef9-9a81-d3ab7777a491" />
 
 Smoothly and linearly interpolate between two Mutable textures according to a parameter mix factor. If more than 2 textures are input, they will be equally spread onto the [0..1] range and only the two consecutive ones closer to the input factor will be interpolated. The **Factor** input (0.0–1.0) controls the blend: which two consecutive targets are interpolated and in what proportion.
 
 
 ## Properties
 
-![image](https://github.com/user-attachments/assets/4653a9a1-85aa-44f4-a3d5-6fa40275c50d)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4653a9a1-85aa-44f4-a3d5-6fa40275c50d" />
 
 * **Num Tagets:** Number of textures between which the interpolation takes place.
 

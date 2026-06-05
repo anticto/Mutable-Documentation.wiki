@@ -1,4 +1,4 @@
-<img width="1156" height="583" alt="image" src="https://github.com/user-attachments/assets/9f1c6eef-e554-4686-bb27-40324432641d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9f1c6eef-e554-4686-bb27-40324432641d" />
 
 Expose a texture parameter from the Customizable Object. This allows to use any existing project textures without having to declare them at compile time. Also, it is possible to directly provide a texture from a buffer. Both features requires specific coding on the game side. See:
    
@@ -9,7 +9,7 @@ IMPORTANT: This feature has a higher performance cost than compile time textures
 
 ## Properties
 
-<img width="398" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add">
 
 * **Default Value:** Texture that is used while there's none explicitly set.
 
@@ -27,4 +27,4 @@ IMPORTANT: This feature has a higher performance cost than compile time textures
 
 In the editor, you can specify texture options values by using the Texture Parameter Declaration. Once declared you will see them in the usual Instance Parameters.
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/5b7cd856-8ed8-492a-aa7e-60d66d59315f)
+<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/5b7cd856-8ed8-492a-aa7e-60d66d59315f" />

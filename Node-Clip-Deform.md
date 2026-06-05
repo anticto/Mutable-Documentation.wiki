@@ -1,7 +1,7 @@
 > [!WARNING]
 > This node is experimental, so expect limitations, bugs, and future API breakage.
 
-<img width="151" alt="image" src="https://github.com/user-attachments/assets/3787845e-12eb-4562-8e1b-9951d07ea4db">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3787845e-12eb-4562-8e1b-9951d07ea4db">
 
   
 This modifier defines a deformation from a mesh to the clip shape where the clip shape dictates the amount of deformation to apply to the mesh 
@@ -13,7 +13,7 @@ Use this node when a more generic clip shape is needed than the ellipses provide
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b">
 
 * **Binding Method:** It allows to choose the mesh to shape bind method. Depending on the characteristics of the shapes and meshes different binding methods will work better, three are provided. 
 * **Closest Project:** Attaches to the closes clip shape face but uses the normals of this face to project the point on to the surface.

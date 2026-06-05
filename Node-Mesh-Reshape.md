@@ -1,4 +1,4 @@
-<img width="1156" height="585" alt="image" src="https://github.com/user-attachments/assets/6e7e1fbf-9cf5-48b7-87a5-478d30d485e0" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6e7e1fbf-9cf5-48b7-87a5-478d30d485e0" />
 
 The mesh reshape operation allows to drive mesh deformation using other meshes. Base
 shape and Target shape meshes define a deformation that will be transferred to
@@ -18,7 +18,7 @@ reconstructed from the re-targeted positions of these points.
 
 ## Options
 
-![image](https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5" />
 
 In the node properties panel a selection of what will affect can be specified. Vertices,
 skeleton bones and physics bodies.  In addition, a selection of which bones and

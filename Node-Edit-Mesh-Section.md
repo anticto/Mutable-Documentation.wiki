@@ -1,4 +1,4 @@
-<img width="214" alt="image" src="https://github.com/user-attachments/assets/19ff6f54-9be8-4799-970d-d0713e00ef0d">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/19ff6f54-9be8-4799-970d-d0713e00ef0d">
 
 Modify part of the textures connected to the material parameters of a Mesh Section.
 
@@ -6,7 +6,7 @@ Modify part of the textures connected to the material parameters of a Mesh Secti
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
-<img width="385" alt="image" src="https://github.com/user-attachments/assets/9db6726a-2039-42df-9d0f-bc38c0a4c9b9">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9db6726a-2039-42df-9d0f-bc38c0a4c9b9">
 
 * **Reference Material:** The reference material that determines the parameters that can be edited. One texture pin and one mask pin is exposed per texture parameter that the material has. It is usually the same material used by the Mesh Sections being edited.
 

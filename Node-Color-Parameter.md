@@ -1,10 +1,10 @@
-![image](https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2" />
 
 Expose a runtime modifiable color parameter from the Customizable Object.
 
 ## Properties
 
-![image](https://github.com/user-attachments/assets/90d59052-8054-4a30-bce2-832169caba4b)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/90d59052-8054-4a30-bce2-832169caba4b" />
 
 * **Default Value:** Visual representation of the currently defined default color. It's a color picker that allows choosing a color directly on the RGB wheel. Defaults to opaque white. This will be the default, used only when the parameter has yet to be modified.
 

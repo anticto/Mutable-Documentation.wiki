@@ -1,10 +1,10 @@
-<img width="161" alt="image" src="https://github.com/user-attachments/assets/185adb6b-771d-416f-bfc3-44a9216738d4">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/185adb6b-771d-416f-bfc3-44a9216738d4">
 
 Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter. This node is only activated when it is connected to an [Object Group](Node-Object-Group) node.
 
 ## Properties
 
-<img width="394" alt="image" src="https://github.com/user-attachments/assets/6ecaa055-e851-49aa-ab0d-fd7ad375f7b7">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6ecaa055-e851-49aa-ab0d-fd7ad375f7b7">
 
 * **Copy (button):** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -53,7 +53,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 * **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this group projector parameter.
 
-<img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
 
 * **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
 
@@ -72,4 +72,4 @@ These are the texture properties copied from the Reference Texture to the final 
 * LOD Bias
 * Texture Group
 
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/80fc55bc-aac6-4cba-82f1-cff74c42a2a2">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/80fc55bc-aac6-4cba-82f1-cff74c42a2a2">

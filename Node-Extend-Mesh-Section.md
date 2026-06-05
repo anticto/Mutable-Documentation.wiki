@@ -1,4 +1,4 @@
-<img width="175" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
 
 Extend an ancestor's material: add a new mesh section, and add its corresponding texture to the ancestor's material texture parameters.
 
@@ -6,7 +6,7 @@ Extend an ancestor's material: add a new mesh section, and add its corresponding
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/27f45dc2-8447-40af-b1c1-0e01a7b5cb04">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27f45dc2-8447-40af-b1c1-0e01a7b5cb04">
 
 * **Reference Material:** The reference material that determines the parameters that can be edited. One texture pin and one mask pin is exposed per texture parameter that the material has. It is usually the same material used by the Mesh Sections being edited.
 

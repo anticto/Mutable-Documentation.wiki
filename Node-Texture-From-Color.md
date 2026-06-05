@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9fd51682-c743-4d35-b22a-a28bb02118d6)
+<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9fd51682-c743-4d35-b22a-a28bb02118d6" />
 
 Creates a flat color Mutable texture from the color provided.
 

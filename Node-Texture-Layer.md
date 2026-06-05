@@ -1,11 +1,11 @@
-![image](https://github.com/user-attachments/assets/6687a29b-bf8c-499e-bcbe-fad26cb04184)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6687a29b-bf8c-499e-bcbe-fad26cb04184" />
 
 Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
 
 
 ## Properties
 
-![image](https://github.com/user-attachments/assets/2c08fce0-64d4-446a-afdb-0a1eeec5402f)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c08fce0-64d4-446a-afdb-0a1eeec5402f" />
 
 * **Layers (array):** Add one for each texture to blend to the base texture.
 
@@ -15,13 +15,13 @@ Combine multiple Mutable textures into a single texture, layer by layer using a 
 
 (NOTE)To apply an effect to a single channel, use the [Texture Break](Node-Texture-Break) and [Texture From Channels](Node-Texture-From-Channels) nodes as seen in the following example:
 
-![image](https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c" />
 
 The **Layer** pin can also take a **Color** input directly. If the input would come from a [Texture From Color](Node-Texture-From-Color) node, connecting the color directly instead improves performance:
 
-![image](https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896" />
 
-![image](https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71" />
 
 
 ## Blending Effects

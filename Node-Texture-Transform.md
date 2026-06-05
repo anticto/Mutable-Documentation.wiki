@@ -1,4 +1,4 @@
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/9e6066a5-8000-4703-9ac6-0d8c30ee81d8)
+<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/9e6066a5-8000-4703-9ac6-0d8c30ee81d8" />
 
 Allows the user to modify the Mutable texture's transform by changing its offset, scale and also rotation:
 
