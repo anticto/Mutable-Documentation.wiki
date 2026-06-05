@@ -1,3 +1,3 @@
-<img width="1158" height="581" alt="image" src="https://github.com/user-attachments/assets/35fc4143-f3b9-43e1-9a3b-db711fee82bb" />
+<img width="1151" height="592" alt="image" src="https://github.com/user-attachments/assets/c349b252-d048-4e29-9ebb-08df69bd6f33" />
 
 Decomposes a Skeletal Mesh into its material slots, exposing each as a **Material** output. Add an output with the **+** button and rename it to the material slot it represents.
