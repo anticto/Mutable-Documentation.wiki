@@ -100,7 +100,7 @@ The different ways Mutable can be used from C++.
 
 <img align="left" width="25%" height="25%" src="https://user-images.githubusercontent.com/57942474/232085916-08fa0bd6-a15c-40dc-9767-47bdefe3cdc3.png">
 
-#### [Using Mutable from Blueprint](Using-Mutable-from-Blueprint)
+#### [Using Mutable from Blueprints](Using-Mutable-from-Blueprints)
 The different ways Mutable can be used from Blueprint.
 
 

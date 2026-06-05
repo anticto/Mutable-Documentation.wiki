@@ -22,7 +22,7 @@
 
 [Integration](Home#integration)
 * [Using Mutable from C++](Using-Mutable-from-Code)
-* [Using Mutable from Blueprint](Using-Mutable-from-Blueprint)
+* [Using Mutable from Blueprints](Using-Mutable-from-Blueprints)
 
 [Performance](Home#performance)
 * [Resource Usage](Resource-Usage)

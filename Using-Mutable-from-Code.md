@@ -1,4 +1,4 @@
-## Creating an Instance of a Customizable Object
+## Creating a Customizable Object Instance
 
 As seen in [Basic Concepts](Basic-Concepts), a Customizable Object Instance references a Customizable Object plus a set of parameter values:
 
@@ -68,7 +68,7 @@ Instance->UpdateSkeletalMeshAsync();
 > Calling _UpdateSkeletalMeshAsync_ on the Customizable Object Instance or the Customizable Object Instance Usage is equivalent. All Components linked to the Instance will be updated.
 
 
-## Instance Updated Delegate
+## Updated Delegate
 Since the Updates are asynchronous, Mutable provides two ways to know when an update has finished.
 
 By calling specialized Update with a delegate:
