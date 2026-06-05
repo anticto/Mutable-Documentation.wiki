@@ -28,7 +28,7 @@ To create an instance asset from a Customizable Object, you can right-click the 
 
 To create a new Actor, simply drag and drop the Customizable Object Instance into the world.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ade7d9b5-bbd2-4972-bc6c-eba0ff45bd88" />
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/af4df69a-abd7-4c3e-8d97-62e451c6be4d">
 
 # Customizable Object Editor
 
@@ -47,9 +47,7 @@ The editor contains its own tool bar with the following elements:
 * **Texture Memory Analyzer**: Opens a tool panel that will show the generated textures and their details.
 * **Performance Analyzer**: Opens a tool that lets you benchmark the current Customizable Object by generating many random Instances while monitoring their performance.
 
-
-<img width="1548" alt="image" src="https://github.com/user-attachments/assets/d0cc2239-6f76-4a48-b98f-54d5309dbb93">
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ade7d9b5-bbd2-4972-bc6c-eba0ff45bd88" />
 
 ## Splitting the Graph
 Mutable allows you to split the graph into multiple assets. You can split it by using:
