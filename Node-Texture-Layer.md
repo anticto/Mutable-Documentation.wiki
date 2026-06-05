@@ -13,7 +13,7 @@ Combine multiple Mutable textures into a single texture, layer by layer using a 
 
 (WARNING)If the blend mode is "Modulate" and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
 
-(NOTE)To apply an effect to a single channel, use the [Texture To Channels](Node-Texture-To-Channels) and [Texture From Channels](Node-Texture-From-Channels) nodes as seen in the following example:
+(NOTE)To apply an effect to a single channel, use the [Texture Break](Node-Texture-Break) and [Texture From Channels](Node-Texture-From-Channels) nodes as seen in the following example:
 
 ![image](https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c)
 

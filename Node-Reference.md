@@ -58,7 +58,7 @@
 - [Texture](Node-Texture)
 - [Texture Binarise](Node-Texture-Binarise)
 - [Texture Parameter](Node-Texture-Parameter)
-- [Texture Break](Node-Texture-To-Channels)
+- [Texture Break](Node-Texture-Break)
 - [Texture Make](Node-Texture-From-Channels)
 - [Texture From Color](Node-Texture-From-Color)
 - [Texture From Float Channels](Node-Texture-From-Float-Channels)
