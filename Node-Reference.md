@@ -44,7 +44,6 @@
 - [Mesh Clip With Mesh](Node-Mesh-Clip-With-Mesh)
 - [Mesh Remove](Node-Mesh-Remove)
 - [Mesh Transform In Bone Hierarchy](Node-Mesh-Transform-In-Bone-Hierarchy)
-- [Mesh Transform In Mesh](Node-Mesh-Transform-In-Mesh)
 
 #### Mesh Section
 - [Mesh Section](Node-Mesh-Section)
