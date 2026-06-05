@@ -1,6 +1,4 @@
-<p align="left">
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1">
-</p align="left">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/86a5298c-5d09-4a64-93c9-071a7d44a9b3" />
 
 Automatically exposes a new option parameter where each option is a row of a Data Table. All pins act as a [Switch](Node-Switch) node controlled by an automatically generated [Enum Parameter](Node-Enum-Parameter).
 
