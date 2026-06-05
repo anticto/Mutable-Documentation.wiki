@@ -1,4 +1,4 @@
-<img width="94" alt="image" src="https://github.com/user-attachments/assets/1dc24606-8e09-4d47-a80b-ca617d8756f0">
+<img width="1162" height="585" alt="image" src="https://github.com/user-attachments/assets/84d4c4aa-c391-4008-9a3a-126b75434e2f" />
 
 Root of a graph. When attached to an external Customizable Object, this node is no longer a root and acts like a [Child Object](Node-Child-Object). 
 
