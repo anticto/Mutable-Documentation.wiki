@@ -28,7 +28,7 @@ To create an instance asset from a Customizable Object, you can right-click the 
 
 To create a new Actor, simply drag and drop the Customizable Object Instance into the world.
 
-<img width="575" alt="image" src="https://github.com/user-attachments/assets/af4df69a-abd7-4c3e-8d97-62e451c6be4d">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ade7d9b5-bbd2-4972-bc6c-eba0ff45bd88" />
 
 # Customizable Object Editor
 
