@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ba3a958a-4060-4b3b-87f3-35a509895335" />
+<img width="100%" src="https://github.com/user-attachments/assets/84dcbd8b-77b3-487a-b10e-74e32587663d" />
 
 Instantiates a Macro from a Macro Library asset, letting you reuse the same sub-graph in multiple places.
 
