@@ -1,3 +1,3 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b84ce4ee-e495-4de8-9a46-93bccbb2e819" />
+<img width="100% alt="image" src="https://github.com/user-attachments/assets/a32cbde7-3bde-4c8f-b38c-6862b2023c15" />
 
 Overrides the material used in a given slot of the provided Skeletal Mesh.
