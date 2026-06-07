@@ -1,8 +1,7 @@
 > [!WARNING]
 > This node is experimental, so expect limitations, bugs, and future API breakage.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3787845e-12eb-4562-8e1b-9951d07ea4db">
-
+<img width="962" height="481" alt="image" src="https://github.com/user-attachments/assets/8816f57c-c908-481e-bbed-31926bf95344" />
   
 This modifier defines a deformation from a mesh to the clip shape where the clip shape dictates the amount of deformation to apply to the mesh 
 vertices and what is clipped. Vertices in the affected meshes are attached to the clip shape surface using the selected bind method. Then the Uv Y coordinate value of the Clip Shape at the point of attachment (interpolated) is used to vary the amount of deformation. Form 0, where the vertices will remind untouched, to 1 where the vertices will move to the attachment point position, interpolating linearly for values in-between. Additionally, all triangles from the affected mesh attached to a part of the Clip Shape surface where the deform value is 1, touching the Clip Shape, will be clipped.
