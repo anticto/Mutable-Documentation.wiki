@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/19ff6f54-9be8-4799-970d-d0713e00ef0d">
+<img width="962" height="485" alt="image" src="https://github.com/user-attachments/assets/7c82f2ad-8241-4270-9634-2343842906f8" />
 
 Modify part of the textures connected to the material parameters of a Mesh Section.
 
