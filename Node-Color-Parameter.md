@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2" />
+<img width="966" height="486" alt="image" src="https://github.com/user-attachments/assets/5c4f246f-adca-463f-9ba3-079fd871dcea" />
 
 Expose a runtime modifiable color parameter from the Customizable Object.
 
