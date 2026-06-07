@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d2b9f0de-1454-47f6-9c99-8da23e084b94">
+<img width="967" height="488" alt="image" src="https://github.com/user-attachments/assets/c7703ed4-0a84-47fb-9621-3f84f7398c7d" />
 
 This modifier defines a cutting plane on a skeleton bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
 
