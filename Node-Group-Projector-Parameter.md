@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/185adb6b-771d-416f-bfc3-44a9216738d4">
+<img width="967" height="489" alt="image" src="https://github.com/user-attachments/assets/657f2a31-a20e-4a97-9453-6ea614f5eaa5" />
 
 Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter. This node is only activated when it is connected to an [Object Group](Node-Object-Group) node.
 
