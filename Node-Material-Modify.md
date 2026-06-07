@@ -2,7 +2,7 @@
 
 Allows changing the Parameters of a Material.
 
-## Properties
+Settings taken from the Reference Texture:
 
 * Compression
 	* Compression Setttings
