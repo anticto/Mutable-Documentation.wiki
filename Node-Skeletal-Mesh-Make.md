@@ -2,3 +2,4 @@
 
 Builds a Mutable Skeletal Mesh from Mesh Sections. Each input pin represents a LOD and takes that LOD's Mesh Sections; use the **+** button to add more LOD inputs. The assembled Skeletal Mesh is provided on the output.
 
+Connected LODs will be automatically propagated to lower resolution LODs pins.
