@@ -1,3 +1,3 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/08677503-d5a3-4760-98f6-d633c2093463" />
 
-Reshapes a Skeletal Mesh using a Base Shape and a Target Shape: the deformation from **Base Shape** to **Target Shape** is transferred to the **Base Skeletal Mesh**.
+Transfers the deformation from Base Shape to Target Shape into the Base Skeletal Mesh. It can reshape vertices, Pose and/or Physics.
