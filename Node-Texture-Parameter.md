@@ -1,11 +1,6 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/9f1c6eef-e554-4686-bb27-40324432641d" />
 
-Expose a texture parameter from the Customizable Object. This allows to use any existing project textures without having to declare them at compile time. Also, it is possible to directly provide a texture from a buffer. Both features requires specific coding on the game side. See:
-   
-    UCustomizableSystemImageProvider
-
-IMPORTANT: This feature has a higher performance cost than compile time textures. 
-
+Expose a Texture parameter from the Customizable Object. The Default Value is always loaded.
 
 ## Properties
 
