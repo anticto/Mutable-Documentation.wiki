@@ -1,4 +1,4 @@
-<img width="962" height="485" alt="image" src="https://github.com/user-attachments/assets/5943a227-04b2-4b9a-8ba2-f72aeeff2675" />
+<img width="964" height="489" alt="image" src="https://github.com/user-attachments/assets/ce73b4e6-4e8a-49da-8d52-8147d8027877" />
 
 Bake one morph on a mesh section with a given weight. The morph weight is controlled by the **Factor** input; when it is not connected, a default weight of 1 is used.
 
