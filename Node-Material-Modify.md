@@ -1,6 +1,6 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f9af3922-da91-44f9-811f-a98b7826bf49" />
 
-Allows changing the Parameters of a Material.
+Allows changing the Parameters of a Material. Right clicking a Parameter give you more options.
 
 Settings taken from the Reference Texture:
 * Compression
