@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/edcfbe68-0d14-4d99-baf2-907b5a5f84af" />
+<img width="961" height="485" alt="image" src="https://github.com/user-attachments/assets/8aa5b66a-d163-4a5c-b49d-3ff450765713" />
 
 Perform an arithmetic operation between two floats.
 
