@@ -1,6 +1,6 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/08677503-d5a3-4760-98f6-d633c2093463" />
 
-Transfer the deformation from Base Shape to Target Shape into the Base Skeletal Mesh. It can reshape vertices, Pose and/or Physics.
+Transfers the deformation from Base Shape to Target Shape into the Base Skeletal Mesh. It can reshape vertices, Pose and/or Physics.
 
 Vertices in the Base Mesh are bind to faces in the Base Shape by proximity then using the binding information the Base mesh vertices are re-targeted to the Target Shape correspondent faces.
 
