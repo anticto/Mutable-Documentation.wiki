@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/e3ebca55-39d1-4147-9e07-25147bf55527" />
+<img width="962" height="486" alt="image" src="https://github.com/user-attachments/assets/479ab39d-0203-4ba1-b453-88dab59e0f4d" />
 
 Creates a new texture based on the Mutable texture provided on pin "Base" and the gradient texture provided on the input pin "Map". The result of the operation of this node is a texture based on the "base" texture but where each of the pixels have seen their color value updated based on the X position that the value of the pixel maps onto the "Map" gradient texture.
 
