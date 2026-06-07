@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/510e5ff8-0ef5-45e9-8a11-0d93a7a441d1" />
+<img width="965" height="484" alt="image" src="https://github.com/user-attachments/assets/e551832a-ede9-435a-8ae3-838dd5a38ded" />
 
 Define a constant floating point value that cannot be changed at runtime.
 
