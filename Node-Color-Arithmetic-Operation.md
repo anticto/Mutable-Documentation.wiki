@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/5255d655-e2a3-4304-883d-d89a37c34ee1" />
+<img width="963" height="487" alt="image" src="https://github.com/user-attachments/assets/4c7a0b48-8e2d-46b0-8fd8-657ced094541" />
 
 Perform an arithmetic operation between two colors on a per-component basis.
 
