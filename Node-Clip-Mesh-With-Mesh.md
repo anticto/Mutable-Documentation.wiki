@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/76553f7c-2f39-4e92-b715-998543afc98f">
+<img width="965" height="487" alt="image" src="https://github.com/user-attachments/assets/6378ae0e-b234-415c-998b-b6d518ff5055" />
 
 Removes the part of a mesh section that is completely enclosed in a mesh volume. It only removes the faces that fall completely inside the cutting volume, along with the vertices and edges that define only faces that are deleted. The cutting volume is supplied as a Skeletal or Static mesh through the **Clip Mesh** input.
 
