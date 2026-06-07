@@ -1,6 +1,6 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/9f1c6eef-e554-4686-bb27-40324432641d" />
 
-Expose a Texture parameter from the Customizable Object. The Default Value is always loaded.
+Expose a Texture Parameter from the Customizable Object. The Default Value is always loaded.
 
 ## Properties
 
