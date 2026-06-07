@@ -4,6 +4,9 @@ This node represents a Skeletal Mesh Component. When updating a Customizable Obj
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a" />
 
+> [!NODE]
+> Right click on a pin to change its type.
+
 ## Properties
 
 * **Reference Skeletal Mesh:** Can be used as a placeholder when the actor has not yet been customized. See _Skip Set Reference Skeletal Mesh_ in UCustomizableSkeletalComponent or UCustomizableObjectInstanceUsage.
