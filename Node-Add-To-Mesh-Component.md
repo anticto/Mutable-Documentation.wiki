@@ -1,5 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c56b9bed-5eb4-43f9-a78a-ab9a41274ea1">
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fd071aec-a946-4ea5-94f1-0a683b90550f">
+<img width="964" height="487" alt="image" src="https://github.com/user-attachments/assets/4dd5a802-ed59-476b-b1c2-171867922fa8" />
 
 Adds additional Mesh Sections to an already existing Mesh Component node. Connect Mesh Sections to the **LOD _n_** inputs to add them to that LOD, and connect the **Component** output to activate the node — optionally conditionally, through Switch, Variation, and Group nodes.
 
