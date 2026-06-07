@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2bc3740b-2ec5-40fb-9b46-081226dcb46c">
+<img width="965" height="491" alt="image" src="https://github.com/user-attachments/assets/7f2d162d-7edb-4231-9452-b61d8e3607c4" />
 
 Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [texture project node](Node-Texture-Project) that is connected to the projector constant.
 
