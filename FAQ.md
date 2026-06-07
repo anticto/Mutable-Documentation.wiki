@@ -69,7 +69,7 @@ Yes!
 
 ## Can I change the height of a Skeletal Mesh using morphs?
 
-One of the limitations one can find when using morphs with Skeletal Meshes is that skinning may break. Since bones are not affected by morphs, after the morph is applied, vertices in the mesh could end up in a position where the bones aren't correct and cause unwanted deformations. Changing the height of a character using morph targets is a case where this limitation will probably be encountered, so its use is discouraged. A better option would be to use the [Skeletal Mesh Reshape Node](Node-Skeletal-Mesh-Reshape), or [Bone Transforms](https://dev.epicgames.com/documentation/unreal-engine/animation-blueprint-transform-bone-in-unreal-engine?application_version=5.6) after Mutable generates the assets.
+One of the limitations one can find when using morphs with Skeletal Meshes is that skinning may break. Since bones are not affected by morphs, after the morph is applied, vertices in the mesh could end up in a position where the bones aren't correct and cause unwanted deformations. Changing the height of a character using morph targets is a case where this limitation will probably be encountered, so its use is discouraged. A better option would be to use the [Skeletal Mesh Reshape Node](Skeletal-Mesh-Reshape), or [Bone Transforms](https://dev.epicgames.com/documentation/unreal-engine/animation-blueprint-transform-bone-in-unreal-engine?application_version=5.6) after Mutable generates the assets.
 
 ## How does Mutable handle content updates and binary differences?
 

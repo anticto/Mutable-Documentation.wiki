@@ -4,17 +4,17 @@ Mutable can also do Texture Packing. When set to do so, Mutable modifies not onl
 
 * **Reorder Blocks:** Blocks will be packed to optimize Texture space.
 
-* **Remove Blocks:** Clipping all vertices of a block removes it. Also blocks can be directly removed with the [Remove Mesh Blocks](Node-Remove-Mesh-Blocks) node.
+* **Remove Blocks:** Clipping all vertices of a block removes it. Also blocks can be directly removed with the [Remove Mesh Blocks](Remove-Mesh-Blocks) node.
 
-* **Add Blocks:** Using the [Extend Mesh Section](Node-Extend-Mesh-Section) node, you can extend both the geometry and the Texture. Textures are extended by adding blocks to the existing packing. See the [Extend Mesh Section](Node-Extend-Mesh-Section) node for more details.
+* **Add Blocks:** Using the [Extend Mesh Section](Extend-Mesh-Section) node, you can extend both the geometry and the Texture. Textures are extended by adding blocks to the existing packing. See the [Extend Mesh Section](Extend-Mesh-Section) node for more details.
 
 > [!WARNING]
 > Texture Packing is costly. Only use it when necessary (to reduce draw calls, reduce Texture size, etc.).
 
 ## Settings
 Texture Packing settings are split across two places:
-* In Material's Texture Parameter ([Material Modify](Node-Material-Modify) and [Mesh Section](Node-Mesh-Section) nodes).
-* Skeletal Mesh nodes ([Skeletal Mesh](Node-Skeletal-Mesh), [Skeletal Mesh Parameter](Node-Skeletal-Mesh-Parameter) and [Table](Node-Table) nodes).
+* In Material's Texture Parameter ([Material Modify](Material-Modify) and [Mesh Section](Mesh-Section) nodes).
+* Skeletal Mesh nodes ([Skeletal Mesh](Skeletal-Mesh), [Skeletal Mesh Parameter](Skeletal-Mesh-Parameter) and [Table](Table) nodes).
 
 
 ### Texture Parameter

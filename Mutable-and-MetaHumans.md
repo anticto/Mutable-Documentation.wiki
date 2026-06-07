@@ -20,7 +20,7 @@ Although MetaHuman assets imported into the UE Editor with Quixel bridge work ou
 
 # Using the Correct Animation BP
 
-The generated face Skeletal Mesh should be set up to use the MetaHuman-provided post-process animation BP in order to have the correct face animation. If you set the _Face_Archetype_ Skeletal Mesh as the [Skeletal Mesh Component](Node-Skeletal-Mesh-Component)'s Reference Mesh it will copy the Animation BP automatically.
+The generated face Skeletal Mesh should be set up to use the MetaHuman-provided post-process animation BP in order to have the correct face animation. If you set the _Face_Archetype_ Skeletal Mesh as the [Skeletal Mesh Component](Skeletal-Mesh-Component)'s Reference Mesh it will copy the Animation BP automatically.
 
 # Passing the Facial Morphs to the GPU
 

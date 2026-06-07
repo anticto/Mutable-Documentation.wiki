@@ -15,10 +15,10 @@ You can create Customizable Objects from the Content Browser **Add New** menu:
 ### Parameters
 A Customizable Object will define several parameters. The parameters are what the game or application (so probably the player) will be able to modify at runtime. There are several types of parameters, some examples of those are:
 
-* **Enumeration parameters:** they represent an option in a predefined set of options. These may be created by an [Enum Parameter](Node-Enum-Parameter), or by an [Object Group](Node-Object-Group) and their [Child Objects](Node-Child-Object).
-* **Float parameters:** numeric parameters with decimals. These are usually created explicitly by a [Float Parameter](Node-Float-Parameter), and used for continuous effects like texture transitions or mesh morphs.
-* **Color parameters:** they represent a color with alpha channel, in essence a vector of four numeric decimals, ranging between 0.0 and 1.0. These are created by the [Color Parameter](Node-Color-Parameter).
-* **Projector parameters:** they represent a projector with a position that will be modified at runtime. They are created with the [Projector Parameter](Node-Projector-Parameter).
+* **Enumeration parameters:** they represent an option in a predefined set of options. These may be created by an [Enum Parameter](Enum-Parameter), or by an [Object Group](Object-Group) and their [Child Objects](Child-Object).
+* **Float parameters:** numeric parameters with decimals. These are usually created explicitly by a [Float Parameter](Float-Parameter), and used for continuous effects like texture transitions or mesh morphs.
+* **Color parameters:** they represent a color with alpha channel, in essence a vector of four numeric decimals, ranging between 0.0 and 1.0. These are created by the [Color Parameter](Color-Parameter).
+* **Projector parameters:** they represent a projector with a position that will be modified at runtime. They are created with the [Projector Parameter](Projector-Parameter).
 * ...
 
 ## Customizable Object Instance
@@ -51,9 +51,9 @@ The editor contains its own tool bar with the following elements:
 
 ## Splitting the Graph
 Mutable allows you to split the graph into multiple assets. You can split it by using:
-* **Customizable Object Macro Library:** Similar to Blueprint Macros, it allows you to reuse a sub-graph in multiple places. See [Macro Instance Node](Node-Macro-Instance).
-* **Import/Export:** There are special diagram nodes to [export](Node-Export-Pin) and [import](Node-Import-Pin) connections from one Customizable Object to another.
-* **Child Object:** A [Child Object](Node-Child-Object) can be connected to an [Object Group](Node-Object-Group) directly, but also in between Customizable Objects (only when it is the root node of the graph). When a Customizable Object is connected to another Customizable Object, this is called a Child Customizable Object.
+* **Customizable Object Macro Library:** Similar to Blueprint Macros, it allows you to reuse a sub-graph in multiple places. See [Macro Instance Node](Macro-Instance).
+* **Import/Export:** There are special diagram nodes to [export](Export-Pin) and [import](Import-Pin) connections from one Customizable Object to another.
+* **Child Object:** A [Child Object](Child-Object) can be connected to an [Object Group](Object-Group) directly, but also in between Customizable Objects (only when it is the root node of the graph). When a Customizable Object is connected to another Customizable Object, this is called a Child Customizable Object.
 
 
 ## Mutable vs Object
@@ -61,4 +61,4 @@ Although Mutable is usually used to generate new resources, it also have the opt
 
 
 ## Reference Assets
-Different nodes have a property called **Reference Asset** (e.g., Reference Texture, Reference Skeletal Mesh). This asset is used at compile time to define which properties the generated assets should have. For example, for the *Reference Texture* in the [Material Modify Node](Node-Material-Modify) it defines the format and sizes the final Texture should have. See each node for specific details.
+Different nodes have a property called **Reference Asset** (e.g., Reference Texture, Reference Skeletal Mesh). This asset is used at compile time to define which properties the generated assets should have. For example, for the *Reference Texture* in the [Material Modify Node](Material-Modify) it defines the format and sizes the final Texture should have. See each node for specific details.

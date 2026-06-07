@@ -60,7 +60,7 @@
 - [Texture Project](Node-Texture-Project-(v5.5))
 - [Texture Color Map](Node-Texture-Color-Map-(v5.5))
 - [Texture Transform](Node-Texture-Transform-(v5.5))
-- [Pass-Through Texture](Node-Pass‐Through-Texture-(v5.5))
+- [Pass-Through Texture](Pass‐Through-Texture-(v5.5))
 
 #### Projectors
 - [Projector Constant](Node-Projector-Constant-(v5.5))

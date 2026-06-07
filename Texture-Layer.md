@@ -13,11 +13,11 @@ Combine multiple Mutable textures into a single texture, layer by layer using a 
 
 (WARNING)If the blend mode is "Modulate" and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
 
-(NOTE)To apply an effect to a single channel, use the [Texture Break](Node-Texture-Break) and [Texture From Channels](Node-Texture-From-Channels) nodes as seen in the following example:
+(NOTE)To apply an effect to a single channel, use the [Texture Break](Texture-Break) and [Texture From Channels](Texture-From-Channels) nodes as seen in the following example:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c" />
 
-The **Layer** pin can also take a **Color** input directly. If the input would come from a [Texture From Color](Node-Texture-From-Color) node, connecting the color directly instead improves performance:
+The **Layer** pin can also take a **Color** input directly. If the input would come from a [Texture From Color](Texture-From-Color) node, connecting the color directly instead improves performance:
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896" />
 

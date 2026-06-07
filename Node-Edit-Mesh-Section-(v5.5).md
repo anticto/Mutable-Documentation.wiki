@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Node-Edit-Mesh-Section).
+> This page is for Mutable **v5.5**. A newer version is available — see [the v5.8 version of this page](Edit-Mesh-Section).
 
 ---
 

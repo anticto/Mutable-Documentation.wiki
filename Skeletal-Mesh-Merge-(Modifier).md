@@ -11,5 +11,5 @@ Adds additional Mesh Sections to an already existing Mesh Component node. Connec
 * **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.
 * **Auto LOD Strategy:**
     * **Only manually created LODs:** Only LOD with connections will appear in the generated Skeletal Mesh.
-    * **Automatic from mesh:** See [Automatic from mesh](Node-Mesh-Componen##automatic-from-mesh) section.
+    * **Automatic from mesh:** See [Automatic from mesh](Mesh-Componen##automatic-from-mesh) section.
     * **Inherit from parent component:** Use parent Mesh Component node strategy.

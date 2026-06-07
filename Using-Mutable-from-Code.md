@@ -15,7 +15,7 @@ if (Object)
 ```
 
 ## Connecting an Instance with an existing Actor
-The best way to link an Instance to an existing Actor is to use the _Customizable Object Instance Usage_. It lets you link an existing Actor's Skeletal Mesh Components to a [Skeletal Mesh Component](Node-Skeletal-Mesh-Component) node.
+The best way to link an Instance to an existing Actor is to use the _Customizable Object Instance Usage_. It lets you link an existing Actor's Skeletal Mesh Components to a [Skeletal Mesh Component](Skeletal-Mesh-Component) node.
 
 
 ```c++

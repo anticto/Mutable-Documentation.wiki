@@ -1,119 +1,119 @@
 
 #### Generic
-- [Switch](Node-Switch)
-- [Variation](Node-Variation)
-- [Export Pin](Node-Export-Pin)
-- [Import Pin](Node-Import-Pin)
+- [Switch](Switch)
+- [Variation](Variation)
+- [Export Pin](Export-Pin)
+- [Import Pin](Import-Pin)
 
 #### Other
-- [Macro Instance](Node-Macro-Instance)
-- [Table](Node-Table)
+- [Macro Instance](Macro-Instance)
+- [Table](Table)
 
 #### Object
-- [Base Object](Node-Base-Object)
-- [Child Object](Node-Child-Object)
-- [Object Group](Node-Object-Group)
+- [Base Object](Base-Object)
+- [Child Object](Child-Object)
+- [Object Group](Object-Group)
 
 #### Component
-- [Skeletal Mesh Component](Node-Skeletal-Mesh-Component)
+- [Skeletal Mesh Component](Skeletal-Mesh-Component)
 
 #### Skeletal Mesh Object
-- [Skeletal Mesh Object Make](Node-Skeletal-Mesh-Object-Make)
-- [Skeletal Mesh Object Break](Node-Skeletal-Mesh-Object-Break)
+- [Skeletal Mesh Object Make](Skeletal-Mesh-Object-Make)
+- [Skeletal Mesh Object Break](Skeletal-Mesh-Object-Break)
 
 #### Skeletal Mesh
-- [Skeletal Mesh](Node-Skeletal-Mesh)
-- [Skeletal Mesh Make](Node-Skeletal-Mesh-Make)
-- [Skeletal Mesh Break](Node-Skeletal-Mesh-Break)
-- [Skeletal Mesh Merge](Node-Skeletal-Mesh-Merge)
-- [Skeletal Mesh Modify](Node-Skeletal-Mesh-Modify)
-- [Skeletal Mesh Morph](Node-Skeletal-Mesh-Morph)
-- [Skeletal Mesh Reshape](Node-Skeletal-Mesh-Reshape)
-- [Skeletal Mesh Transform In Bone Hierarchy](Node-Skeletal-Mesh-Transform-In-Bone-Hierarchy)
-- [Skeletal Mesh Clip With Skeletal Mesh](Node-Skeletal-Mesh-Clip-With-Skeletal-Mesh)
-- [Skeletal Mesh Parameter](Node-Skeletal-Mesh-Parameter)
+- [Skeletal Mesh](Skeletal-Mesh)
+- [Skeletal Mesh Make](Skeletal-Mesh-Make)
+- [Skeletal Mesh Break](Skeletal-Mesh-Break)
+- [Skeletal Mesh Merge](Skeletal-Mesh-Merge)
+- [Skeletal Mesh Modify](Skeletal-Mesh-Modify)
+- [Skeletal Mesh Morph](Skeletal-Mesh-Morph)
+- [Skeletal Mesh Reshape](Skeletal-Mesh-Reshape)
+- [Skeletal Mesh Transform In Bone Hierarchy](Skeletal-Mesh-Transform-In-Bone-Hierarchy)
+- [Skeletal Mesh Clip With Skeletal Mesh](Skeletal-Mesh-Clip-With-Skeletal-Mesh)
+- [Skeletal Mesh Parameter](Skeletal-Mesh-Parameter)
 
 #### Static Mesh
-- [Static Mesh](Node-Static-Mesh)
+- [Static Mesh](Static-Mesh)
 
 #### Mesh
-- [Mesh Morph](Node-Mesh-Morph)
-- [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application)
-- [Mesh Reshape](Node-Mesh-Reshape)
-- [Mesh Pose](Node-Pose-Mesh)
-- [Mesh Clip With Mesh](Node-Mesh-Clip-With-Mesh)
-- [Mesh Remove](Node-Mesh-Remove)
-- [Mesh Transform In Bone Hierarchy](Node-Mesh-Transform-In-Bone-Hierarchy)
+- [Mesh Morph](Mesh-Morph)
+- [Mesh Morph Stack Application](Mesh-Morph-Stack-Application)
+- [Mesh Reshape](Mesh-Reshape)
+- [Mesh Pose](Pose-Mesh)
+- [Mesh Clip With Mesh](Mesh-Clip-With-Mesh)
+- [Mesh Remove](Mesh-Remove)
+- [Mesh Transform In Bone Hierarchy](Mesh-Transform-In-Bone-Hierarchy)
 
 #### Mesh Section
-- [Mesh Section](Node-Mesh-Section)
+- [Mesh Section](Mesh-Section)
 
 #### Material
-- [Material](Node-Material)
-- [Material Break](Node-Material-Break)
-- [Material Modify](Node-Material-Modify)
-- [Material Parameter](Node-Material-Parameter)
+- [Material](Material)
+- [Material Break](Material-Break)
+- [Material Modify](Material-Modify)
+- [Material Parameter](Material-Parameter)
 
 #### Texture
-- [Texture](Node-Texture)
-- [Texture Binarise](Node-Texture-Binarise)
-- [Texture Parameter](Node-Texture-Parameter)
-- [Texture Break](Node-Texture-Break)
-- [Texture Make](Node-Texture-From-Channels)
-- [Texture From Color](Node-Texture-From-Color)
-- [Texture From Float Channels](Node-Texture-From-Float-Channels)
-- [Texture Interpolate](Node-Texture-Interpolate)
-- [Texture Invert](Node-Texture-Invert)
-- [Texture Layer](Node-Texture-Layer)
-- [Texture Project](Node-Texture-Project)
-- [Texture Color Map](Node-Texture-Color-Map)
-- [Texture Transform](Node-Texture-Transform)
-- [Texture Saturate](Node-Texture-Saturate)
+- [Texture](Texture)
+- [Texture Binarise](Texture-Binarise)
+- [Texture Parameter](Texture-Parameter)
+- [Texture Break](Texture-Break)
+- [Texture Make](Texture-From-Channels)
+- [Texture From Color](Texture-From-Color)
+- [Texture From Float Channels](Texture-From-Float-Channels)
+- [Texture Interpolate](Texture-Interpolate)
+- [Texture Invert](Texture-Invert)
+- [Texture Layer](Texture-Layer)
+- [Texture Project](Texture-Project)
+- [Texture Color Map](Texture-Color-Map)
+- [Texture Transform](Texture-Transform)
+- [Texture Saturate](Texture-Saturate)
 
 #### Color
-- [Color](Node-Color)
-- [Color Parameter](Node-Color-Parameter)
-- [Color Arithmetic Operation](Node-Color-Arithmetic-Operation)
-- [Color From Floats](Node-Color-From-Floats)
-- [Color Linear To sRGB](Node-Color-Linear-To-sRGB)
-- [Color Sample Texture](Node-Color-Sample-Texture)
+- [Color](Color)
+- [Color Parameter](Color-Parameter)
+- [Color Arithmetic Operation](Color-Arithmetic-Operation)
+- [Color From Floats](Color-From-Floats)
+- [Color Linear To sRGB](Color-Linear-To-sRGB)
+- [Color Sample Texture](Color-Sample-Texture)
 
 #### Float
-- [Float](Node-Float)
-- [Float Parameter](Node-Float-Parameter)
-- [Float Sample Curve](Node-Curve)
-- [Float Arithmetic Operation](Node-Float-Arithmetic-Operation)
+- [Float](Float)
+- [Float Parameter](Float-Parameter)
+- [Float Sample Curve](Curve)
+- [Float Arithmetic Operation](Float-Arithmetic-Operation)
 
 #### Projector
-- [Projector](Node-Projector)
-- [Projector Parameter](Node-Projector-Parameter)
-- [Group Projector Parameter](Node-Group-Projector-Parameter)
+- [Projector](Projector)
+- [Projector Parameter](Projector-Parameter)
+- [Group Projector Parameter](Group-Projector-Parameter)
 
 #### Transform
-- [Transform](Node-Transform)
-- [Transform Parameter](Node-Transform-Parameter)
+- [Transform](Transform)
+- [Transform Parameter](Transform-Parameter)
 
 #### Morph Stack
-- [Morph Stack Definition](Node-Mesh-Morph-Stack-Definition)
+- [Morph Stack Definition](Mesh-Morph-Stack-Definition)
 
 #### Enum
-- [Enum Parameter](Node-Enum-Parameter)
+- [Enum Parameter](Enum-Parameter)
 
 #### String
-- [Static String](Node-Static-String)
+- [Static String](Static-String)
 
 #### [Modifiers](Modifiers)
-- [Edit Mesh Section](Node-Edit-Mesh-Section)
-- [Extend Mesh Section](Node-Extend-Mesh-Section)
-- [Morph Mesh Section](Node-Morph-Mesh-Section)
-- [Remove Mesh](Node-Remove-Mesh)
-- [Remove Mesh Blocks](Node-Remove-Mesh-Blocks)
-- [Clip Mesh With Mesh](Node-Clip-Mesh-With-Mesh)
-- [Clip Mesh With Plane and Morph](Node-Clip-Mesh-With-Plane-and-Morph)
-- [Clip Deform Mesh](Node-Clip-Deform)
-- [Clip With UV Mask](Node-Clip-With-UV-Mask)
-- [Mesh Transform In Bone Hierarchy](Node-Mesh-Transform-In-Bone-Hierarchy-(Modifier))
-- [Skeletal Mesh Merge](Node-Skeletal-Mesh-Merge-(Modifier))
+- [Edit Mesh Section](Edit-Mesh-Section)
+- [Extend Mesh Section](Extend-Mesh-Section)
+- [Morph Mesh Section](Morph-Mesh-Section)
+- [Remove Mesh](Remove-Mesh)
+- [Remove Mesh Blocks](Remove-Mesh-Blocks)
+- [Clip Mesh With Mesh](Clip-Mesh-With-Mesh)
+- [Clip Mesh With Plane and Morph](Clip-Mesh-With-Plane-and-Morph)
+- [Clip Deform Mesh](Clip-Deform)
+- [Clip With UV Mask](Clip-With-UV-Mask)
+- [Mesh Transform In Bone Hierarchy](Mesh-Transform-In-Bone-Hierarchy-(Modifier))
+- [Skeletal Mesh Merge](Skeletal-Mesh-Merge-(Modifier))
 
 #### Extension
-- [External Operation](Node-External-Operation)
+- [External Operation](External-Operation)

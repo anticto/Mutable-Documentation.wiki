@@ -1,6 +1,6 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/84d4c4aa-c391-4008-9a3a-126b75434e2f" />
 
-Root of a graph. When attached to an external Customizable Object, this node is no longer a root and acts like a [Child Object](Node-Child-Object). 
+Root of a graph. When attached to an external Customizable Object, this node is no longer a root and acts like a [Child Object](Child-Object). 
 
 ## Properties
 

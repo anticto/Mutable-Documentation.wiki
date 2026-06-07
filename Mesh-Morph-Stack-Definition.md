@@ -2,7 +2,7 @@
 
 Provide a simple workflow to assign weights to a large number of morphs targets in a mesh.
 
-When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Application](Node-Mesh-Morph-Stack-Application) node) over using several [Mesh Morph](Node-Mesh-Morph) nodes.
+When the number of morph targets to apply to a mesh is large, prefer this node (together with a [Mesh Morph Stack Application](Mesh-Morph-Stack-Application) node) over using several [Mesh Morph](Mesh-Morph) nodes.
 
 ## Properties
 

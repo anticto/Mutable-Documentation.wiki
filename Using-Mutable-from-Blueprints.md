@@ -20,7 +20,7 @@ Once created, select the Cusotmizable Skeletal Component, go to the details pane
 
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/bbb8842d-35ad-407a-aff7-f2802f88cae7">
 
-Also specify, with the Component Name, which [Skeletal Mesh Component](Node-Skeletal-Mesh-Component) to use.
+Also specify, with the Component Name, which [Skeletal Mesh Component](Skeletal-Mesh-Component) to use.
 
 ![image](https://github.com/user-attachments/assets/e80c212a-99bb-4217-b78f-e1ba27cdd9b7)
 
