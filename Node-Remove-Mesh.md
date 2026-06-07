@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3065d44b-75f6-4ce6-9199-47049aa25686">
+<img width="967" height="485" alt="image" src="https://github.com/user-attachments/assets/3cb76f2f-a5e4-4c76-a52a-bc57c1c63e9d" />
 
 Remove the faces of a mesh section that are defined only by vertices with matching position in the mesh section mesh and the input mesh. It also removes any vertices and edges that no longer form a face. If the mesh removed covers at least all the faces included in one or more layout blocks, those blocks are removed, freeing final texture layout space. Only faces with the 3 matching vertexes are removed. The geometry to remove is supplied through the **Remove Mesh** input, which acts as a mesh "mask": the faces it contains are deleted from the mesh section being modified.
 
