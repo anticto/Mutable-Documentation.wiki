@@ -8,7 +8,7 @@ Selecting a pose can also help move parts out of the way so a [Group Projector](
 
 * **Pose Asset:** Pose asset to apply to the mesh.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4d96febb-d78f-4d7d-a6a8-3a1950989788">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4d96febb-d78f-4d7d-a6a8-3a1950989788" />
 
 The **Mesh** input provides the mesh to apply the pose to. A **Table Pose** can also be supplied through a data table, allowing a different pose per table row; it overwrites the Pose Asset specified above.
 

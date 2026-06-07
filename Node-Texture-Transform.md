@@ -1,4 +1,4 @@
-<img width="961" height="484" alt="image" src="https://github.com/user-attachments/assets/7800a5f3-8e18-4ae6-83b7-92253e7b75d2" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7800a5f3-8e18-4ae6-83b7-92253e7b75d2" />
 
 Allows the user to modify the Mutable texture's transform by changing its offset, scale and also rotation:
 

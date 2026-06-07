@@ -1,4 +1,4 @@
-<img width="100%" src="https://github.com/user-attachments/assets/6ae06fa8-654d-43b4-875f-d171a8313af7" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6ae06fa8-654d-43b4-875f-d171a8313af7" />
 
 Outputs one of several input values depending on which [tags](Basic-Concepts#object-interactions) are currently active.
 

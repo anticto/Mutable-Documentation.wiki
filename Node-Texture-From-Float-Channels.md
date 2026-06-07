@@ -1,4 +1,4 @@
-<img width="963" height="485" alt="image" src="https://github.com/user-attachments/assets/756b50f4-f79f-4269-b210-5cb0fa4528f1" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/756b50f4-f79f-4269-b210-5cb0fa4528f1" />
 
 Creates a flat color Mutable texture from the float channels provided.
 

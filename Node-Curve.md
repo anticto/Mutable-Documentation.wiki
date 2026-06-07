@@ -1,4 +1,4 @@
-<img width="961" height="486" alt="image" src="https://github.com/user-attachments/assets/f34ffa11-4a70-41e4-a750-cf731c44abaa" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f34ffa11-4a70-41e4-a750-cf731c44abaa" />
 
 Sample a curve asset's channels at the input value.
 

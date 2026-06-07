@@ -1,11 +1,11 @@
-<img width="965" height="491" alt="image" src="https://github.com/user-attachments/assets/7f2d162d-7edb-4231-9452-b61d8e3607c4" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7f2d162d-7edb-4231-9452-b61d8e3607c4" />
 
 Define a constant projector. It can't move, scale or rotate at runtime. The texture that is projected can still be changed, depending on the configuration of the other inputs of the [texture project node](Node-Texture-Project) that is connected to the projector constant.
 
 
 ## Properties
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eaec5e1a-8996-4f37-a2c8-5aa3c5032bb6">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eaec5e1a-8996-4f37-a2c8-5aa3c5032bb6" />
 
 * **Copy (button):** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -22,7 +22,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 * **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this constant projector.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc" />
 
 * **(red 3D gizmo):** Used to define the projector transformation: location, rotation and scale.
 

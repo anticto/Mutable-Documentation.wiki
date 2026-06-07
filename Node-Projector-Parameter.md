@@ -1,11 +1,11 @@
-<img width="962" height="488" alt="image" src="https://github.com/user-attachments/assets/be3b8a3a-1d65-4d9e-9e21-393f95c7f02f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/be3b8a3a-1d65-4d9e-9e21-393f95c7f02f" />
 
 Expose a runtime modifiable projector parameter from the Customizable Object.
 
 
 ## Properties
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ac5f0b54-271f-45b3-ac71-d36d1442c4a4">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ac5f0b54-271f-45b3-ac71-d36d1442c4a4" />
 
 * **Copy (button):** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -24,7 +24,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 * **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this projector parameter.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc" />
 
 * **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
 

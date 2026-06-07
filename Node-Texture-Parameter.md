@@ -9,7 +9,7 @@ IMPORTANT: This feature has a higher performance cost than compile time textures
 
 ## Properties
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/265766f9-9f19-4ca2-9d78-0400d9845add" />
 
 * **Default Value:** Texture that is used while there's none explicitly set.
 

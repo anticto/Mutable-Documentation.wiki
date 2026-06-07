@@ -1,4 +1,4 @@
-<img width="967" height="488" alt="image" src="https://github.com/user-attachments/assets/c7703ed4-0a84-47fb-9621-3f84f7398c7d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c7703ed4-0a84-47fb-9621-3f84f7398c7d" />
 
 This modifier defines a cutting plane on a skeleton bone to cut tagged Materials that go past it, while morphing the mesh after the cut to blend in more naturally. It only cuts and morphs mesh that receives some influence of that bone or other descendant bones.
 
@@ -6,7 +6,7 @@ This modifier defines a cutting plane on a skeleton bone to cut tagged Materials
 
 This node is a modifier and has all the [standard modifier properties](Modifiers). In addition to that, this node has the following properties:
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/03a4fbb1-c494-423b-9042-716a251de6bb">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/03a4fbb1-c494-423b-9042-716a251de6bb" />
 
 * **Bone Name (mesh bones dropdown):** Defines what bone the node works around. The mesh clip and morph will only modify mesh that receives influence from this bone.
 
@@ -42,4 +42,4 @@ The editor Preview window will show the planes and ellipse defined in the parame
 
 It represents the morphing plane location and rotation, and allows allows modification of its location and rotation. The plane defined is limitless, so its scale can't be changed: the node influence ends only when the mesh is not bound to the chosen bone. It also shows a red circle representing the cutting ellipse that defines the morph destination and the cutting plane, but its shape and distance from the morphing plane are modified through the Node Properties, not here.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f46e2e13-4436-481b-98c1-a6d9c82c23f9">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f46e2e13-4436-481b-98c1-a6d9c82c23f9" />

@@ -1,4 +1,4 @@
-<img width="963" height="488" alt="image" src="https://github.com/user-attachments/assets/1a41ad81-2e97-497b-a130-b4e24d0af001" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1a41ad81-2e97-497b-a130-b4e24d0af001" />
 
 Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
 

@@ -1,11 +1,11 @@
-<img width="964" height="487" alt="image" src="https://github.com/user-attachments/assets/4dd5a802-ed59-476b-b1c2-171867922fa8" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4dd5a802-ed59-476b-b1c2-171867922fa8" />
 
 Adds additional Mesh Sections to an already existing Mesh Component node. Connect Mesh Sections to the **LOD _n_** inputs to add them to that LOD, and connect the **Component** output to activate the node — optionally conditionally, through Switch, Variation, and Group nodes.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/761f4fa3-6535-41b1-8b8a-a3a82d0a50d6">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/761f4fa3-6535-41b1-8b8a-a3a82d0a50d6" />
 
 ## Properties
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/516bf6bd-a6a7-4c52-8ae3-310b7afbd8a9">
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/516bf6bd-a6a7-4c52-8ae3-310b7afbd8a9" />
 
 * **Parent Component Name:** Name of the parent Mesh Component.
 * **Num LODs:** How many LODs the generated Skeletal Mesh will have. See Auto LOD Strategy below.

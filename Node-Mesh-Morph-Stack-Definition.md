@@ -1,4 +1,4 @@
-<img width="961" height="490" alt="image" src="https://github.com/user-attachments/assets/c5841206-6e01-494f-bc4a-d1664f514902" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c5841206-6e01-494f-bc4a-d1664f514902" />
 
 Provide a simple workflow to assign weights to a large number of morphs targets in a mesh.
 
