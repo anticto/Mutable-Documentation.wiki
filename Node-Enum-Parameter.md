@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ceba0d46-6c52-4fcd-a92b-63ef9d8c241d">
+<img width="964" height="482" alt="image" src="https://github.com/user-attachments/assets/d64384d3-fd89-4767-a050-3058bdfb70bb" />
 
 Exposes a parameter offering multiple choices to modify the Customizable Object. It also defines a default value. It's abstract, it does not define what type those options refer to. It is usually linked to a [switch nodes](Node-Switch). This allows changing textures, meshes, colors and numbers at the same time when a single enum parameter changes.
 
