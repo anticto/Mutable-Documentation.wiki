@@ -1,5 +1,4 @@
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/38bcd5f5-4946-4681-b153-c1b56d65c65a">
+<img width="962" height="487" alt="image" src="https://github.com/user-attachments/assets/c55b9c15-ff75-4a02-850d-fb957fdc6847" />
 
 Remove all the geometry in the chosen UV layout blocks from a mesh section.
 
