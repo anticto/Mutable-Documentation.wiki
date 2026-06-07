@@ -3,9 +3,9 @@
 
 Builds a Mutable Skeletal Mesh from Mesh Sections. Each input pin represents a LOD and takes that LOD's Mesh Sections; use the **+** button to add more LOD inputs. The assembled Skeletal Mesh is provided on the output.
 
-Connected LODs will be automatically propagated to higher LODs pins, even if they are not connected. The top node will have the following propagated LODs:
+Connected LODs will be automatically propagated to higher LODs pins, even if they are not connected. Given the top node as an example the following LODs will be propagated:
 
-|**Pin** | Connected | Propagated LODs           |
+|**Pin** | Connected | Propagated LODs          |
 |--------|-----------|--------------------------|
 | LOD 0  | A LOD N   | A LOD N                  |
 | LOD 1  |           | A LOD N + 1              |
