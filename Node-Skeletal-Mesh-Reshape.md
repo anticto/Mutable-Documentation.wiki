@@ -6,10 +6,10 @@ Vertices in the Base Mesh are bind to faces in the Base Shape by proximity then 
 
 Pose use a method similar to vertices. The joint position is bind to the base shape and then re-targeted to the target shape. Physics bodies are bind using a set of points representative of the body shape and then reconstructed from the re-targeted positions of these points.
 
-> [NOTICE]
+> [!NOTE]
 > Although not needed, usually a morph of he base shape is used as target.
 
-> [!NOTICE]
+> [!NOTE]
 > Sometimes the output meshes may loose some quality in the re-targeting
 process. _Apply Laplacian Smoothing_ and _Recompute Normals_ can be
 enabled to improve the results.
