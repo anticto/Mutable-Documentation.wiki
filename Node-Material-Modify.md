@@ -3,7 +3,6 @@
 Allows changing the Parameters of a Material.
 
 Settings taken from the Reference Texture:
-
 * Compression
 	* Compression Setttings
 	* Maxiumum Texture Size
