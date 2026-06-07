@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7aa0ff20-89a0-4125-ae04-37f5a444bde0">
+<img width="962" height="488" alt="image" src="https://github.com/user-attachments/assets/be3b8a3a-1d65-4d9e-9e21-393f95c7f02f" />
 
 Expose a runtime modifiable projector parameter from the Customizable Object.
 
