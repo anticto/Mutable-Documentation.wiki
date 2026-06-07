@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
+<img width="961" height="488" alt="image" src="https://github.com/user-attachments/assets/3e1ec88c-ebba-4911-b451-494afa856e50" />
 
 Extend an ancestor's material: add a new mesh section, and add its corresponding texture to the ancestor's material texture parameters.
 
