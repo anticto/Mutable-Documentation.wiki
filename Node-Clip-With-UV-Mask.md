@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a4e60eb7-f7b5-41cb-977f-d94c8df34d9e">
+<img width="956" height="478" alt="image" src="https://github.com/user-attachments/assets/94aa7815-08d4-4e85-96be-32e55d926791" />
 
 Remove all the geometry selected by a UV layout mask texture.
 
