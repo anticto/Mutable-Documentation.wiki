@@ -4,8 +4,6 @@ This node represents a Skeletal Mesh Component. When updating a Customizable Obj
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/addff2fb-e60f-45c2-b9c4-c5f7c157cb5a" />
 
-<br>
-
 > [!NOTE]
 > Right click on a pin to change its type.
 
