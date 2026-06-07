@@ -2,7 +2,7 @@
 
 As seen in [Basic Concepts](Basic-Concepts), a Customizable Object Instance references a Customizable Object plus a set of parameter values. To create one, right click on an already existing Customizable Object and select Create New Instance.
 
-TODO PICTURE
+![img](https://github.com/user-attachments/assets/af4df69a-abd7-4c3e-8d97-62e451c6be4d)
 
 
 ## Creating a Customizable Actor
@@ -67,7 +67,8 @@ Once all parameters are set, to apply them you need to request an Update. Update
 Since the Updates are asynchronous, Mutable provides two ways to know when an update has finished.
 
 By calling specialized Update with a delegate:
-TODO PICTURE
+![img](https://github.com/user-attachments/assets/25f6a3f6-258f-48ca-9969-6cd3c904980a")
 
 Or by using existing delegates in the Instance or Usage:
+
 ![image](https://user-images.githubusercontent.com/7405808/227266371-fc4325a7-0c98-4823-8a36-36a578e72f0a.png)
