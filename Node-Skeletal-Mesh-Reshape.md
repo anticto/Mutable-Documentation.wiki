@@ -18,5 +18,5 @@ The mesh vertex colors can be used to change some of the behavior of the node pe
 
 Also with _Rigid Cluster Id_ you can use vertex colors to make a cluster rigid. The channel value represents the cluster id. Clusters with the same id are deformed applying the same re-targeting transformation, the one computed from the centroid, to all vertices in the cluster. Vertices that are not part of a rigid cluster must be set to the highest value possible.
 
-> ![WARNING]
+> [!WARNING]
 > If more than one channel is set to _Rigid Cluster Id_, the combination of those values will determine the cluster id.
