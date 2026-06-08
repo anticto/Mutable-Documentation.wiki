@@ -25,4 +25,5 @@ When a **Mask** is connected, the effect is applied through it per pixel: `R = (
 
 > [!NOTE]
 > To apply an effect to a single channel, use the [Texture Break](Texture-Break) and [Texture From Channels](Texture-From-Channels) nodes as seen in the following example:
-> <img width="100%" alt="image" src="https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c" />
+> <img width="100%" alt="image" src="https://github.com/user-attachments/assets/d913e22c-c287-483d-b81d-f8080a03423a" />
+
