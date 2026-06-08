@@ -1,29 +1,29 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1a41ad81-2e97-497b-a130-b4e24d0af001" />
 
-Combine multiple Mutable textures into a single texture, layer by layer using a merging function and a mask.
+Combine multiple Textures into a single Texture, layer by layer using the specified merging functions and masks.
+
+## Blend effects
+
+The available effects are listed below. Formulas are applied per color channel, with **B** = base channel value and **L** = layer channel value, both normalized to the 0–1 range (results are clamped to 0–1):
+
+* **None:** no effect — the base is kept unchanged (`R = B`).
+* **Blend:** the layer replaces the base — `R = L`.
+* **Multiply:** `R = B × L`.
+* **Screen:** `R = 1 − (1 − B)(1 − L)`.
+* **Overlay:** `R = B × (B + 2L(1 − B))`.
+* **Soft Light:** `R = (1 − B)·B·L + B·(1 − (1 − B)(1 − L))`.
+* **Hard Light:** `R = 2·B·L` when `L ≤ 0.5`, otherwise `R = 1 − (1 − B)(2 − 2L)`.
+* **Burn:** `R = 1 − (1 − B) / L`.
+* **Dodge:** `R = B / (1 − L)`.
+* **Lighten:** `R = B + L·(1 − B)` — increases the channel by a proportion of what is missing to reach white.
+* **NormalCombine:** not a per-channel formula — the base and layer RGB are treated as normal vectors and combined (reoriented normal blending, as in Unreal's *BlendAngleCorrectedNormals*). Used to layer normal maps.
+
+When a **Mask** is connected, the effect is applied through it per pixel: `R = (1 − mask)·B + mask·effect(B, L)`, so the mask fades between the original base (black) and the full effect (white).
 
 
-## Properties
+> [!WARNING]
+> If the blend mode is _Blend_ and no mask is provided, the layer completely overrides the base Texture and any layer with a lower index.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c08fce0-64d4-446a-afdb-0a1eeec5402f" />
-
-* **Layers (array):** Add one for each texture to blend to the base texture.
-
-* **Effect (array element blend mode dropdown):** Blend mode that is used to mix this layer with the rest. It's applied to the result of blending the previous layers with the base texture. Layers with smaller indexes are blended first.
-
-(WARNING)If the blend mode is "Modulate" and no mask is provided, this layer completely overrides the base texture and any layer with a lower index, so it's not recommended.
-
-(NOTE)To apply an effect to a single channel, use the [Texture Break](Texture-Break) and [Texture From Channels](Texture-From-Channels) nodes as seen in the following example:
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c" />
-
-The **Layer** pin can also take a **Color** input directly. If the input would come from a [Texture From Color](Texture-From-Color) node, connecting the color directly instead improves performance:
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5a64df99-9de6-4698-891a-353a8f520896" />
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4939ff1c-d428-4762-a234-7cbcb9c80b71" />
-
-
-## Blending Effects
-
-The texture blending effects are similar to some layer effects used in common image editing programs like Gimp or Photoshop.
+> [!NOTE] 
+> To apply an effect to a single channel, use the [Texture Break](Texture-Break) and [Texture From Channels](Texture-From-Channels) nodes as seen in the following example:
+> <img width="100%" alt="image" src="https://github.com/user-attachments/assets/536ae14d-7222-47a1-b5c9-b73bb73b778c" />
