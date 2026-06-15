@@ -6,7 +6,7 @@ Similar to a [Projector Parameter](Projector-Parameter) node, projects many Text
 > This parameter uses Ranges to support multiple projection layers. To modify the projections, use the _Multilayer Projectors_ API.
 
 > [!NOTE]
-> Material Texture Parameters projected into must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
+> Projected Material Texture Parameters must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
 
 ## Properties
 
