@@ -16,7 +16,7 @@ Similar to a [Projector Parameter](Projector-Parameter) node, projects many Text
 
 * **Option Textures:** Textures that will be projected.
 
-* **Option Poses:** Optional. Allows to pose the Skeletal Mesh before projecting the Texture into it. If used, it defines a new Enum parameter with the `Parameter Name + _SelectedPoses` name.
+* **Option Poses:** Optional. Allows to pose the Skeletal Mesh before projecting the Texture into it. If used, it defines a new Enum parameter with the `Parameter Name + "_SelectedPoses"` name.
 
 * **Option Textures Data Table:** Table asset containing additional Texture to project. The row names will be used as Option Names for the corresponding texture. If any row name is already defined as option name, the Data Table Texture takes precedence over the option Texture.
 
