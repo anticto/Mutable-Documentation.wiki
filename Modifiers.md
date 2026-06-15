@@ -4,7 +4,7 @@ Modifiers are a type of node that applies its effect to a number of other nodes 
 
 All modifiers have a common set of properties:
 
-* **Required Tags** : Is a list of tags that other nodes must have so that the effect of this modifier is applied to them. If a modifier has no tags, it will not affect anything.
-* **Multiple Tag Policy**: Decides what to do when more than one tag appears in the above list.
-  * **Only One Required** : As long as the other node has any of the tags in Required Tags, the modifier will be applied to it.
-  * **All Required** : The other node must have all the tags listed in this modifier in order to get its effect applied. It can have additional unrelated tags though.
+* **Required Tags:** Is a list of tags that other nodes must have so that the effect of this modifier is applied to them. If a modifier has no tags, it will not affect anything.
+* **Multiple Tag Policy:** Decides what to do when more than one tag appears in the above list.
+  * **Only One Required:** As long as the other node has any of the tags in Required Tags, the modifier will be applied to it.
+  * **All Required:** The other node must have all the tags listed in this modifier in order to get its effect applied. It can have additional unrelated tags though.
