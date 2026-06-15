@@ -14,15 +14,7 @@ Similar to a [Projector Parameter](Projector-Parameter) node, projects many Text
 
 * **Option Textures:** The different textures that will be projected. There has to be at least one in order to project anything. Each option can be used more than once, so there's no need to have duplicate options to project multiple times the same texture. Also, multiple different options can be used at the same time.
 
-* **Option Name:** Name of this particular projection texture.
-
-* **Option Texture** Texture asset that is projected when this option is chosen.
-
 * **Option Poses:** Poses different from the T-Pose that are used while projecting. It's optional, leave empty if it's not used. Defines an integer parameter named after this projector node with "_SelectedPoses" appended, like this: For a Group Projector Node named "ClothesStickers" it defines an integer property named "ClothesStickers_SelectedPoses". That parameter is intended for internal use only, by the game programmers. When this projectors are to be modified in a non T-Pose, this parameter should be set after the property "Option Name" that refers to the Pose Asset that was created from the pose currently in use.
-
-* **Pose Name:** Friendly name of the pose. It's used to tell Mutable what pose to use when projecting this node projectors.
-
-* **Option Pose:** Pose asset used for projecting when this option is chosen.
 
 * **Data Table Texture Column Name:** Name of the column that contains the Texture2D references in the Option Textures Data Table node property.
 
