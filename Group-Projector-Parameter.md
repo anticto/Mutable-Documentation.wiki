@@ -5,7 +5,6 @@ Similar to a [Projector Parameter](Projector-Parameter) node, projects many Text
 > [!NOTE]
 > Texture Parameters must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
 
-
 ## Properties
 
 * **Material Channel Name to Connect:** The name of the material asset texture parameter that is modified to print the projectors. It must be defined in the materials of the group that want to receive projectors from this group.
@@ -20,15 +19,7 @@ Similar to a [Projector Parameter](Projector-Parameter) node, projects many Text
 
 * **Option Textures Data Table:** Table asset containing texture references to use for projection, that can be shared among different Group Projector nodes. The row names will be used as Option Names for the corresponding texture. If any row name is already defined as option name, the data table texture takes precedence over the option texture.
 
-* **Alternate Projection Resolution State Name:** Name of the state of this Customizable Object that uses the factor defined at the property "Alternate Projection Resolution Factor" to modify the resolution defined at "Projection Texture Size" . It's optional, can be left empty if this node resulting texture does not need to change between states.
-
-* **Alternate Projection Resolution Factor:** Factor by which to multiply the resolution defined at the property "Projection Texture Size" when the instance uses the state defined at "Alternate Projection Resolution State Name".
-
-WARNING: The intended use of the alternate projection resolution is to better control the detail of the projector in some cases. There are two main use cases: Using a factor greater than one in the state where this projectors are modified, or using a factor lower than one in the playing state.
-
-* **Projector Bone:** Utility for setting the gizmo location and rotation to match the chosen bone. Really helpful for cylindrical projectors.
-
-* **Parameter Name:** Name of the group projector parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
+* **Drop Projection Texture at LOD:** Specifies at which LOD level the projection Texture will not be used and possibly save memory. A negative value means they will never be dropped.
 
 * **Reference Texture:** Texture that defines the final texture configuration. These are the Texture properties copied from itL
     * Compression Settings
