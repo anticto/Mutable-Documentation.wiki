@@ -42,8 +42,6 @@ WARNING: The intended use of the alternate projection resolution is to better co
 
 * **Parameter Name:** Name of the group projector parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc" />
-
 ## Reference Texture
 
 These are the texture properties copied from the Reference Texture to the final projected texture:
@@ -54,5 +52,3 @@ These are the texture properties copied from the Reference Texture to the final 
 * MIP Generation Settings
 * LOD Bias
 * Texture Group
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/80fc55bc-aac6-4cba-82f1-cff74c42a2a2" />
