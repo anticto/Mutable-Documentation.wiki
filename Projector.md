@@ -4,9 +4,9 @@ Defines a constant projector location. Used with [Texture Project](Texture-Proje
 
 ## Properties 
 * **Projector Type:**
-    * Planar: Best on more or less flat surfaces.
-    * Wrapping: Intended to use on top of more complex geometry.
-    * Cylindrical: Intended to use as wrap around elongated sections of mesh smaller than the projector radius.
+    * **Planar:** Best on more or less flat surfaces.
+    * **Wrapping:** Intended to use on top of more complex geometry.
+    * **Cylindrical:** Intended to use as wrap around elongated sections of mesh smaller than the projector radius.
 
-* **Projecion Angle:** When a cylindrical projector is chosen, defines the angle (degrees) around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back.
+* **Projecion Angle:** When a cylindrical projector is chosen, defines the angle (in degrees) around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back.
 
