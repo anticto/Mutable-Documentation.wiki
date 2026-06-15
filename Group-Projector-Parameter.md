@@ -1,14 +1,8 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/657f2a31-a20e-4a97-9453-6ea614f5eaa5" />
 
-Projects one or many textures to all children in the group it's connected to. It modifies only the materials that define a specific material asset texture parameter. This node is only activated when it is connected to an [Object Group](Object-Group) node.
+Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures to all Texture Parameters in a [Object Group](Object-Group) node. Texture Parameters must be in Mutable mode (see [Material Modify](Material-Modify) node).
 
 ## Properties
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6ecaa055-e851-49aa-ab0d-fd7ad375f7b7" />
-
-* **Copy (button):** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
-
-* **Paste (button):** Utility for pasting the output of a projector copy button. It allows to set this projector transform the same as the one copied from.
 
 * **Material Channel Name to Connect:** The name of the material asset texture parameter that is modified to print the projectors. It must be defined in the materials of the group that want to receive projectors from this group.
 
@@ -44,22 +38,7 @@ WARNING: The intended use of the alternate projection resolution is to better co
 
 * **Parameter Name:** Name of the group projector parameter defined by the node. It has to be unique within all the parameters in this customizable object hierarchy. Used when coding or within blueprints to refer to this parameter.
 
-* **Projector Type (dropdown):** Allows choosing between planar, wrapping and cylindrical projectors.
-Planar projectors are best on more or less flat surfaces.
-Wrapping projectors are intended to use on top of more complex geometry.
-Cylindrical projectors are intended to use as wrap around elongated sections of mesh smaller than the projector radius.
-
-* **Projection Angle (degrees):** When a cylindrical projector is chosen, defines the angle around which the texture will be stretched. An angle of 360º means that the texture will wrap around and the ends will touch at the back. This parameter has no effect if other type of projector is chosen.
-
-* **Parameter UI Metadata:** [Metadata](UI-Metadata) associated to this group projector parameter.
-
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc" />
-
-* **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
-
-For planar and wrapping projectors: The red box defines the volume that will be affected by default by the projector. This can change at runtime when the parameter is modified.
-
-For cylindrical projectors: The red cylinder defines the volume that will be affected by the projector. It is further limited by the projection angle.  Both can change at runtime when the parameter is modified.
 
 ## Reference Texture
 
