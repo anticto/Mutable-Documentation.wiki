@@ -2,6 +2,8 @@
 
 Defines a constant projector, used with the [Texture Project](Texture-Project) node to project a texture onto a mesh. Use the Viewport to move the projector gizmo: it defines the volume affected by the projector, and anything outside that volume is never modified.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc" />
+
 ## Properties
 * **Projector Type:**
     * **Planar:** Best on more or less flat surfaces.
