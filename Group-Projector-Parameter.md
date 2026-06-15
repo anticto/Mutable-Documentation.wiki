@@ -3,7 +3,7 @@
 Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures into existing Material Texture Parameters. It only affects Material Texture Parameters below a [Object Group](Object-Group) node.
 
 > [!NOTE]
-> This parameter uses Ranges to support multiple projection layers. To modify the projections, use the _Multilayer Projectors_ API.
+> This parameter uses Ranges to support multiple projection layers. To modify them, use the _Multilayer Projectors_ API.
 
 > [!NOTE]
 > Projected Material Texture Parameters must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
