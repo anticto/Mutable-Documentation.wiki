@@ -1,11 +1,9 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/657f2a31-a20e-4a97-9453-6ea614f5eaa5" />
 
-Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures into existing Material Texture Parameters. 
-
-This parameter uses Ranges to support multiple projection layers. To modify the projections, use the _Multilayer Projectors_ API.
+Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures into existing Material Texture Parameters. It only affects Material Texture Parameters below a [Object Group](Object-Group) node.
 
 > [!NOTE]
-> It only affects Material Texture Parameters below a [Object Group](Object-Group) node.
+> This parameter uses Ranges to support multiple projection layers. To modify the projections, use the _Multilayer Projectors_ API.
 
 > [!NOTE]
 > Material Texture Parameters projected into must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
