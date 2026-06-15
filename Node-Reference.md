@@ -111,6 +111,6 @@
 - [Extend Mesh Section](Extend-Mesh-Section)
 - [Mesh Transform In Bone Hierarchy](Mesh-Transform-In-Bone-Hierarchy-(Modifier))
 - [Morph Mesh Section](Morph-Mesh-Section)
-- [Remove Mesh](Remove-Mesh)
+- [Mesh Remove](Mesh-Remove-(Modifier))
 - [Remove Mesh Blocks](Remove-Mesh-Blocks)
 - [Skeletal Mesh Merge](Skeletal-Mesh-Merge-(Modifier))
