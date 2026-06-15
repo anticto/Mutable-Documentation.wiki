@@ -1,6 +1,10 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/657f2a31-a20e-4a97-9453-6ea614f5eaa5" />
 
-Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures to all Texture Parameters in a [Object Group](Object-Group) node. Texture Parameters must be in Mutable mode (see [Material Modify](Material-Modify) node).
+Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures into existing Texture Parameters. It only affects Texture Parameters below a [Object Group](Object-Group) node.
+
+> [!NOTE]
+> Texture Parameters must be must be in Mutable mode. See [Material Modify](Material-Modify) node.
+
 
 ## Properties
 
