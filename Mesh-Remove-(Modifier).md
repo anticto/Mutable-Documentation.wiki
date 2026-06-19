@@ -1,3 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3cb76f2f-a5e4-4c76-a52a-bc57c1c63e9d" />
+> [!WARNING]
+> This documentation page is still work in progress — see [the v5.5 version of this page](Node-Remove-Mesh-(v5.5)).
 
-TODO
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3cb76f2f-a5e4-4c76-a52a-bc57c1c63e9d" />
