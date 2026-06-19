@@ -1,51 +1,62 @@
-## What is Mutable for?
+## Use Cases
 
-**Mutable** generates skeletal meshes at runtime in your game. If your project needs content that can change dynamically, then Mutable is a good candidate to do that for you. It is always referred to as a "Character customization system", however it can generate any kind of skeletal mesh, including animls, props and weapons. 
+**Mutable** generates resources at runtime for your game. If your project needs content that can change dynamically, then Mutable is a good candidate to do that for you. It is usually referred to as a "Character Customization System", however it can do much more than generating characters.
 
-It is designed to run efficiently using as little resources as possible and without framerate hitches for in-game use, however it is also useful as a content pipeline tool for some projects that just require the flexibility to create many variations of data inside the Unreal Engine editor.
+It is designed to run efficiently using as little resources as possible and without framerate hitches for in-game use, however it is also useful as a content pipeline tool for some projects that just require the flexibility to create many asset variations inside the Unreal Engine Editor.
 
 Unreal Engine already contains many tools that allow the creators to modify content at runtime. In some simple cases it is better to use those tools instead Mutable. See this great presentation for a summary of alternatives: https://www.youtube.com/watch?v=7IUpa3Pxqug
 
-In short if you just need some body part swapping and texture effects that can be done in a material, you are much better off using standard Unreal tools. However, Mutable can help you greatly if you need to:
-- support deep customization involving many parameters and texture layers
-- support complex mesh interactions
-- support texture effects that are not gpu-friendly (wrapping projections, many planar projections)
-- optimize memory usage
-- reduce shader cost
-- reduce the draw call count
 
-Using Mutable translates some of the CPU and memory cost at character generation time: characters will be generated in the background using some CPU time and working memory, and once generated they will use only the resources of a pre-generated Skeletal mesh.
+
+In short, if you just need some body part swapping and Texture effects that can be done in a Material, you are much better not using Mutable. However, Mutable can help you greatly if you need to:
+
+* Support deep customization, specially if there is a high combinatorial explosion of customizable parts.
+* Edit Skeletal Mesh geometry or Textures.
+* Manage complex customizations with many parts interacting between them.
+* Support texture effects that are not GPU-friendly (wrapping/planar projections, high number of samplers).
+* Combine multiple parts to reduce memory usage.
+* Reduce shader and draw call cost.
+* Create randomized crowds.
+
+
+
+In general, Mutable translates some of the recurrent CPU and memory cost at generation time: to perform a customization, all operations are executed once, during the generation time, resulting in optimized resources ready to be use in-game.
+
+## 
 
 ## Features
 
 ### General
-- Integrates well with Unreal Engine.
-- Flexible parameter system to connect customizable objects to multiple effects.
-- Split customizable characters un multiple assets for concurrent technical artist work.
+
+* **Complex customizations:** The graph allows defining complex rules on how multiple parts must interact between them.
+* **Collaborative:** Artists can work independent parts. Merging of those is done later by Mutable (either at runtime or editor).
+
+
 
 ### Mesh
-- Remove hidden parts for performance and avoiding z-fighting.
-- Bake morphs at character generation time.
-- Merge meshes to reduce draw call count.
-- Deform meshes based on interaction between characters parts.
+
+* **Clip:** Remove hidden parts for performance and avoiding z-fighting.
+* **Reshape**: Deform geometry based on interaction between characters parts.
+* **Morphs:** Bake morphs at generation time, striping morph data from generated Skeletal Meshes.
+* **Transform:** Move scale and rotate geometry.
+* **Merge:** Merge Skeletal Mesh to reduce CPU time, memory and replication bandwidth.
+
+
 
 ### Textures
-- Bake images at runtime combining multiple effects.
-- Support multiple type of projectors: planar, cylindrical and wrapping.
-- Support multiple texture blending modes: multiply, soft light, hard light, burn, dodge, etc.
-- Manage UV layouts to remove unnecessary texture parts dynamically.
 
-### Animation And Physics
-- Combine animation graphs of multiple parts.
-- Merge and deform collision physics assets together with the meshes.
-- Manage cloth simulation data at character generation time.
-
-### Performance
-- Flexible instancing of customized characters.
-- Support LOD management at runtime.
-- Support multiple states for to adjust character generation to the different game use cases.
-- Texture streaming with on-demand generation integrated with UEs.
+* **Projections** Project textures without wrapping artifacts.
+* *Layering:** Support infinite number of layers with different blend modes.
+* **Packing:** Pack multiple textures into a single one. Modify Skeletal Mesh UVs accordingly.
 
 
 
+### Other
+
+* **Skeleton Merging:** Automatically merge compatible Skeletons of different parts.
+* **Metadata:** Add metadata to the graph to create data-driven UIs.
+* **Cloth Editing:** Merge and edit cloth simulation data.
+* **Physics Editing:** Merge and deform collision physics assets together with the meshes.
+* Metahuman DNA
+* Grooms
 

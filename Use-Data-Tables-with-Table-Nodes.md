@@ -1,6 +1,6 @@
 ## How to use table nodes
 
-This article explains how to create and use a [[Table Node | Node-Table]] to create variations of objects with similar characteristics.
+This article explains how to create and use a [Table Node](Table) to create variations of objects with similar characteristics.
 
 ### Required Assets
 There are two assets required to create a Table Node :
@@ -9,7 +9,7 @@ There are two assets required to create a Table Node :
 
 ![image8](https://github.com/anticto/Mutable-Documentation/assets/69459179/88b09d65-bccc-4809-bbfa-ffcab6e50801)
 
-* **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
+* **UDataTable:** This asset will store all the asset of the different parameter values. Each column can represent a pin in our Table Node and each row an option for our objects. 
 >Check the node documentation to see which types of columns generate a pin.
 
 ![image24](https://github.com/anticto/Mutable-Documentation/assets/69459179/8802dd73-ffda-49ee-8bc0-e79aa65c6867)
@@ -98,7 +98,7 @@ We could also use a float variable to control some float parameters of the mater
 ![image26](https://github.com/anticto/Mutable-Documentation/assets/69459179/b7969d4f-1456-4bf6-a9dd-aa727e248e92)
 
 > [!Note]
-> We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
+> We can convert a Mutable Texture to an Object Texture using the pin viewer or by right-clicking the Texture pin we want to change. This also works to convert an Object Texture back to a Mutable Texture.
 
 <img width="500" src="https://github.com/user-attachments/assets/3c8e1160-8936-42c9-80dc-9d0f62fc966c">
 <img width="500" src="https://github.com/user-attachments/assets/a38fc5c6-77cf-4faf-aa2a-bc8336515579">

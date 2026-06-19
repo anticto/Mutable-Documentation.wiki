@@ -15,19 +15,19 @@ Below, you will find the list of the nodes that can interact with different or m
 
 In the Node Properties tab of this node, we can decide which texture parameters are exposed to it and how the layout will affect the texture.
 
-[Mesh Section node reference page](Node-Mesh-Section)
+[Mesh Section node reference page](Mesh-Section)
 
 ## Skeletal Mesh node
 
 The behavior of each UV channel can be defined per mesh section in the Layout Editor category inside the Node Properties tab.
 
-[Skeletal Mesh node reference page](Node-Skeletal-Mesh)
+[Skeletal Mesh node reference page](Skeletal-Mesh)
 
 ## Table node
 
 The behavior of each UV channel can be defined per mesh section in the Layout Editor category inside the Node Properties tab.
 
-[Table node reference page](Node-Table)
+[Table node reference page](Table)
 
 ## Edit Mesh Section Modifier node
 
@@ -36,22 +36,22 @@ It is possible to edit texture parameters from a Mesh Section with an Edit Mesh 
 Edit Mesh section nodes can only edit textures from a single UV channel. To edit all textures from Mesh Sections with multiple UV channels, an edit 
 node will be required for each of the channels to modify.
 
-[Edit Mesh Section node reference page](Node-Edit-Mesh-Section)
+[Edit Mesh Section node reference page](Edit-Mesh-Section)
 
 ## Remove Mesh Blocks modifier node
 
 The "UV Layout" property in the node properties can be used to select the UV channel to remove blocks from. The mesh fragment within the layout blocks will be removed from all textures and UV channels.
 
-[Remove Mesh Blocks node reference page](Node-Remove-Mesh-Blocks).
+[Remove Mesh Blocks node reference page](Remove-Mesh-Blocks).
 
 ## Texture Project node
 
 The UV channel to project to can be specified in the node’s properties tab with the option “Layout”.
 
-[Texture Project node reference page](Node-Texture-Project).
+[Texture Project node reference page](Texture-Project).
 
 ## Group Projector Parameter node
 
 The UV channel to project to can be specified in the node’s properties tab with the option “UVLayout”.
 
-[Group Projector Parameter node reference page](Node-Group-Projector-Parameter).
+[Group Projector Parameter node reference page](Group-Projector-Parameter).
