@@ -3,7 +3,7 @@
 
 ---
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/e3ebca55-39d1-4147-9e07-25147bf55527)
+![image](images/e3ebca55-39d1-4147-9e07-25147bf55527.png)
 
 ***
 
@@ -25,7 +25,7 @@ In more simple terms, the dark areas of the base texture will be swapped in colo
 
 Bellow is shown a simple example where you can see the node in action:
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c0c639b5-3964-4afd-9c07-c9275f887344)
+![image](images/c0c639b5-3964-4afd-9c07-c9275f887344.png)
 
 ***
 

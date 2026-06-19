@@ -3,7 +3,7 @@
 
 ---
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/bd89ed2a-4d2d-4560-a879-59b5f3e46572)
+![image](images/bd89ed2a-4d2d-4560-a879-59b5f3e46572.png)
 
 ***
 
@@ -31,7 +31,7 @@ This node has no properties.
 
 **(Morph target name) Target**: Optional, when this pin is not connected to a float or curve node, the morph target will not be applied.
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/dd32de67-e3a9-4e46-9e24-06d1498f9706)
+![image](images/dd32de67-e3a9-4e46-9e24-06d1498f9706.png)
 
 ***
 

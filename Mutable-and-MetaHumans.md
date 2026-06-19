@@ -16,7 +16,7 @@ Although MetaHuman assets imported into the UE Editor with Quixel bridge work ou
 
 * **Discard LODs:** MetaHuman characters are expensive and many projects do not need or cannot afford a full character. You can leverage Mutable to skip unnecessary LODs.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb6296a1-6cbe-428d-8471-9b2d51083e42" />
+<img width="100%" alt="image" src="images/603484123-bb6296a1-6cbe-428d-8471-9b2d51083e42.png" />
 
 # Using the Correct Animation BP
 

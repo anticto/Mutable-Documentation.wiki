@@ -3,7 +3,7 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/5a75ee48-9e39-4faf-aa35-53f8214c72a2)
+![image](images/5a75ee48-9e39-4faf-aa35-53f8214c72a2.png)
 
 ***
 
@@ -20,7 +20,7 @@ Let the user freely choose the color of a shirt at runtime.
 
 ## Node Properties
 
-![image](https://github.com/user-attachments/assets/90d59052-8054-4a30-bce2-832169caba4b)
+![image](images/90d59052-8054-4a30-bce2-832169caba4b.png)
 
 **Default Value:** Visual representation of the currently defined default color. It's a color picker that allows choosing a color directly on the RGB wheel. Defaults to opaque white. This will be the default, used only when the parameter has yet to be modified.
 

@@ -3,7 +3,7 @@
 
 ---
 
-<img width="145" alt="image" src="https://github.com/user-attachments/assets/8b0e40f3-eb2a-4ba2-9043-a372b2c9bacd">
+<img width="145" alt="image" src="images/8b0e40f3-eb2a-4ba2-9043-a372b2c9bacd.png">
 
 ## Function
 
@@ -18,7 +18,7 @@ Deform an accessory when another one is selected.
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/50288898-b592-45f9-ba0d-a4de8d578c16">
+<img width="395" alt="image" src="images/50288898-b592-45f9-ba0d-a4de8d578c16.png">
 
 **(Material dropdown):** Parent material that has its morph activated.
 

@@ -3,7 +3,7 @@
 
 ---
 
-<img width="158" alt="image" src="https://github.com/user-attachments/assets/2a158dda-8768-45a7-951d-adc58fd1431d">
+<img width="158" alt="image" src="images/2a158dda-8768-45a7-951d-adc58fd1431d.png">
 
 ## Function
 This node defines a customizable object children in the same asset as its parent. It is functionally equivalent to the [Base Object Node](Node-Base-Object-(v5.5)) when it has a parent defined. It can be a children of the root object or of any children, allowing arbitrary nesting of objects. 

@@ -3,7 +3,7 @@
 
 ---
 
-<img width="176" alt="image" src="https://github.com/user-attachments/assets/a44c0f4f-7845-46e0-9bba-b918a807eb86">
+<img width="176" alt="image" src="images/a44c0f4f-7845-46e0-9bba-b918a807eb86.png">
 
 ***
 
@@ -25,7 +25,7 @@ Avoid projecting to nearby geometry when using group projector nodes. A tattoo p
 
 **Pose Asset:** Pose asset to apply to the mesh.
 
-<img width="286" alt="image" src="https://github.com/user-attachments/assets/4d96febb-d78f-4d7d-a6a8-3a1950989788">
+<img width="286" alt="image" src="images/4d96febb-d78f-4d7d-a6a8-3a1950989788.png">
 
 ***
 

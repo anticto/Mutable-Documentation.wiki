@@ -30,7 +30,7 @@ CustomizableObjectNumBoneInfluences=Twelve
 
 To enable 16 bit bone weights, open the base Customizable Object, go to the "Object Properties" tab and in the "Compile Options" section tick the "Enable 16bit Bone Weights" checkbox.
 
-![image](https://github.com/user-attachments/assets/d5828396-288f-4764-8322-925e7d17381f)
+![image](images/d5828396-288f-4764-8322-925e7d17381f.png)
 
 # Enabling and using the Mutable RigLogic Extensions DNA plugin
 
@@ -38,11 +38,11 @@ One thing that needs to set up is the Metahuman DNA if you want facial animation
 
 First, make sure the RigLogic Extensions for Mutable plugin is present and enabled. You can check that in the Edit/Plugins menu:
 
-![image](https://github.com/user-attachments/assets/0749f66f-6c98-4348-8da5-c68b0467bc4b)
+![image](images/0749f66f-6c98-4348-8da5-c68b0467bc4b.png)
 
 The right way to do it is to use an DNA Constant node and connect it to the DNA input on the object node. Select the Metahuman face skeletal mesh with the DNA that you want on that object node.
 
-![image](https://github.com/user-attachments/assets/6ae7882c-9129-40de-83e3-23d2902b4270)
+![image](images/6ae7882c-9129-40de-83e3-23d2902b4270.png)
 
 # Using the correct Animation BP
 
@@ -52,11 +52,11 @@ The generated face skeletal mesh should be set up to use the Metahuman-provided 
 
 In order for the LOD0 facial animations to look completely right when zoomed-in, you should set up all the morphs in the face to be realtime (by default they are baked or removed). See the [Real-time morphs](Real‐Time-Morphs-(v5.5)) section for more details on how to achieve that. Select all the morphs in each Metahuman face skeletal mesh node.
 
-![image](https://github.com/user-attachments/assets/13ebf505-fc30-4200-b6e7-d6572563978e)
+![image](images/13ebf505-fc30-4200-b6e7-d6572563978e.png)
 
 Also remember to make sure that real-time morphs are enabled in the CustomizableObject's Object properties tab.
 
-![image](https://github.com/user-attachments/assets/0fb2452e-511b-4d44-a0e9-22933716361e)
+![image](images/0fb2452e-511b-4d44-a0e9-22933716361e.png)
 
 
 # Hair grooms

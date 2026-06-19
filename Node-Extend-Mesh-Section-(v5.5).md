@@ -3,7 +3,7 @@
 
 ---
 
-<img width="175" alt="image" src="https://github.com/user-attachments/assets/42ea7648-b2c8-415e-82d7-3708c3d122a2">
+<img width="175" alt="image" src="images/42ea7648-b2c8-415e-82d7-3708c3d122a2.png">
 
 ## Function
 
@@ -18,7 +18,7 @@ Extend the outfit of a character with a shirt.
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/27f45dc2-8447-40af-b1c1-0e01a7b5cb04">
+<img width="395" alt="image" src="images/27f45dc2-8447-40af-b1c1-0e01a7b5cb04.png">
 
 **Reference Material:** The reference material that determines the parameters that can be edited. One texture pin and one mask pin is exposed per texture parameter that the material has. It is usually the same material used by the Mesh Sections being edited.
 

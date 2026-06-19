@@ -13,11 +13,11 @@ This feature is currently experimental, so expect limitations, bugs, and future 
 ## How to Use
 There is a new asset in the Mutable section of the asset creator of the content browser, the **Customizable Object Macro Library**. A Macro Library is an asset that allows users to create, edit and organize Macros. In order to create a Mutable Macro, users will need to create an instance of this asset.
 
-![image](https://github.com/user-attachments/assets/e41eb06c-9f6f-42e5-a578-8a789676e19a)
+![image](images/e41eb06c-9f6f-42e5-a578-8a789676e19a.png)
 
 A Mutable Macro Library can be opened by double clicking the asset from the content browser. By doing so the Customizable Object Macro Library Editor will open.
 
-![image](https://github.com/user-attachments/assets/357bf39d-5ea1-4eb8-987a-c837288693fb)
+![image](images/357bf39d-5ea1-4eb8-987a-c837288693fb.png)
 
 1. Macro Creator (+): By clicking on this button a new macro will be created.
 2. Macro Name: Determines the name of the Macro.
@@ -28,18 +28,18 @@ A Mutable Macro Library can be opened by double clicking the asset from the cont
 >[!NOTE]
 >Inputs and Outputs are represented with pins. By clicking on the + button users will create new i/o variables. Once a variable has been created, users can set the name and the type of the variable.
 >
-><img width="700" alt="image" align="center" src="https://github.com/user-attachments/assets/030bd3f1-2e63-4f9e-a751-844486a0978f">
+><img width="700" alt="image" align="center" src="images/030bd3f1-2e63-4f9e-a751-844486a0978f.png">
 
 6. Input Node: This node will show the pins of the input variables.
 7. Output Node: This node will show the pins of the output variables
 
-    <img width="400" alt="image" align="center" src="https://github.com/user-attachments/assets/1d302e25-b307-4bd7-b9ee-4b3b2e1b71f2">
+    <img width="400" alt="image" align="center" src="images/1d302e25-b307-4bd7-b9ee-4b3b2e1b71f2.png">
 
 Users can instantiate a Mutable Macro in a Customizable Object graph using the new node Mutable Macro Instance. Users can specify a Macro Library asset and the Macro to instantiate in the Node’s details panel.
 
-![image](https://github.com/user-attachments/assets/7771ad9d-a7e0-4afb-bb2a-526563fd11f4)
+![image](images/7771ad9d-a7e0-4afb-bb2a-526563fd11f4.png)
 
-![image](https://github.com/user-attachments/assets/0e1b5d8c-27ea-411f-89e1-4a86e4b84a96)
+![image](images/0e1b5d8c-27ea-411f-89e1-4a86e4b84a96.png)
 
 ## What is supported
 * Create Component Nodes.

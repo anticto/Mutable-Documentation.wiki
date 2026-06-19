@@ -6,8 +6,8 @@ To use multiple UV channels inside Mutable, the material graph and the Customiza
 
 Textures must be declared as texture parameters inside the material graph to be accessible. Texture parameters should have a valid UV channel, which can be set in the material graph and the Mesh Section node. Some nodes need to be set up accordingly.
 
-<img width="140" alt="image" src="https://github.com/user-attachments/assets/be1e7044-69e3-440b-aceb-07c1d93813ac">
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/8d86a4e5-af37-45ee-9ef0-ca6bd5dc25fa">
+<img width="140" alt="image" src="images/be1e7044-69e3-440b-aceb-07c1d93813ac.png">
+<img width="400" alt="image" src="images/8d86a4e5-af37-45ee-9ef0-ca6bd5dc25fa.png">
 
 Below, you will find the list of the nodes that can interact with different or multiple UV channels and an overview of how they do it.
 

@@ -3,7 +3,7 @@
 
 ---
 
-<img width="144" alt="image" src="https://github.com/user-attachments/assets/a4e60eb7-f7b5-41cb-977f-d94c8df34d9e">
+<img width="144" alt="image" src="images/a4e60eb7-f7b5-41cb-977f-d94c8df34d9e.png">
 
 ## Function
 
@@ -17,7 +17,7 @@ Fine grained mesh clipping in texture space.
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="394" alt="image" src="https://github.com/user-attachments/assets/9519f883-93c5-4938-a008-f4f07be611f0">
+<img width="394" alt="image" src="images/9519f883-93c5-4938-a008-f4f07be611f0.png">
 
 **UVChannel for Mask:** UV Channel to use to create check the geometry against the mask texture.
 

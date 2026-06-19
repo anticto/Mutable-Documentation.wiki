@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fe30766a-cd48-480a-b1a0-926529b411bd" />
+<img width="100%" alt="image" src="images/603514677-fe30766a-cd48-480a-b1a0-926529b411bd.png" />
 
 Similar to [Skeletal Mesh Morph](Skeletal-Mesh), bake a specified morph into a Mesh.
 

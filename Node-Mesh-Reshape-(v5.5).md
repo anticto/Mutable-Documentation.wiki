@@ -5,7 +5,7 @@
 
 ⚠️**EXPERIMENTAL**⚠️
 
-<img width="154" alt="image" src="https://github.com/user-attachments/assets/fcd72cc1-0db4-4429-99f7-fe5ef4b70f9d">
+<img width="154" alt="image" src="images/fcd72cc1-0db4-4429-99f7-fe5ef4b70f9d.png">
 
 ## Function
 
@@ -35,7 +35,7 @@ reuse it for all other body shapes.
 
 ## Options
 
-![image](https://github.com/user-attachments/assets/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5)
+![image](images/611c3ee9-ff42-41fc-b1d2-22b8359ca3b5.png)
 
 In the node properties panel a selection of what will affect can be specified. Vertices,
 skeleton bones and physics bodies.  In addition, a selection of which bones and

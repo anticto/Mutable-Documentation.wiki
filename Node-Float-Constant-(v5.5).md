@@ -3,7 +3,7 @@
 
 ---
 
-![image](https://github.com/user-attachments/assets/510e5ff8-0ef5-45e9-8a11-0d93a7a441d1)
+![image](images/510e5ff8-0ef5-45e9-8a11-0d93a7a441d1.png)
 
 ## Function
 Define a constant floating point value that cannot be changed at runtime.
@@ -13,7 +13,7 @@ Apply a morph allowing only for predefined set values.
 
 ## Node Properties
 
-![image](https://github.com/user-attachments/assets/8edb9b1e-0c21-4212-a9e4-78066b18d9db)
+![image](images/8edb9b1e-0c21-4212-a9e4-78066b18d9db.png)
 
 **Value:** Constant floating point numeric value stored in this node.
 

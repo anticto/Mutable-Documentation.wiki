@@ -3,7 +3,7 @@
 
 ---
 
-<img width="139" alt="image" src="https://github.com/user-attachments/assets/2bc3740b-2ec5-40fb-9b46-081226dcb46c">
+<img width="139" alt="image" src="images/2bc3740b-2ec5-40fb-9b46-081226dcb46c.png">
 
 ***
 
@@ -21,7 +21,7 @@ Define a projector with a fixed transform but with modifiable contents, like the
 
 ## Node Properties
 
-<img width="341" alt="image" src="https://github.com/user-attachments/assets/eaec5e1a-8996-4f37-a2c8-5aa3c5032bb6">
+<img width="341" alt="image" src="images/eaec5e1a-8996-4f37-a2c8-5aa3c5032bb6.png">
 
 * **Copy **(button)**:** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -40,7 +40,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 ***
 
-<img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
+<img width="658" alt="image" src="images/35cf056b-e899-47ca-9a1e-402db88e7ecc.png">
 
 **(red 3D gizmo):** Used to define the projector transformation: location, rotation and scale.
 

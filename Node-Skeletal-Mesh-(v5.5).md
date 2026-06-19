@@ -4,7 +4,7 @@
 ---
 
 
-<img width="281" alt="image" src="https://github.com/user-attachments/assets/24a8d8d0-b627-4dd3-886b-dff4458283e8">
+<img width="281" alt="image" src="images/24a8d8d0-b627-4dd3-886b-dff4458283e8.png">
 
 
 ## Function
@@ -17,7 +17,7 @@ Define a remove or a clip mesh volume, like removing the scalp geometry when the
 
 ## Node Properties
 
-<img width="398" alt="image" src="https://github.com/user-attachments/assets/b6f686c6-7a84-471d-b6c7-fbda43b65d37">
+<img width="398" alt="image" src="images/b6f686c6-7a84-471d-b6c7-fbda43b65d37.png">
 
 **Skeletal Mesh:** Skeletal mesh asset to expose to the graph.
 

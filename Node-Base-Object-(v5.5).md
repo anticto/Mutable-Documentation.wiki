@@ -3,7 +3,7 @@
 
 ---
 
-<img width="94" alt="image" src="https://github.com/user-attachments/assets/1dc24606-8e09-4d47-a80b-ca617d8756f0">
+<img width="94" alt="image" src="images/1dc24606-8e09-4d47-a80b-ca617d8756f0.png">
 
 ## Function
 
@@ -13,9 +13,9 @@ The root of the asset can be the root of the entire object, or it can be linked 
 
 ## Node Properties
 
-<img width="392" alt="image" src="https://github.com/user-attachments/assets/5bd54134-bcce-4688-b65f-7c998aa1c0e2">
+<img width="392" alt="image" src="images/5bd54134-bcce-4688-b65f-7c998aa1c0e2.png">
 
-<img width="397" alt="image" src="https://github.com/user-attachments/assets/f26dbcb5-3c65-4fe0-a7eb-0d1dd92d0d50">
+<img width="397" alt="image" src="images/f26dbcb5-3c65-4fe0-a7eb-0d1dd92d0d50.png">
 
 * **Object Name**: Name of this Customizable Object root.
 

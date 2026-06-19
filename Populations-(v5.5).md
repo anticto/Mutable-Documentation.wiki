@@ -12,7 +12,7 @@ Within Populations Editor you can control randomness to create endless variation
 This plugin is offered as an example on how to generate population with Mutable. This is something very specific for each project, and this can be used as a template to create your own system.
 # Customizable Objects, Classes and Populations
 
-![image](https://user-images.githubusercontent.com/7405808/227283506-cb8cd7f9-3646-4be5-bc3b-88ce3ccc16ef.png)
+![image](images/227283506-cb8cd7f9-3646-4be5-bc3b-88ce3ccc16ef.png)
 
 **Mutable Populations** generate random [Customizable Object Instances](Basic-Concepts-(v5.5)#customizable-object-instance) based on their internal configuration, which consists of [Population Classes](Populations-(v5.5)#population-class) and relative chances to appear.
 
@@ -27,7 +27,7 @@ Each Characteristic is a range of what are acceptable options for one Parameter 
 
 You can create Customizable Population Classes from the Content Browser Add New menu:
 
-![image](https://user-images.githubusercontent.com/7405808/227283581-c552dc55-e1e7-4879-a145-6e52c37f67b5.png)
+![image](images/227283581-c552dc55-e1e7-4879-a145-6e52c37f67b5.png)
 
 # Population
 
@@ -37,7 +37,7 @@ This allows a single Population to create Customizable Object Instances from mul
 
 You can create Customizable Populations from the Content Browser Add New menu:
 
-![image](https://user-images.githubusercontent.com/7405808/227283638-20d61d67-a0bc-4fd4-8835-49bbef500118.png)
+![image](images/227283638-20d61d67-a0bc-4fd4-8835-49bbef500118.png)
 
 Its Customizable Object Instance generation algorithm is updated each time the Population or the Population Class are saved, using the Parameters from the Customizable Objects of each Population Class at that time. It's also updated when the project is packaged, so it's ensured to be up to date.
 
@@ -45,7 +45,7 @@ Its Customizable Object Instance generation algorithm is updated each time the P
 
 # Population Class Editor
 
-![image](https://user-images.githubusercontent.com/7405808/227283702-7754f100-da5e-4635-bcea-5f2ef59f95b9.png)
+![image](images/227283702-7754f100-da5e-4635-bcea-5f2ef59f95b9.png)
 
 The left panel edits the Population Class. It's used to:
 
@@ -90,7 +90,7 @@ To generate random Customizable Object Instances at runtime, you can use the fun
 Tags are created on the tag manager text box. Tags are designed to be assigned to each of the options of an enum Parameter individually.
 Then, they are used to indicate that certain Parameter options should be found or not on Population Classes. That is done by allowlisting and denylisting those Tags. This is defined later in this section, with a truth table at the end. So, you can understand them as a way to filter what parameters get used or not by the Population Class.
 
-![image](https://user-images.githubusercontent.com/7405808/227283766-3d7c4469-b11b-48ba-9d71-bfa6a7d059d1.png)
+![image](images/227283766-3d7c4469-b11b-48ba-9d71-bfa6a7d059d1.png)
 
 To use a Tag, it first has to be created (4), then assigned to some Parameter options (6) (5), and finally used on allowlists and/or denylists either globally (3) and/or on a Constraint that affects a single Parameter (2).
 

@@ -11,7 +11,7 @@ regular morph targets to the generated meshes.
 This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
-![image](https://github.com/user-attachments/assets/2d520025-e0c1-4588-b07d-c0a2c3052928)
+![image](images/2d520025-e0c1-4588-b07d-c0a2c3052928.png)
 
 Once enabled, any selected morph target present in a skeletal mesh participating of a
 generated mutable skeletal mesh will be added to that mesh. If a morph target is present with
@@ -26,7 +26,7 @@ The simples way to select which morphs targets need to be considered is in the
 SkeletalMesh node.  In the Node's properties view, a list of all morphs targets
 found in the SkeletalMesh is shown.  There individual or all morph targets can
 be selected.
-![Screenshot 2024-09-09 103013](https://github.com/user-attachments/assets/3702bc39-14ce-432c-a50e-cccbb1d145dc)
+![Screenshot 2024-09-09 103013](images/3702bc39-14ce-432c-a50e-cccbb1d145dc.png)
 
 
 ### Tables
@@ -53,7 +53,7 @@ The skeletal mesh override value always has preference over the morph target
 override, so if a mesh does not need to override the morph target then the mesh
 name should not be in the list.
 
-![image](https://github.com/user-attachments/assets/a477fb8f-73a4-49a7-a492-839fd29b57ab)
+![image](images/a477fb8f-73a4-49a7-a492-839fd29b57ab.png)
 
 
 ## Additional considerations

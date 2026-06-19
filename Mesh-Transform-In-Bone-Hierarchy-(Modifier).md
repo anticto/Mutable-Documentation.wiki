@@ -1,4 +1,4 @@
 > [!WARNING]
 > This documentation page is still work in progress.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6eaf27b5-6f6b-432c-ba0d-722505cd3fcc" />
+<img width="100%" alt="image" src="images/604054649-6eaf27b5-6f6b-432c-ba0d-722505cd3fcc.png" />

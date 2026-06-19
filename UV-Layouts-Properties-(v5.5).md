@@ -15,7 +15,7 @@ Each Mesh Section may have several UV channels used in the materials, usually fo
 
 These properties appear in the [Skeletal Mesh Node](Node-Skeletal-Mesh-(v5.5)) and the [Table Node](Node-Table-(v5.5)) for each available layout in each mesh section represented by the nodes.
 
-<img width="635" alt="image" src="https://github.com/user-attachments/assets/33adb23d-2d86-49a7-9f8c-2f2bbfb43810">
+<img width="635" alt="image" src="images/33adb23d-2d86-49a7-9f8c-2f2bbfb43810.png">
 
 * **Mesh Section** is used to select which of the mesh sections in the node mesh you want to set the properties for. The Mesh section includes the LOD, and the Mesh Section's material name. Additionally, in the Table node it is necessary to select between there may be several meshes in different columns of the table. Meshes in different rows will all have the same texture layout properties.
 
@@ -59,7 +59,7 @@ The view can be zoomed with the mouse wheel, and panned by pressing the middle m
 
 The context button on the selected blocks has options to delete or duplicate them.
 
-<img width="616" alt="image" src="https://github.com/user-attachments/assets/aac72e5c-1aeb-482c-b7ab-91601178260f">
+<img width="616" alt="image" src="images/aac72e5c-1aeb-482c-b7ab-91601178260f.png">
 
 ## Advanced properties
 

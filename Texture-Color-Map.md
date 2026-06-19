@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/479ab39d-0203-4ba1-b453-88dab59e0f4d" />
+<img width="100%" alt="image" src="images/604052890-479ab39d-0203-4ba1-b453-88dab59e0f4d.png" />
 
 Recolors the Base texture by looking each pixel value up in the Map gradient.
 

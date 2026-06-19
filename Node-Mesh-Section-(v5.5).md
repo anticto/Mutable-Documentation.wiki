@@ -3,7 +3,7 @@
 
 ---
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/a8612499-d2d5-4a16-a8b3-6a391b24ef1e)
+![image](images/a8612499-d2d5-4a16-a8b3-6a391b24ef1e.png)
 
 
 ## Function
@@ -20,7 +20,7 @@ Modify scalar or vector parameters of a material, like globally increasing the s
 
 ## Node Properties
 
-<img align="left" src="https://github.com/anticto/Mutable-Documentation/assets/7405808/bdb4242d-680f-4ab9-8ad7-31a8e769532e">
+<img align="left" src="images/bdb4242d-680f-4ab9-8ad7-31a8e769532e.png">
 
 **Material:** Material asset to be applied to the mesh section. It's parameters will be offered as input pins to allow customization.
 
@@ -61,4 +61,4 @@ The search box allows filtering parameters by name. The "Show All" and "Hide All
 
 ## Final texture properties taken from the reference texture
 
-![image](https://github.com/anticto/Mutable-Documentation/assets/7405808/c8b2127c-7475-4d38-b017-f5caad6e5d8e)
+![image](images/c8b2127c-7475-4d38-b017-f5caad6e5d8e.png)

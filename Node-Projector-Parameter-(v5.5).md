@@ -3,7 +3,7 @@
 
 ---
 
-<img width="129" alt="image" src="https://github.com/user-attachments/assets/7aa0ff20-89a0-4125-ae04-37f5a444bde0">
+<img width="129" alt="image" src="images/7aa0ff20-89a0-4125-ae04-37f5a444bde0.png">
 
 ***
 
@@ -21,7 +21,7 @@ Put a tattoo on a character or a decal on a jacket allowing the player to choose
 
 ## Node Properties
 
-<img width="342" alt="image" src="https://github.com/user-attachments/assets/ac5f0b54-271f-45b3-ac71-d36d1442c4a4">
+<img width="342" alt="image" src="images/ac5f0b54-271f-45b3-ac71-d36d1442c4a4.png">
 
 **Copy **(button)**:** Utility for copying the current transform seen in the Preview Instance Viewport. Useful for applying the same transform to different projectors or to manually save a copy of the current transform before trying some new location.
 
@@ -42,7 +42,7 @@ Cylindrical projectors are intended to use as wrap around elongated sections of 
 
 ***
 
-<img width="658" alt="image" src="https://github.com/user-attachments/assets/35cf056b-e899-47ca-9a1e-402db88e7ecc">
+<img width="658" alt="image" src="images/35cf056b-e899-47ca-9a1e-402db88e7ecc.png">
 
 **(red 3D gizmo):** Used to define the projector default transformation: location, rotation and scale.
 

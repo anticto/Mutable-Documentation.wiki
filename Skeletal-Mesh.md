@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7d919944-78a5-4bbe-896e-a930c281467a" />
+<img width="100%" alt="image" src="images/603507474-7d919944-78a5-4bbe-896e-a930c281467a.png" />
 
 Defines a constant Skeletal Mesh.
 

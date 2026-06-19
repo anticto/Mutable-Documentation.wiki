@@ -1,3 +1,3 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fc5d775a-aca2-45e4-989f-e5aac902bb5b" />
+<img width="100%" alt="image" src="images/603503243-fc5d775a-aca2-45e4-989f-e5aac902bb5b.png" />
 
 Make use of a value defined by a [Export Pin](Export-Pin).

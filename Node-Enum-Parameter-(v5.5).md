@@ -3,7 +3,7 @@
 
 ---
 
-<img width="148" alt="image" src="https://github.com/user-attachments/assets/ceba0d46-6c52-4fcd-a92b-63ef9d8c241d">
+<img width="148" alt="image" src="images/ceba0d46-6c52-4fcd-a92b-63ef9d8c241d.png">
 
 ## Function
 
@@ -16,7 +16,7 @@ Offer many different cybernetic implants to the ear area of a character, changin
 
 ## Node Properties
 
-<img width="397" alt="image" src="https://github.com/user-attachments/assets/dab3d7c0-9b94-490c-89d6-b00d7eafd75a">
+<img width="397" alt="image" src="images/dab3d7c0-9b94-490c-89d6-b00d7eafd75a.png">
 
 **Default Index:** Option selected by default, when none has been explicitly chosen. It refers to an index in the Values array below.
 
