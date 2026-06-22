@@ -3,7 +3,7 @@
 
 ---
 
-<img width="214" alt="image" src="images/19ff6f54-9be8-4799-970d-d0713e00ef0d.png">
+<img width="214" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/19ff6f54-9be8-4799-970d-d0713e00ef0d.png">
 
 ## Function
 
@@ -19,7 +19,7 @@ Add wrinkles to make an aged face.
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="385" alt="image" src="images/9db6726a-2039-42df-9d0f-bc38c0a4c9b9.png">
+<img width="385" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/9db6726a-2039-42df-9d0f-bc38c0a4c9b9.png">
 
 **Reference Material:** The reference material that determines the parameters that can be edited. One texture pin and one mask pin is exposed per texture parameter that the material has. It is usually the same material used by the Mesh Sections being edited.
 

@@ -4,7 +4,7 @@
 ---
 
 
-<img width="143" alt="image" src="images/38bcd5f5-4946-4681-b153-c1b56d65c65a.png">
+<img width="143" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/38bcd5f5-4946-4681-b153-c1b56d65c65a.png">
 
 ## Function
 Remove all the geometry in the chosen UV layout blocks from a mesh section.
@@ -17,7 +17,7 @@ Avoid clipping problems with hidden geometry in assets that have been designed f
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="images/0cd18ced-12ca-454a-91cd-0c66717a7cee.png">
+<img width="395" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/0cd18ced-12ca-454a-91cd-0c66717a7cee.png">
 
 **Edit UV Channel:** UV Channel to use to create the blocks to remove mesh.
 

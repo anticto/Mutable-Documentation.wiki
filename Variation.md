@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/603496160-6ae06fa8-654d-43b4-875f-d171a8313af7.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603496160-6ae06fa8-654d-43b4-875f-d171a8313af7.png" />
 
 Outputs one of several input values depending on which [tags](Basic-Concepts#object-interactions) are currently active.
 

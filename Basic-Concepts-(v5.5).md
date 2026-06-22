@@ -5,7 +5,7 @@
 
 # Assets and Actors
 
-![Mutable-Basic](images/226857549-197f38aa-3ebb-4a69-984b-cc1325cbff26.jpg)
+![Mutable-Basic](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/226857549-197f38aa-3ebb-4a69-984b-cc1325cbff26.jpg)
 
 The diagram above shows the different concepts used for character customization and their relation. The system main concepts are CustomizableObject assets, CustomizableObjectInstance assets, and Unreal Actors with special components using these assets.
 
@@ -14,7 +14,7 @@ This is a new type of asset added to Unreal Engine. It represents an object that
 
 You can create CustomizableObjects from the Content Browser **Add New** menu:
 
-<img width="476" alt="image" src="images/4f5d803a-e480-477c-a803-e54ae998e3cf.png">
+<img width="476" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4f5d803a-e480-477c-a803-e54ae998e3cf.png">
 
 
 ## Parameters
@@ -31,7 +31,7 @@ This is a new type of asset added to Unreal Engine. It represents an instance of
 
 To create an instance asset from a Customizable Object, you can right-click the Customizable Object in the Content Browser and select 'Create New Instance'.
 
-<img width="575" alt="image" src="images/af4df69a-abd7-4c3e-8d97-62e451c6be4d.png">
+<img width="575" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/af4df69a-abd7-4c3e-8d97-62e451c6be4d.png">
 
 # Editors
 
@@ -43,7 +43,7 @@ To open it, just double-click on any CustomizableObject asset in the Content Bro
 
 The main UI of the editor looks like this:
 
-<img width="1548" alt="image" src="images/d0cc2239-6f76-4a48-b98f-54d5309dbb93.png">
+<img width="1548" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/d0cc2239-6f76-4a48-b98f-54d5309dbb93.png">
 
 The main panels of this interface are:
 * **Source Graph** : It contains the diagram of nodes that define this CustomizableObject structure, including its LODs, mesh sections, meshes, textures, parameters and effects that connect them all.
@@ -64,7 +64,7 @@ The editor contains its own tool bar with the following elements:
 
 This is the editor used to view and modify CustomizableObjectInstances. It has only two panels that mimic the Preview panels in the Customizable Object Editor above.
 
-<img width="1178" alt="image" src="images/23c3378a-b50a-4fc6-929c-28bdf8fb5daf.png">
+<img width="1178" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/23c3378a-b50a-4fc6-929c-28bdf8fb5daf.png">
 
 
 # Object Hierarchy
@@ -87,7 +87,7 @@ The children of an object can be organized in Groups. The Groups define the logi
 
 Two child objects connected through a Group:
 
-<img width="1478" alt="image" src="images/f5642712-e665-4cf9-9d99-27ce22aea228.png">
+<img width="1478" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/f5642712-e665-4cf9-9d99-27ce22aea228.png">
 
 Each Group has a Group Type which can be one of the followings:
 - **Toggle:** the child objects appear as toggleable options.

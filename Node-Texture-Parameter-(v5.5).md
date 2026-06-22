@@ -5,7 +5,7 @@
 
 ⚠️**EXPERIMENTAL**⚠️
 
-![image](images/e572df2e-4cf9-4c1e-9e88-5139c00cb5c7.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e572df2e-4cf9-4c1e-9e88-5139c00cb5c7.png)
 
 ***
 
@@ -27,7 +27,7 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 ## Node Properties
 
-<img width="398" alt="image" src="images/265766f9-9f19-4ca2-9d78-0400d9845add.png">
+<img width="398" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/265766f9-9f19-4ca2-9d78-0400d9845add.png">
 
 * **Default Value:** Texture that is used while there's none explicitly set.
 
@@ -53,4 +53,4 @@ Allow the character to use game-created textures as custom clan emblem in releva
 
 In the editor, you can specify texture options values by using the Texture Parameter Declaration. Once declared you will see them in the usual Instance Parameters.
 
-![image](images/5b7cd856-8ed8-492a-aa7e-60d66d59315f.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/5b7cd856-8ed8-492a-aa7e-60d66d59315f.png)

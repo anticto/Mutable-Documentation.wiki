@@ -3,7 +3,7 @@
 
 ---
 
-<img width="200" alt="image" src="images/ba3a958a-4060-4b3b-87f3-35a509895335.png">
+<img width="200" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/ba3a958a-4060-4b3b-87f3-35a509895335.png">
 
 ⚠️**EXPERIMENTAL**⚠️
 
@@ -11,7 +11,7 @@
 This node instantiate a Macro from a [Mutable Macro Library](Mutable-Macro-Library-(v5.5)) asset.
 
 ## Node Properties
-<img width="500" alt="image" src="images/abb7bfc0-7235-4dde-a1d5-bbd3724827b5.png">
+<img width="500" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/abb7bfc0-7235-4dde-a1d5-bbd3724827b5.png">
 
 * **Parent Macro Library:** Mutable Macro Library asset where is located the Macro that will be instantiated.
 * **Parent Macro:** Name of the Macro that will be instantiated.

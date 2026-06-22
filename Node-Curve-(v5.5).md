@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/e4d3200b-eb94-49d2-89fd-2bfe458573f4.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e4d3200b-eb94-49d2-89fd-2bfe458573f4.png)
 
 ## Function
 
@@ -15,7 +15,7 @@ Control several morphs from a single float parameter at the same time with an ar
 
 ## Node Properties
 
-![image](images/0630b8ca-4d80-41b0-8551-5eb4315ccd5c.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/0630b8ca-4d80-41b0-8551-5eb4315ccd5c.png)
 
 **Curve Asset:** Curve asset from which the values are sampled. There will be one output per curve in this asset.
 

@@ -1,6 +1,6 @@
 # Assets and Actors
 
-![Mutable-Basic](images/226857549-197f38aa-3ebb-4a69-984b-cc1325cbff26.jpg)
+![Mutable-Basic](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/226857549-197f38aa-3ebb-4a69-984b-cc1325cbff26.jpg)
 
 The diagram above shows the different assets used for a customization and their relation. The main assets are **Customizable Object**, **Customizable Object Instance**, and **Actors**.
 
@@ -9,7 +9,7 @@ A Customizable Object is the blueprint of the customization. It defines what can
 
 You can create Customizable Objects from the Content Browser **Add New** menu:
 
-<img width="476" alt="image" src="images/4f5d803a-e480-477c-a803-e54ae998e3cf.png">
+<img width="476" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4f5d803a-e480-477c-a803-e54ae998e3cf.png">
 
 
 ### Parameters
@@ -28,7 +28,7 @@ To create an instance asset from a Customizable Object, you can right-click the 
 
 To create a new Actor, simply drag and drop the Customizable Object Instance into the world.
 
-<img width="575" alt="image" src="images/af4df69a-abd7-4c3e-8d97-62e451c6be4d.png">
+<img width="575" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/af4df69a-abd7-4c3e-8d97-62e451c6be4d.png">
 
 # Customizable Object Editor
 
@@ -47,7 +47,7 @@ The editor contains its own tool bar with the following elements:
 * **Texture Memory Analyzer**: Opens a tool panel that will show the generated textures and their details.
 * **Performance Analyzer**: Opens a tool that lets you benchmark the current Customizable Object by generating many random Instances while monitoring their performance.
 
-<img width="100%" alt="image" src="images/603480841-68b07679-38b4-49b7-bb49-025fc8a2d8fd.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603480841-68b07679-38b4-49b7-bb49-025fc8a2d8fd.png" />
 
 ## Splitting the Graph
 Mutable allows you to split the graph into multiple assets. You can split it by using:

@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/575b2b41-91ec-4ef9-9a81-d3ab7777a491.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/575b2b41-91ec-4ef9-9a81-d3ab7777a491.png)
 
 ***
 
@@ -21,7 +21,7 @@ Smoothly change between textures, for instance to let the user customize the cha
 
 ## Node Properties
 
-![image](images/4653a9a1-85aa-44f4-a3d5-6fa40275c50d.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4653a9a1-85aa-44f4-a3d5-6fa40275c50d.png)
 
 **Num Tagets:** Number of textures between which the interpolation takes place.
 

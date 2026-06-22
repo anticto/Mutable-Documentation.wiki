@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/603518242-a509b7b4-1568-476c-9ee8-ed21a94654da.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603518242-a509b7b4-1568-476c-9ee8-ed21a94654da.png" />
 
 Defines a Skeletal Mesh Mesh Section: Mesh + Material. A Material can be set using the input pin or directly in the Details panel. When using Material Parameter pins, this node acts as a [Material Modify](Material-Modify) node.
 

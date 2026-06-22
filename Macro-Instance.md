@@ -1,4 +1,4 @@
-<img width="100%" src="images/604090331-84dcbd8b-77b3-487a-b10e-74e32587663d.png" />
+<img width="100%" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/604090331-84dcbd8b-77b3-487a-b10e-74e32587663d.png" />
 
 Instantiates a Macro from a Macro Library asset, letting you reuse the same sub-graph in multiple places.
 

@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/603504937-cc865208-5184-4a38-8636-4f9b87960cfb.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603504937-cc865208-5184-4a38-8636-4f9b87960cfb.png" />
 
 When using this node in conjunction with [Child Object](Child-Object) node, they act as a [Switch](Switch) node. The **Group Type** defines how the different Child Object nodes can be activated:
 

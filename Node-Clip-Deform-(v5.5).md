@@ -5,7 +5,7 @@
 
 ⚠️**EXPERIMENTAL**⚠️
 
-<img width="151" alt="image" src="images/3787845e-12eb-4562-8e1b-9951d07ea4db.png">
+<img width="151" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/3787845e-12eb-4562-8e1b-9951d07ea4db.png">
 
 ## Function
   
@@ -21,7 +21,7 @@ This node can be used to tuck clothing garments into others and clip the unseen 
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="395" alt="image" src="images/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b.png">
+<img width="395" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/81fabadc-3c51-46fb-9aa1-2e8e16c2f72b.png">
 
 **Binding Method**: It allows to choose the mesh to shape bind method. Depending on the characteristics of the shapes and meshes different binding methods will work better, three are provided. 
 * **Closest Project** : Attaches to the closes clip shape face but uses the normals of this face to project the point on to the surface.

@@ -20,5 +20,5 @@ Clothing assets may have configurations that control some simulation properties 
 
 Generated clothing simulation meshes can be visualized in the Customizable Object Editor preview.
 
-![image](images/4f05e5ea-4cb6-4215-95a9-439516dd7e19.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4f05e5ea-4cb6-4215-95a9-439516dd7e19.png)
 

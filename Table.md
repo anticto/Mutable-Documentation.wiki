@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/603501051-86a5298c-5d09-4a64-93c9-071a7d44a9b3.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603501051-86a5298c-5d09-4a64-93c9-071a7d44a9b3.png" />
 
 Automatically exposes a new option parameter where each option is a row of a Data Table. All pins act as a [Switch](Switch) node controlled by an automatically generated [Enum Parameter](Enum-Parameter).
 

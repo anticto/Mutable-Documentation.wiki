@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/603510915-e95ce009-5862-4e59-a6dd-dda9fcde1056.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/603510915-e95ce009-5862-4e59-a6dd-dda9fcde1056.png" />
 
 Removes the part of a Skeletal Mesh that is completely enclosed in a mesh volume. The Skeletal Mesh to modify is provided through the **Base Skeletal Mesh** input, and the enclosing volume through the **Clip Skeletal Mesh** input.
 

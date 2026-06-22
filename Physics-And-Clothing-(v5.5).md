@@ -15,7 +15,7 @@ support for PhysicsAsset merging.  This is an opt-in option that can be enabled
 in the CutsomizableObject compilation options.  Go to the Object Properties
 tab, Compile Options section and check Enable Physics Asset Merging.
 
-![image](images/e2a3d118-60c6-47b0-9cb6-fc55f1edaa56.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e2a3d118-60c6-47b0-9cb6-fc55f1edaa56.png)
 
 
 When enabled, different PhysicsAsset coming form the meshes
@@ -50,7 +50,7 @@ This feature needs to be enabled per CutomizableObject in its compilation
 options. Go to the Object Properties tab -> Compile Options -> Enable Real Time
 Morph Targets.
 
-![image](images/d47f7ed4-9708-4f5c-b999-2dfc6e31c969.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/d47f7ed4-9708-4f5c-b999-2dfc6e31c969.png)
 
 Once enabled, if a skeletal mesh section has clothing assets attached and
 participates of the final generated mutable mesh, the simulation data will be
@@ -66,7 +66,7 @@ These are assumed to be the same for all skeletal meshes involved in a Customiza
 If multiple shared configurations are found, the first one will be used. 
 
 Generated clothing simulation meshes can be visualized using the Customizable Object preview, in the Character menu, selecting the Physical Mesh visualization option. If a more detailed visualization is needed using the regular skeletal mesh viewer is recommended. 
-![image](images/4f05e5ea-4cb6-4215-95a9-439516dd7e19.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4f05e5ea-4cb6-4215-95a9-439516dd7e19.png)
 
 ## Current limitations
 

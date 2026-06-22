@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/607890076-ab25afd1-5974-4d6e-9191-37c075531815.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/607890076-ab25afd1-5974-4d6e-9191-37c075531815.png" />
 
 Modifiers are a type of node that applies its effect to a number of other nodes in the entire graph structure. Modifiers can merge Mesh Sections, clip geometry, etc. The way to decide what other nodes are affected, is by using *Tags*. They type of node that can be affected by a Modifier dependes on the type of modifier, but it is basically [Mesh Section Nodes](Mesh-Section).
 

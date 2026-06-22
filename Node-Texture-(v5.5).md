@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/431dcbaf-5ecc-4081-96ed-4632c3e0a36f.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/431dcbaf-5ecc-4081-96ed-4632c3e0a36f.png)
 
 ***
 
@@ -23,7 +23,7 @@ Define a mask to restrict other modifications.
 
 ## Node Properties
 
-![image](images/43da951f-f5e5-47ea-a26e-a7373182b101.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/43da951f-f5e5-47ea-a26e-a7373182b101.png)
 
 **Texture:** The original Texture asset that will be this node's source art.
 

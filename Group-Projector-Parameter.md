@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/604053671-657f2a31-a20e-4a97-9453-6ea614f5eaa5.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/604053671-657f2a31-a20e-4a97-9453-6ea614f5eaa5.png" />
 
 Similar to a [Projector Parameter](Projector-Parameter) node, projects many Textures into existing Material Texture Parameters. It only affects Material Texture Parameters below a [Object Group](Object-Group) node.
 

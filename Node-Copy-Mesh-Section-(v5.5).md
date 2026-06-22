@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/e960eca2-e9ae-4f68-b139-71074e075827.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e960eca2-e9ae-4f68-b139-71074e075827.png)
 
 ***
 

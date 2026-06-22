@@ -43,7 +43,7 @@ The maximum size of Mutable files can be set per object in the compilation optio
 
 The downside is that it has worse integration with some UE features. Content on demand and optional bulk data files are not supported.
 
-![packaging](images/55c889f1-292e-46e7-93ab-2e0cfd4f9995.png)
+![packaging](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/55c889f1-292e-46e7-93ab-2e0cfd4f9995.png)
 
 ## Embedded BulkData
 

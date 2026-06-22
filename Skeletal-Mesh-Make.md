@@ -1,4 +1,4 @@
-<img width="100%" src="images/604091003-52fca00a-179f-42d0-9991-ab35a58b16c0.png" />
+<img width="100%" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/604091003-52fca00a-179f-42d0-9991-ab35a58b16c0.png" />
 
 
 Builds a Mutable Skeletal Mesh from Mesh Sections. Each input pin represents a LOD and takes that LOD's Mesh Sections; use the **+** button to add more LOD inputs. The assembled Skeletal Mesh is provided on the output.

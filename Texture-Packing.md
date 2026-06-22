@@ -1,4 +1,4 @@
-<img width="635" alt="image" src="images/33adb23d-2d86-49a7-9f8c-2f2bbfb43810.png">
+<img width="635" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/33adb23d-2d86-49a7-9f8c-2f2bbfb43810.png">
 
 Mutable can also do Texture Packing. When set to do so, Mutable modifies not only Textures but also Skeletal Mesh UVs. This packing is done at runtime, and it can reorder existing blocks, remove unused blocks, or even add new ones.
 

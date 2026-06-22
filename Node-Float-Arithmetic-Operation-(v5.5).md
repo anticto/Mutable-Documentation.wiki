@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/edcfbe68-0d14-4d99-baf2-907b5a5f84af.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/edcfbe68-0d14-4d99-baf2-907b5a5f84af.png)
 
 ***
 
@@ -21,7 +21,7 @@ Transform input float parameters to values useful for customization.
 
 ## Node Properties
 
-<img align="left" src="images/e7bc6687-118b-487b-96bc-e1fe9152557a.png">
+<img align="left" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e7bc6687-118b-487b-96bc-e1fe9152557a.png">
 
 (dropdown) 
 

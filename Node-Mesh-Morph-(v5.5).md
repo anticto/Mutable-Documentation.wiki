@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/b59d7c4a-4b11-464e-a87a-5fc2f8558a35.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/b59d7c4a-4b11-464e-a87a-5fc2f8558a35.png)
 
 ***
 
@@ -24,7 +24,7 @@ role of the base shape mesh and the target is the morphed mesh. A similar bone s
 ***
 
 ## Node Properties
-![image](images/5b1ae4e6-89b7-412d-8c39-bbb7d5eac12e.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/5b1ae4e6-89b7-412d-8c39-bbb7d5eac12e.png)
 
 **(Morph Targets dropdown):** Morph target from the input mesh that will be changed.
 

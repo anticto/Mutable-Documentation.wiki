@@ -3,7 +3,7 @@
 
 ---
 
-<img width="154" alt="image" src="images/465be31c-e474-45ac-aafc-ea8e5c244036.png">
+<img width="154" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/465be31c-e474-45ac-aafc-ea8e5c244036.png">
 
 ## Function
 Define one or multiple parameters that are a collection of Customizable Objects that share a mutual relationship: they either are exclusive from each other, at most one of them can be active, or at least one of them has to be, or any combination of them can be enabled, or they define object parts that will always be shown together.
@@ -15,7 +15,7 @@ Group all objects that use the same clothing "slot", like all the jackets, to on
 
 ## Node Properties
 
-<img width="395" alt="image" src="images/2fc22ced-d6f0-4f4e-bd6a-d1c2f7d8d81c.png">
+<img width="395" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/2fc22ced-d6f0-4f4e-bd6a-d1c2f7d8d81c.png">
 
 * **Group Name**: The name of this whole group of objects.
 

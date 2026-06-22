@@ -3,7 +3,7 @@
 
 ---
 
-<img width="206" alt="image" src="images/d2b9f0de-1454-47f6-9c99-8da23e084b94.png">
+<img width="206" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/d2b9f0de-1454-47f6-9c99-8da23e084b94.png">
 
 ## Function
 
@@ -17,7 +17,7 @@ Cut any of the geometry that passes a certain point with a graceful cutting line
 
 This node is a modifier and has all the [standard modifier properties](Node-Modifier-Properties-(v5.5)). In addition to that, this node has the following properties:
 
-<img width="397" alt="image" src="images/03a4fbb1-c494-423b-9042-716a251de6bb.png">
+<img width="397" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/03a4fbb1-c494-423b-9042-716a251de6bb.png">
 
 **Bone Name **(mesh bones dropdown)**:** Defines what bone the node works around. The mesh clip and morph will only modify mesh that receives influence from this bone.
 
@@ -53,7 +53,7 @@ The editor Preview window will show the planes and ellipse defined in the parame
 
 It represents the morphing plane location and rotation, and allows allows modification of its location and rotation. The plane defined is limitless, so its scale can't be changed: the node influence ends only when the mesh is not bound to the chosen bone. It also shows a red circle representing the cutting ellipse that defines the morph destination and the cutting plane, but its shape and distance from the morphing plane are modified through the Node Properties, not here.
 
-<img width="299" alt="image" src="images/f46e2e13-4436-481b-98c1-a6d9c82c23f9.png">
+<img width="299" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/f46e2e13-4436-481b-98c1-a6d9c82c23f9.png">
 
 ## Output Pins
 

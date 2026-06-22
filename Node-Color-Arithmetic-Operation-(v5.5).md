@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/5255d655-e2a3-4304-883d-d89a37c34ee1.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/5255d655-e2a3-4304-883d-d89a37c34ee1.png)
 
 ***
 
@@ -21,7 +21,7 @@ Combine two different masks into one, like adding a fraction of the roughness ma
 
 ## Node Properties
 
-<img align="left" src="images/e7bc6687-118b-487b-96bc-e1fe9152557a.png">
+<img align="left" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/e7bc6687-118b-487b-96bc-e1fe9152557a.png">
 
 (dropdown) 
 

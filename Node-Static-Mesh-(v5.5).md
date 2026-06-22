@@ -4,7 +4,7 @@
 ---
 
 
-<img width="157" alt="image" src="images/f72ebb58-2fec-477c-aed6-fadb9ec16a8b.png">
+<img width="157" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/f72ebb58-2fec-477c-aed6-fadb9ec16a8b.png">
 
 
 ## Function
@@ -16,7 +16,7 @@ Despite Mutable doesn't build static meshes, they can be used for some operation
 
 ## Node Properties
 
-<img width="393" alt="image" src="images/a83151d9-83c4-4cf1-9569-d8f458facbab.png">
+<img width="393" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/a83151d9-83c4-4cf1-9569-d8f458facbab.png">
 
 **Static Mesh:** Static mesh asset to expose to the graph.
 

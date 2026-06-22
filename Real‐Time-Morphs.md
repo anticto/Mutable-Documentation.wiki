@@ -12,4 +12,4 @@ name is present in the default Skeletal Mesh's list of morphs, then the
 morph is selected for all Skeletal Meshes in the table.
 * **Global Selection:** In addition to selecting morphs in each node, there is also a global override list. This list is located in the root [Base Object](Base-Object) node. This list allows you to override the enable or disable state of the given morph. Optionally a Skeletal Mesh can be set to further fine-tune the override.
 
-![image](images/a477fb8f-73a4-49a7-a492-839fd29b57ab.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/a477fb8f-73a4-49a7-a492-839fd29b57ab.png)

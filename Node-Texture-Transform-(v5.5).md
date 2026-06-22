@@ -3,7 +3,7 @@
 
 ---
 
-![image](images/9e6066a5-8000-4703-9ac6-0d8c30ee81d8.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/9e6066a5-8000-4703-9ac6-0d8c30ee81d8.png)
 
 ***
 
@@ -28,7 +28,7 @@ Allows the user to modify the Mutable texture's transform by changing its offset
 
 Bellow a simple example is presented where all three types of values are changed on an example texture. It may help you to get a practical understanding about how the node works and how to interact with it: 
 
-![image](images/f287d6fd-7da9-4cbd-9c8f-c3d270951bd0.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/f287d6fd-7da9-4cbd-9c8f-c3d270951bd0.png)
 
 (NOTE) Missing pixel data due to scaling, offsetting or rotating the texture is **automatically filled with tiled data** from the texture being worked on. Shown on the texture above on point 2 and 3.
 

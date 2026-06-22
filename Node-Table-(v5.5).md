@@ -4,7 +4,7 @@
 ---
 
 <p align="left">
-<img width="200" alt="image" src="images/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1.png">
+<img width="200" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/ef9f600a-c679-4b1a-9bdf-ce0ce76b18f1.png">
 </p align="left">
 
 ## Function
@@ -14,7 +14,7 @@ Automatically exposes a new option parameter where each option is a row of a Dat
 Generate multiple variations of a garment with a single node since this node allows to change meshes, textures and materials with a single parameter.
 
 ## Node Properties
-<img width = 550 src="images/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0.png">
+<img width = 550 src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/c4a73b54-09ee-4788-a8a4-ddc9e3d551d0.png">
 
 ### Table Properties:
 
@@ -73,7 +73,7 @@ Generate multiple variations of a garment with a single node since this node all
 This node will generate an output pin for each column of the Data Table asset selected on the node properties. The name of the pin will be the name of the column ("column name" + "information" for meshes).
 
 ## Supported variable types:
-<img align="right" height="600" alt="image" src="images/389c0765-297d-4d70-ac99-7ad42f9dda29.png">
+<img align="right" height="600" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/389c0765-297d-4d70-ac99-7ad42f9dda29.png">
 
 ### Assets that Generate Pins:
 A pin will be generated for each column of the provided Data Table.
@@ -107,12 +107,12 @@ There are two assets required to create a Table Node :
 
 * **UStruct:** This asset will determine the row structure and default values of our Data Table. Each variable of this Struct will generate a new column in our Data Table. Also, this asset allows us to select the Default Asset which helps to set similar properties between all the assets of the same column.
 
-![image8](images/88b09d65-bccc-4809-bbfa-ffcab6e50801.png)
+![image8](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/88b09d65-bccc-4809-bbfa-ffcab6e50801.png)
 
 * **UDataTable:** This asset will store all the asset of the different parameter options. Each column can represent a pin in our Table Node and each row an option for our objects. 
 >Check the node documentation to see which types of columns generate a pin.
 
-![image24](images/8802dd73-ffda-49ee-8bc0-e79aa65c6867.png)
+![image24](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/8802dd73-ffda-49ee-8bc0-e79aa65c6867.png)
 
 ### Structure Default Values: 
 If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ users must specify a Default Value in the UStructure asset editor. The following list explains which data is used from this default values:
@@ -132,8 +132,8 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
 > [!Note]
 > We can convert a Mutable Texture to a Passthrough Texture using the pin viewer or by right-clicking on the Texture pin that we want to change. This also works to convert a Passthrough Texture to a Mutable Texture.
 >
-> <img width="500" src="images/3c8e1160-8936-42c9-80dc-9d0f62fc966c.png">
-> <img width="460" src="images/a38fc5c6-77cf-4faf-aa2a-bc8336515579.png">
+> <img width="500" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/3c8e1160-8936-42c9-80dc-9d0f62fc966c.png">
+> <img width="460" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/a38fc5c6-77cf-4faf-aa2a-bc8336515579.png">
   
 * Default Material Instance:
   * The default material instance must have the same parent than the instance set in the linked Mesh Section Node.
@@ -141,16 +141,16 @@ If a data table contains a _Soft Object Reference_ or a _Soft Class Reference_ u
 
 > [!Note]   
 > If we need to use instances that have a different parent, we have to check the option **Disable Table Materials Parent Check** (Compile Options section). If we check that option we have to be sure that the material parameters that are going to be modified have the **exact** same name in all the parent materials.
-> <img width="500" src="images/4aad008d-ddad-4901-84d1-7cf03946943e.png">
+> <img width="500" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/4aad008d-ddad-4901-84d1-7cf03946943e.png">
 
 ### Mesh Section
 Mesh section material can be changed using Table Nodes. To do so, users have to link a material pin from the Table Node to the **Table Material** pin of the Mesh Section.
 
-![image](images/b6d21500-6d3d-42d8-a7b1-5ccced0bff7e.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/b6d21500-6d3d-42d8-a7b1-5ccced0bff7e.png)
 
 User can override material parameters using Table Nodes.
 
-![image](images/a1f5a8e0-b759-4676-9565-7cb9a96f91e8.png)
+![image](https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/a1f5a8e0-b759-4676-9565-7cb9a96f91e8.png)
 
 
 

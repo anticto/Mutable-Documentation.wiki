@@ -1,4 +1,4 @@
-<img width="100%" alt="image" src="images/604052793-1a41ad81-2e97-497b-a130-b4e24d0af001.png" />
+<img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/604052793-1a41ad81-2e97-497b-a130-b4e24d0af001.png" />
 
 Combine multiple Textures into a single Texture, layer by layer using the specified blend effects and masks.
 
@@ -25,5 +25,5 @@ When a **Mask** is connected, the effect is applied through it per pixel: `R = (
 
 > [!NOTE]
 > To apply an effect to a single channel, use the [Texture Break](Texture-Break) and [Texture From Channels](Texture-From-Channels) nodes as seen in the following example:
-> <img width="100%" alt="image" src="images/604358674-d913e22c-c287-483d-b81d-f8080a03423a.png" />
+> <img width="100%" alt="image" src="https://raw.githubusercontent.com/wiki/anticto/Mutable-Documentation/images/604358674-d913e22c-c287-483d-b81d-f8080a03423a.png" />
 
