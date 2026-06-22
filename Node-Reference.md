@@ -103,7 +103,6 @@
 - [Static String](Static-String)
 
 #### [Modifiers](Modifiers)
-- [Clip Deform Mesh](Clip-Deform)
 - [Clip Mesh With Mesh](Clip-Mesh-With-Mesh)
 - [Clip Mesh With Plane and Morph](Clip-Mesh-With-Plane-and-Morph)
 - [Clip With UV Mask](Clip-With-UV-Mask)
